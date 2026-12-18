@@ -4,7 +4,7 @@ import {mkdir,readFile,writeFile} from 'node:fs/promises';
 import {resolve,relative,extname} from 'node:path';
 import assert from 'node:assert/strict';
 import bank from '../../../packages/chess-learn/data/items.json' with {type:'json'};
-const byId=new Map(bank.items.map(i=>[i.id,i])),dist=resolve('dist-web'),MIME={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.wasm':'application/wasm'};
+const byId=new Map(bank.items.map(i=>[i.id,i])),dist=resolve('dist-web'),MIME={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.wav':'audio/wav','.woff2':'font/woff2','.wasm':'application/wasm'};
 const server=createServer(async(req,res)=>{
  try{const path=new URL(req.url??'/','http://localhost').pathname,target=resolve(dist,'.'+(path==='/'?'/index.html':path));if(relative(dist,target).startsWith('..')){res.writeHead(403).end();return}
  const body=await readFile(target);res.writeHead(200,{'Content-Type':MIME[extname(target)]??'application/octet-stream','Cache-Control':'no-store'}).end(req.method==='HEAD'?undefined:body)

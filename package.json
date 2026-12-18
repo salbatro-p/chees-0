@@ -15,7 +15,7 @@
     "validate:blueprint": "python docs/blueprint/validate_blueprint.py",
     "bench:rules": "node --experimental-strip-types spikes/p00/scripts/bench-rules.ts",
     "probe:engine": "node --experimental-strip-types spikes/p00/scripts/probe-engine.ts",
-    "check": "npm run typecheck && npm test && npm run validate:blueprint && npm run build:spike && npm run build",
+    "check": "npm run typecheck && npm test && npm run validate:blueprint && npm run validate:art && npm run build:spike && npm run build",
     "test:browser": "npm run test:browser:spike && node apps/web/tests/smoke.mjs",
     "probe:engine:browser": "node spikes/p00/scripts/probe-engine-browser.mjs",
     "dev:spike": "vite spikes/p00 --host 127.0.0.1",
@@ -33,7 +33,10 @@
     "verify:learning": "node --experimental-strip-types packages/chess-learn/scripts/verify-bank.ts",
     "generate:transfer": "node --experimental-strip-types packages/chess-review/scripts/generate-transfer.ts",
     "test:review:browser": "node apps/web/tests/review-smoke.mjs",
-    "test:review:real": "node --experimental-strip-types packages/chess-review/scripts/real-review.ts"
+    "test:review:real": "node --experimental-strip-types packages/chess-review/scripts/real-review.ts",
+    "generate:art": "python scripts/generate-art.py",
+    "validate:art": "python scripts/validate-art.py",
+    "test:appearance:browser": "node apps/web/tests/appearance-smoke.mjs"
   },
   "dependencies": {
     "chess.js": "1.4.0",

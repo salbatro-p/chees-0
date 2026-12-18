@@ -1,0 +1,86 @@
+/* Ember & Ivory — production 2D surfaces, shared by all existing gameplay routes. */
+.appearance-root{min-height:100vh}
+.app[data-theme=tournament]{--bg:#202523;--surface:#2a302d;--raised:#363d39;--line:#68756d;--text:#f7f5e9;--muted:#d0d8d2;--accent:#d6d8b7;--focus:#a9e7c2;--light:#e7e8dc;--dark:#7e9584;background:var(--bg)}
+.app[data-theme=studio]{--light:#e8d9bf;--dark:#688579;--line:#425663}
+.app[data-theme=light]{--line:#778c80}
+.app[data-theme=contrast]{--line:#a9bac5;--light:#fff9e7;--dark:#476653}
+.app .board-frame{isolation:isolate;background:#182327;border:1px solid #7b827d;box-shadow:0 10px 25px #0004,inset 0 1px 1px #ffffff24;padding:8px;border-radius:16px}
+.app[data-theme=light] .board-frame{background:#6b7d72;border-color:#52695d;box-shadow:0 10px 24px #2435282c}
+.app[data-theme=tournament] .board-frame,.app[data-theme=contrast] .board-frame{box-shadow:none;border-radius:6px;padding:5px}
+.app .board{border-radius:7px}
+.app .square{position:relative;overflow:visible}
+.app .square .atlas-piece{width:88%;height:88%;object-fit:contain;display:block;pointer-events:none;user-select:none;position:relative;z-index:2;text-shadow:none;font-size:inherit}
+.app .monogram .atlas-piece,.app .avatar .atlas-piece{display:block;width:85%;height:85%;object-fit:contain}
+.app .promo-piece,.app .promo-icon{width:44px;height:44px;display:block;object-fit:contain;margin-inline:auto}
+.app .rank,.app .file{font-size:clamp(9px,1.1vw,11px);font-weight:750;z-index:3;pointer-events:none;color:#25392e}
+.app .square.dark .rank,.app .square.dark .file{color:#fffdf1}
+.app .square.selected,.app .square[aria-pressed=true]{box-shadow:inset 0 0 0 4px #00685b}
+.app .square.last:not(.selected){box-shadow:inset 0 0 0 3px #7a4c0b}
+.app .square.checked{box-shadow:inset 0 0 0 4px #9e251d}
+.app .square.target::after{z-index:3;pointer-events:none}
+.app .square.target.capture::after{width:85%;height:85%;border:3px solid #0d5f54}
+.app .square.target:not(.capture)::after{background:#103f38bd;outline:1px solid #e8e8cf}
+.app .square:focus-visible{outline:3px solid #ffce46;outline-offset:-4px;z-index:6}
+.check-emblem{position:absolute;z-index:4;top:4px;right:4px;background:#9b281d;color:#fff;border-radius:50%;width:17px;height:17px;display:grid;place-items:center;line-height:1;font:800 12px/1 system-ui;pointer-events:none}
+.app .square:has(.arrival){z-index:5}
+.atlas-piece.arrival{animation:piece-arrival 160ms cubic-bezier(.2,.8,.24,1) both}
+@keyframes piece-arrival{from{transform:translate(var(--move-x),var(--move-y))}to{transform:translate(0,0)}}
+.app[data-theme=tournament] .atlas-piece.arrival,.app[data-theme=contrast] .atlas-piece.arrival{animation:none}
+.appearance-root[data-motion=off] *,.appearance-root[data-motion=off] *::before,.appearance-root[data-motion=off] *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+@media(prefers-reduced-motion:reduce){.appearance-root *,.appearance-root *::before,.appearance-root *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.app .top{gap:12px;flex-wrap:wrap}
+.app .brand{min-width:0}
+.app .header-actions{gap:7px;min-width:0}
+.app .header-actions button,.app .header-actions select,.app .review-tabs button,.app .review-controls button,.app .board-controls button,.app .actions button,.app .learn-actions button{min-height:44px}
+.app .header-actions button:not(:disabled):hover,.app .actions button:not(:disabled):hover,.app .board-controls button:not(:disabled):hover{border-color:var(--accent)}
+.app .panel,.app .learn-card,.app .review-panel{border-radius:16px}
+.app .panel .state{border-inline-start:3px solid var(--focus)}
+.app .state .dot.end{background:var(--accent)}
+.app .feedback{line-height:1.45}
+.app .clock.low{color:#ffd2cb!important;background:#6e2222}
+.app[data-theme=light] .clock.low{color:#721414!important;background:#fce2de}
+.app .player.live{border-inline-start:3px solid var(--focus);padding-inline-start:7px}
+.app .moves .move{min-width:0;overflow-wrap:anywhere}
+.app button:focus-visible,.app select:focus-visible,.app input:focus-visible,.app textarea:focus-visible,.app summary:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.app .square:focus-visible{outline:3px solid #ffce46;outline-offset:-4px}
+.app .promotion-options button,.app .promotion-select button{min-height:62px}
+.app dialog{max-height:90dvh;overflow-y:auto;overscroll-behavior:contain}
+.app dialog .appearance-themes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:15px 0}
+.app dialog .theme-preview{padding:8px;display:grid;gap:8px;text-align:center;min-width:0;min-height:96px;font-size:12px}
+.theme-preview[aria-pressed=true]{outline:2px solid var(--focus);outline-offset:1px}
+.theme-sample{height:55px;display:grid;grid-template-columns:1fr 1fr;overflow:hidden;border-radius:7px}
+.theme-sample img{width:100%;height:55px;object-fit:contain}
+.theme-preview.studio img:first-child{background:#e8d9bf}.theme-preview.studio img:last-child{background:#688579}
+.theme-preview.light img:first-child{background:#f2e6cc}.theme-preview.light img:last-child{background:#7b9285}
+.theme-preview.tournament img:first-child{background:#e7e8dc}.theme-preview.tournament img:last-child{background:#7e9584}
+.theme-preview.contrast img:first-child{background:#fff9e7}.theme-preview.contrast img:last-child{background:#476653}
+.app dialog .appearance-check{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.app dialog .appearance-check input{display:inline-block;width:22px;height:22px;accent-color:var(--focus);margin:0}
+.app dialog input[type=range]{accent-color:var(--focus);padding:0;height:34px}
+@media(max-width:730px){
+ .app .top{padding:11px 12px;justify-content:space-between;gap:8px}
+ .app .top .brand strong{font-size:11px}
+ .app .top .brand small{font-size:11px}
+ .app .top .monogram{width:40px;height:40px}
+ .app .top .header-actions{flex:1 1 auto;justify-content:flex-start;gap:6px}
+ .app .top .header-actions button,.app .top .header-actions select{font-size:12px;padding:8px}
+ .app .board-frame{padding:5px;border-radius:10px}
+ .app .title{gap:6px;align-items:flex-start}
+ .app .clock{min-width:81px}
+ .app .panel{padding:13px}
+ .app .header-actions button,.app .header-actions select{min-height:44px}
+ .app .square .atlas-piece{width:90%;height:90%}
+ .check-emblem{width:14px;height:14px;font-size:10px}
+ .app .rank,.app .file{font-size:9px;top:3px;left:3px}
+ .app .file{top:auto;left:auto;bottom:3px;right:3px}
+}
+@media(max-width:390px){.app dialog{padding:14px}.app .promotion-options button,.app .promotion-select button{font-size:12px;padding:5px}.app .promo-piece,.app .promo-icon{width:34px;height:34px}.app .theme-preview{font-size:11px}}
+/* Coordinate ink is selected independently from piece colour so the small labels retain AA target. */
+.app{--coord-light:#25392e;--coord-dark:#101713}
+.app[data-theme=contrast]{--coord-dark:#fffdf1}
+.app .rank,.app .file{color:var(--coord-light)}
+.app .square.dark .rank,.app .square.dark .file{color:var(--coord-dark)}
+/* Local OFL-1.1 font, Arabic coverage only; SAN and clocks retain their existing Latin/mono layout. */
+@font-face{font-family:AtelierArabic;src:url('/art/fonts/NotoSansArabic-Regular.woff2') format('woff2');font-style:normal;font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+@font-face{font-family:AtelierArabic;src:url('/art/fonts/NotoSansArabic-Bold.woff2') format('woff2');font-style:normal;font-weight:600 900;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+0870-089F,U+08A0-08FF,U+FB50-FDFF,U+FE70-FEFF}
+.appearance-root{font-family:AtelierArabic,system-ui,LocalUI,sans-serif}

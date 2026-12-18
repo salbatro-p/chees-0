@@ -1,0 +1,6 @@
+{
+  "studio": {"label":"Ember & Ivory","w":{"top":"#fff9e8","mid":"#ead7b4","bottom":"#ad8957","edge":"#493b2d","rim":"#fff8e5","detail":"#8b6b43"},"b":{"top":"#65757a","mid":"#303c42","bottom":"#10191e","edge":"#bcc8c5","rim":"#9caaa9","detail":"#0e161a"}},
+  "light": {"label":"Nordic Porcelain","w":{"top":"#ffffff","mid":"#e8eeeb","bottom":"#b5c3bd","edge":"#3c5049","rim":"#ffffff","detail":"#657b73"},"b":{"top":"#52665f","mid":"#263a34","bottom":"#12251f","edge":"#def1e5","rim":"#a4bdaf","detail":"#102820"}},
+  "tournament": {"label":"Tournament Ink","w":{"top":"#f7f5e9","mid":"#f7f5e9","bottom":"#f7f5e9","edge":"#202a28","rim":"#f7f5e9","detail":"#202a28"},"b":{"top":"#171d20","mid":"#171d20","bottom":"#171d20","edge":"#f6f2df","rim":"#171d20","detail":"#f6f2df"}},
+  "contrast": {"label":"Signal Contrast","w":{"top":"#ffffff","mid":"#ffffff","bottom":"#ffffff","edge":"#081014","rim":"#ffffff","detail":"#081014"},"b":{"top":"#000000","mid":"#000000","bottom":"#000000","edge":"#ffffff","rim":"#000000","detail":"#ffffff"}}
+}

@@ -1,0 +1,527 @@
+{
+  "version": 1,
+  "assets": [
+    {
+      "path": "apps/web/public/art/pieces/contrast-b-b.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "ca06c889956ce6c53565d50a72be20f6fbe4fa8129b0c97f1683da3d05218016",
+      "bytes": 1282
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-b-k.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "cb2fd40a7626ac05c32fc2b09e9c931b4d5444921e52b6db789148d4c0ff9ad2",
+      "bytes": 1345
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-b-n.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "1e04489ec1d1512c44c0e7743cb13a9115a4e5b0107550c3c9bac234456ea746",
+      "bytes": 1352
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-b-p.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "aa1c16a4f38c8a10eadadf29e0800381f6815729e89e2df3d70477ce84cd90df",
+      "bytes": 1174
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-b-q.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "7eca2188132fa7d4084cbdc43dc603b6445a13fe84ea020460e3aa423d9f6813",
+      "bytes": 1715
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-b-r.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "2397ac8f53e681b39679ee829312e7a85b3506167cf74790f443a295cd2b748f",
+      "bytes": 1255
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-w-b.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "dde154f5a32874a02d7ebcad3cb9b156fc7097a5db33c2b3daf1236ef9237c98",
+      "bytes": 1282
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-w-k.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "f3ffc6c321005d23f60c411bdcbf6a4c45859390945c75a3ef3fff2d1ed3bed7",
+      "bytes": 1345
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-w-n.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "da6a0cfdd98793ac08ce95f9607776f34fb1a9ddec1fdbbd2c2431ae040ef6e8",
+      "bytes": 1352
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-w-p.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "173a2b0ce327f21baea13f1df499bc1ef9b22d70aa4c7ea77887dd5a6d72613d",
+      "bytes": 1174
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-w-q.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "295c374df5e110d5d78530db51cf1652dc6d3b6583626e92951c165bbc181592",
+      "bytes": 1715
+    },
+    {
+      "path": "apps/web/public/art/pieces/contrast-w-r.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "6da8bd3e2b67e7dead7065d2fd83be08d2190c189b39402942052a52cf52c229",
+      "bytes": 1255
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-b-b.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "72d5dc0c6ea7cbababf431517c03f74845c02f394a0c5999ce41992cada223aa",
+      "bytes": 1577
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-b-k.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "8a21c5668ed0b656f0e3f3da9b3aa6942390f9504403c82f1d01888f7a6296de",
+      "bytes": 1635
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-b-n.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "961f56056869e83324da4e90f424218a323aa554296ff1c6de42ba2516b0c2b9",
+      "bytes": 1647
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-b-p.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "c639504412ee111c5bd989cb030549c7522d4a301ae341b9056d7a24bd6a9856",
+      "bytes": 1469
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-b-q.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "236696466d3dd931a3677e0baed81c046f75f8c58721eb044a0f2595b341ec23",
+      "bytes": 2010
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-b-r.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "3d762a62ec055f7a061addfe61479db737d1b125558c56450461124084ac6724",
+      "bytes": 1545
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-w-b.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "aef5d31c1a9df15cd354137fd5e3ec457aea2d70eebef1aad40c47c2a85cc161",
+      "bytes": 1577
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-w-k.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "01f3419d870f495d663dd9900fd5c74dde4c299074737f67c0f2aa30b3b13869",
+      "bytes": 1635
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-w-n.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "82eb2c6b90ad33c01a3bd95a3da8e41d4dcde3cc39d2aa393420e4c71b460ba7",
+      "bytes": 1647
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-w-p.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "136c9227c4794838cd24c628fe428b81b7cdedcef7c8685d65eba1b225010cc7",
+      "bytes": 1469
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-w-q.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "894bdfafc8081c2e46f7dd258ee9023b81ea196fd6826487d927934945ea180c",
+      "bytes": 2010
+    },
+    {
+      "path": "apps/web/public/art/pieces/light-w-r.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "035b2f8e9fdbf99799304cfa84d54d9f24e16f399e38513469bece7c0d70a9c2",
+      "bytes": 1545
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-b-b.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "6140fa5dbf0d4d01f7e53b03a1ce689763ebdf18538855038766d629a37f05e5",
+      "bytes": 1577
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-b-k.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "e9456db5e65b657f92d0baeb15ba8c37553a7843f2e2c8b23dbdc2bd6a590495",
+      "bytes": 1635
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-b-n.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "203d926ed20751afa2f94067bb367bfb0c8041d01484008c7a9b14fdf5ed20b8",
+      "bytes": 1647
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-b-p.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "6809404082728f53cf8a665045d4e91db2ccd53987b00f43632be75accce530f",
+      "bytes": 1469
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-b-q.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "de92343220684ff866c998dbfa00ddb59a6e63175cb30da2cb4087869e4c1f44",
+      "bytes": 2010
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-b-r.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "587ce7c311fee3a43df8edee9005c2ad22cc89fa70fd0b039449697a2ad91ae3",
+      "bytes": 1545
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-w-b.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "07182b5d38d5e8821090f1a904cca25dbd2283ba0be4fc71b7a0ec402d977f3b",
+      "bytes": 1577
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-w-k.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "12894d6b79f245af730533aa79a53d20181ae719cb79dd6bb3baa31e21ad4dfd",
+      "bytes": 1635
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-w-n.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "0b05a0b598f3d444e93479bbf24db00f277fc74d41f8cc0d81993a1e0465beb6",
+      "bytes": 1647
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-w-p.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "5ee71e4fa768d24b650bfa42c6a9c409162d678fc3ac75cdab2ec0612bc4a09c",
+      "bytes": 1469
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-w-q.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "58332acb83e149cf4d2409d0909101adaa0d3613a7e7af84443fbd55f52d7989",
+      "bytes": 2010
+    },
+    {
+      "path": "apps/web/public/art/pieces/studio-w-r.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "0562bf828bdaaff9f2275b7e3724c1ca8b60e2ce22616e17b9e3e64072bf7a11",
+      "bytes": 1545
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-b-b.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "864c514592e1a55e768e07e36bc63d4115aad68ab1a5ca491984c0a427b06cca",
+      "bytes": 1282
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-b-k.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "c2ae71268b7e10f21a830a650c5fc1a87edc0c17b64cd731ca937ff22296774e",
+      "bytes": 1345
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-b-n.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "027f20f352b105703b7c786ed6c6a1dde1741600a956ccb718aae75c2d9b56a2",
+      "bytes": 1352
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-b-p.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "7e7f1f72294cd2f391fa10e0bbbad99b89e369b9f29ace7ab518300016ec4043",
+      "bytes": 1174
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-b-q.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "c693f36e3719e6c3035bc50b9edaf957d2e0f873559c113a2fbde0242de0b87a",
+      "bytes": 1715
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-b-r.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "4aa42641f4fd48f0162fc5c8a152e36cd41557aa6e5d9908a9955cf8b2d56e48",
+      "bytes": 1255
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-w-b.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "a68f46902423ff92665f982f9bc30ca659ff3fef867ea21b9cf5a462edb126ab",
+      "bytes": 1282
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-w-k.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "d582d2b2c0f5c4a2b6cbaa081a45397c9a8911f1a8ae49efb62a497797fa705a",
+      "bytes": 1345
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-w-n.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "e0721e46018773720d1d526992923cbfd2c5bb4b78504c12f401271594d33efd",
+      "bytes": 1352
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-w-p.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "3c96c823e8dea47116a8ab82b61219ee2f2ada721d610aa4f6e406131ed58374",
+      "bytes": 1174
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-w-q.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "86db2709547c67efa7a6969d37b7bde7e0bd43528c9bf0c0fb04d6b132bd897c",
+      "bytes": 1715
+    },
+    {
+      "path": "apps/web/public/art/pieces/tournament-w-r.svg",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "art/source/piece_geometry.json + palettes.json",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "0d262829da417995b468a367bfdaf4267291761d67b1d49479469deea110b626",
+      "bytes": 1255
+    },
+    {
+      "path": "apps/web/public/art/sound/branch.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "a4ccc5647756a6498479ddb664d546f99a05b8d92cfd5707e7ad060adfe65752",
+      "bytes": 3132
+    },
+    {
+      "path": "apps/web/public/art/sound/capture.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "3877db47188ea0e3e4c1b4dbbe5206878450458fbf12f0cdc40a23aa64302bb5",
+      "bytes": 7100
+    },
+    {
+      "path": "apps/web/public/art/sound/check.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "b29ef597bde35b9b19c6d6b034fa200a271e69e7b223b08c828e3b206c7fe463",
+      "bytes": 8424
+    },
+    {
+      "path": "apps/web/public/art/sound/confirm.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "b8107170da2fb323b80fcb1eee174fdf361f22600ec13727d79f91ec8311a4d6",
+      "bytes": 4012
+    },
+    {
+      "path": "apps/web/public/art/sound/correct.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "13b412d5b050cb359362012f1b275cc8797f210c6ae4d360a190afe14f5d6ad7",
+      "bytes": 5776
+    },
+    {
+      "path": "apps/web/public/art/sound/end.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "d9f6692fbce6cdd81399c968b13f0855be1efa1bbeb6222e7cdb14e52ea0345b",
+      "bytes": 11510
+    },
+    {
+      "path": "apps/web/public/art/sound/hint.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "86e857817f85ba0c47fdf09ba7cdeb53328eea1580178128833154114507ff6e",
+      "bytes": 4012
+    },
+    {
+      "path": "apps/web/public/art/sound/incorrect.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "4f1c804e1a431b00b1b67396cac0c3d71f23093c2399462751b718461750f61e",
+      "bytes": 5776
+    },
+    {
+      "path": "apps/web/public/art/sound/move.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "e13d12934a5b2b540da71199632d460d13ed25c887de4329d0a40f94e1b68813",
+      "bytes": 4454
+    },
+    {
+      "path": "apps/web/public/art/sound/select.wav",
+      "version": 1,
+      "creator": "CHECKMATE ATELIER original procedural production; authored geometry or synthesized waveform",
+      "provenance": "scripts/generate-art.py synthesized, no external recording",
+      "rights": "original project asset; release rights approval pending",
+      "sha256": "b933c924c328abefcb7029fd4185b6c7804b78b6a5b7dabf6e77641eba1309ab",
+      "bytes": 2470
+    }
+  ]
+}

@@ -11,7 +11,8 @@ import {makeSession,enginePath} from './engine.ts';
 import {readBook,commitBook} from './review-idb.ts';
 import {ReviewBoard} from './ReviewBoard.tsx';
 import './review.css';
-type Theme='studio'|'light'|'contrast';
+import {Brand,useAppearance} from './appearance.tsx';
+import type {Theme} from './appearance.tsx';
 const colors={w:'الأبيض',b:'الأسود'};
 const goalText={mate_one:'حقق كش مات بنقلة واحدة.',avoid_mate_one:'اختر نقلة تمنع كل رد يحقق مات فوراً للخصم.'};
 const gradeText:Record<Grade,string>={close:'خيارات متقاربة أو نفس إشارة المات',loss:'فارق تقييمي يستحق الفحص',mate_change:'تغير في دليل المات',uncertain:'الدليل غير حاسم'};
@@ -21,6 +22,7 @@ function moveSan(fen:string,u:string){return readPosition(fen).legal.find(m=>m.u
 function formatDate(at:number){return new Date(at).toLocaleString('ar',{dateStyle:'medium',timeStyle:'short'})}
 function exportBook(b:Book){const url=URL.createObjectURL(new Blob([JSON.stringify(b,null,2)],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='atelier-error-notebook-v1.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 export function Review({game,theme,initialNotebook,onBack}:{game:Game;theme:Theme;initialNotebook:boolean;onBack:()=>void}){
+ const {cue}=useAppearance();
  const source=useMemo(()=>game.status==='ended'&&game.moves.length?reviewSource(game):null,[game]);
  const [tab,setTab]=useState<'studio'|'book'>(initialNotebook?'book':'studio'),[book,setBook]=useState<Book>(emptyBook),[bookReady,setBookReady]=useState(false),[bookBusy,setBookBusy]=useState(false),[bookError,setBookError]=useState('');
  const [index,setIndex]=useState(0),[flip,setFlip]=useState(false),[self,setSelf]=useState<string|null>(null),[unlocked,setUnlocked]=useState(false),[filter,setFilter]=useState<'all'|'w'|'b'>('all');
@@ -53,14 +55,14 @@ export function Review({game,theme,initialNotebook,onBack}:{game:Game;theme:Them
  }
  async function refine(){if(!p)return;await run('refine',async(s,signal,valid)=>{setProgress('مقارنة ثلاثة مسارات والنقلة الفعلية…');const r=await analyzePly(s,p,REFINE_NODES,3,signal);if(valid())setRefined(old=>({...old,[p.ply]:r}))})}
  async function alt(){if(!p||!refined[p.ply]||!alternative)return;const u=alternative;await run('alternative',async(s,signal,valid)=>{setProgress('إعادة بحث البديل…');const r=await assessAlternative(s,p,refined[p.ply]!,u,signal);if(valid())setAltResult(r)})}
- function showLine(moves:readonly string[],label:string){if(!p)return;branch(p.before.fen,moves,moves.length);setLine(moves);setStep(0);setLineLabel(label)}
+ function showLine(moves:readonly string[],label:string){if(!p)return;branch(p.before.fen,moves,moves.length);setLine(moves);setStep(0);setLineLabel(label);cue('branch')}
  async function save(){if(!p||!source||seen||!unlocked)return;try{const card=makeCard(source,p,preview[index],refined[index],book,Date.now());await persist({type:'add',card})}catch(e){setBookError(String(e))}}
  async function openTransfer(e:Entry){if(await persist({type:'open_transfer',cardId:e.card.id,at:Math.max(Date.now(),e.attempts.at(-1)?.at??0,e.transferOpenedAt??0)})){setTask('transfer');setAnswerMessage('')}}
  async function answer(u:string){if(!entry||!task)return;const correct=task==='transfer'?t!.answers.includes(u):entry.card.basis.kind==='exact'&&entry.card.basis.proof.answers.includes(u);
   if(await persist({type:'attempt',cardId:entry.card.id,kind:task,uci:u,id:crypto.randomUUID(),at:Math.max(Date.now(),entry.attempts.at(-1)?.at??0,entry.transferOpenedAt??0)})){setAnswerMessage(correct?(task==='recall'?'إجابة صحيحة. تم تسجيل الاسترجاع.':'تم تحقيق هدف الوضعية الجديدة.'):'لم تحقق الهدف المحدد. تم تسجيل المحاولة دون رفع إتقان الأكاديمية.');setTask(null)}
  }
  function switchTab(v:'studio'|'book'){cancel();setTab(v);setTask(null);setAnswerMessage('')}
- return <div className="app review-app" data-theme={theme} dir="rtl"><header className="top"><div className="brand"><span className="monogram">♞</span><div><strong>CHECKMATE ATELIER</strong><small>استوديو المراجعة</small></div></div><div className="header-actions"><button disabled={bookBusy} onClick={()=>{cancel();onBack()}}>العودة للعب</button></div></header>
+ return <div className="app review-app" data-theme={theme} dir="rtl"><header className="top"><Brand subtitle="استوديو المراجعة"/><div className="header-actions"><button disabled={bookBusy} onClick={()=>{cancel();onBack()}}>العودة للعب</button></div></header>
  <main className="review-main"><div className="review-title"><div><h1>{tab==='studio'?'مراجعة المباراة':'دفتر الأخطاء'}</h1><p>{tab==='studio'?'تأمل قرارك قبل أن ترى تقييم المحرك.':'استرجع لحظاتك الصعبة ثم اختبر الفكرة في وضعية أخرى.'}</p></div><div className="review-tabs"><button aria-pressed={tab==='studio'} disabled={!source||bookBusy} onClick={()=>switchTab('studio')}>المباراة</button><button aria-pressed={tab==='book'} disabled={bookBusy} onClick={()=>switchTab('book')}>دفتر الأخطاء ({book.entries.length})</button></div></div>
  {bookError&&<div className="review-notice" role="alert">{bookError}<button onClick={()=>void load()}>استعادة الدفتر</button></div>}
  {tab==='studio'&&source&&p&&b&&<>

@@ -3,7 +3,7 @@ import {createServer} from 'node:http';
 import {readFile,mkdir} from 'node:fs/promises';
 import {resolve,relative,extname} from 'node:path';
 import assert from 'node:assert/strict';
-const dist=resolve('dist-web');const MIME={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css'};
+const dist=resolve('dist-web');const MIME={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.wav':'audio/wav','.woff2':'font/woff2'};
 const server=createServer(async(req,res)=>{
  try{const path=new URL(req.url??'/','http://localhost').pathname,target=resolve(dist,'.'+(path==='/'?'/index.html':path));if(relative(dist,target).startsWith('..')){res.writeHead(403).end();return}res.writeHead(200,{'Content-Type':MIME[extname(target)]??'application/octet-stream','Cache-Control':'no-store'}).end(await readFile(target))}
  catch{res.writeHead(404).end()}
@@ -26,7 +26,7 @@ try{
  for(const [w,h,mobile] of [[1366,900,false],[768,1024,false],[390,844,true],[360,800,true]]){
   const page=await browser.newPage({viewport:{width:w,height:h},deviceScaleFactor:1,hasTouch:mobile,isMobile:mobile,locale:'ar'});
   page.on('pageerror',e=>errors.push(e.message));await page.goto(base);await page.locator('[data-square=e2]').waitFor();
-  assert.equal(await page.locator('.square').count(),64);assert.equal(await page.locator('.piece').count(),32);
+  assert.equal(await page.locator('.square').count(),64);assert.equal(await page.locator('.board .piece').count(),32);
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),'overflow '+w);
   const move=async(a,b)=>{for(const s of [a,b]){const loc=page.locator('[data-square='+s+']');if(mobile)await loc.tap();else await loc.click()}await waitSaved(page)};
   await move('e2','e4');assert((await page.getByTestId('status').innerText()).includes('الأسود'));assert((await page.locator('.moves').innerText()).includes('e4'));

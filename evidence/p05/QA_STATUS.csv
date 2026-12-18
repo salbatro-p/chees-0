@@ -1,0 +1,9 @@
+test_id,status,scope,evidence,remaining
+QA-038,PARTIAL,45 current route and theme-width combinations with 5 viewport sizes and no horizontal overflow,browser-appearance.json,Future unimplemented modes and actual physical devices
+QA-039,PASS,Arabic RTL and fixed LTR board coordinates SAN unchanged in current routes,regression-p01.json; regression-p04.json; browser-appearance.json,Full EN and TR localization not implemented
+QA-040,PARTIAL,Legal keyboard move Escape cancellation and keyboard rook promotion plus existing course/review controls,browser-appearance.json; regression-p03.json; regression-p04.json,Independent full keyboard-only audit all modal paths
+QA-041,PARTIAL,20 selected color pairs meet 4.5 ratio and useful labels with visible focus,browser-appearance.json,Full WCAG manual audit screen-reader and zoom real devices
+QA-042,PASS,System and explicit reduced motion and prior clock regression; move feedback after durable commit,browser-appearance.json; check-output.txt,Physical device testing and subjective comfort
+QA-043,PARTIAL,48 SVGs four themes and 192 raster boundaries plus inspected actual screenshots,raster-validation.json; piece-gallery.png,Independent blind human silhouette and color-vision usability review
+QA-044,PASS,58 original assets hashed and two OFL-1.1 fonts with explicit source and license,asset-validation.json; ../../art/source/asset-register.json,Release legal sign-off and historical engine compliance gates not closed
+QA-045,PARTIAL,120 headless idle frame intervals and 12 actual click-to-frame samples,browser-appearance.json,Physical target-phone benchmark realistic sustained gameplay and cross-browser

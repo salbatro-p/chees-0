@@ -1,0 +1,2501 @@
+{
+  "scope": "Actual canvas raster bounds on 48 vector assets at four resolutions",
+  "assets": [
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "k",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 455
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "k",
+      "size": 64,
+      "bounds": [
+        9,
+        4,
+        54,
+        61
+      ],
+      "opaque": 1761
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "k",
+      "size": 128,
+      "bounds": [
+        19,
+        9,
+        108,
+        124
+      ],
+      "opaque": 6882
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "k",
+      "size": 256,
+      "bounds": [
+        39,
+        19,
+        216,
+        248
+      ],
+      "opaque": 27173
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "q",
+      "size": 32,
+      "bounds": [
+        4,
+        1,
+        27,
+        30
+      ],
+      "opaque": 474
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "q",
+      "size": 64,
+      "bounds": [
+        9,
+        2,
+        54,
+        61
+      ],
+      "opaque": 1818
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "q",
+      "size": 128,
+      "bounds": [
+        19,
+        4,
+        108,
+        124
+      ],
+      "opaque": 7081
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "q",
+      "size": 256,
+      "bounds": [
+        37,
+        8,
+        218,
+        248
+      ],
+      "opaque": 27862
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "r",
+      "size": 32,
+      "bounds": [
+        5,
+        5,
+        26,
+        30
+      ],
+      "opaque": 435
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "r",
+      "size": 64,
+      "bounds": [
+        9,
+        10,
+        54,
+        61
+      ],
+      "opaque": 1699
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "r",
+      "size": 128,
+      "bounds": [
+        19,
+        21,
+        108,
+        124
+      ],
+      "opaque": 6660
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "r",
+      "size": 256,
+      "bounds": [
+        39,
+        43,
+        216,
+        248
+      ],
+      "opaque": 26302
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "b",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 381
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "b",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        61
+      ],
+      "opaque": 1471
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "b",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        124
+      ],
+      "opaque": 5800
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "b",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        248
+      ],
+      "opaque": 22954
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "n",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 481
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "n",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        61
+      ],
+      "opaque": 1860
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "n",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        124
+      ],
+      "opaque": 7347
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "n",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        248
+      ],
+      "opaque": 29104
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "p",
+      "size": 32,
+      "bounds": [
+        5,
+        4,
+        26,
+        30
+      ],
+      "opaque": 374
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "p",
+      "size": 64,
+      "bounds": [
+        9,
+        9,
+        54,
+        61
+      ],
+      "opaque": 1448
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "p",
+      "size": 128,
+      "bounds": [
+        19,
+        19,
+        108,
+        124
+      ],
+      "opaque": 5675
+    },
+    {
+      "theme": "studio",
+      "color": "w",
+      "kind": "p",
+      "size": 256,
+      "bounds": [
+        39,
+        38,
+        216,
+        248
+      ],
+      "opaque": 22430
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "k",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 455
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "k",
+      "size": 64,
+      "bounds": [
+        9,
+        4,
+        54,
+        61
+      ],
+      "opaque": 1761
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "k",
+      "size": 128,
+      "bounds": [
+        19,
+        9,
+        108,
+        124
+      ],
+      "opaque": 6882
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "k",
+      "size": 256,
+      "bounds": [
+        39,
+        19,
+        216,
+        248
+      ],
+      "opaque": 27173
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "q",
+      "size": 32,
+      "bounds": [
+        4,
+        1,
+        27,
+        30
+      ],
+      "opaque": 474
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "q",
+      "size": 64,
+      "bounds": [
+        9,
+        2,
+        54,
+        61
+      ],
+      "opaque": 1818
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "q",
+      "size": 128,
+      "bounds": [
+        19,
+        4,
+        108,
+        124
+      ],
+      "opaque": 7081
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "q",
+      "size": 256,
+      "bounds": [
+        37,
+        8,
+        218,
+        248
+      ],
+      "opaque": 27862
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "r",
+      "size": 32,
+      "bounds": [
+        5,
+        5,
+        26,
+        30
+      ],
+      "opaque": 435
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "r",
+      "size": 64,
+      "bounds": [
+        9,
+        10,
+        54,
+        61
+      ],
+      "opaque": 1699
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "r",
+      "size": 128,
+      "bounds": [
+        19,
+        21,
+        108,
+        124
+      ],
+      "opaque": 6660
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "r",
+      "size": 256,
+      "bounds": [
+        39,
+        43,
+        216,
+        248
+      ],
+      "opaque": 26302
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "b",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 381
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "b",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        61
+      ],
+      "opaque": 1471
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "b",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        124
+      ],
+      "opaque": 5800
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "b",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        248
+      ],
+      "opaque": 22954
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "n",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 481
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "n",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        61
+      ],
+      "opaque": 1860
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "n",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        124
+      ],
+      "opaque": 7347
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "n",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        248
+      ],
+      "opaque": 29104
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "p",
+      "size": 32,
+      "bounds": [
+        5,
+        4,
+        26,
+        30
+      ],
+      "opaque": 374
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "p",
+      "size": 64,
+      "bounds": [
+        9,
+        9,
+        54,
+        61
+      ],
+      "opaque": 1448
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "p",
+      "size": 128,
+      "bounds": [
+        19,
+        19,
+        108,
+        124
+      ],
+      "opaque": 5675
+    },
+    {
+      "theme": "studio",
+      "color": "b",
+      "kind": "p",
+      "size": 256,
+      "bounds": [
+        39,
+        38,
+        216,
+        248
+      ],
+      "opaque": 22430
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "k",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 455
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "k",
+      "size": 64,
+      "bounds": [
+        9,
+        4,
+        54,
+        61
+      ],
+      "opaque": 1761
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "k",
+      "size": 128,
+      "bounds": [
+        19,
+        9,
+        108,
+        124
+      ],
+      "opaque": 6882
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "k",
+      "size": 256,
+      "bounds": [
+        39,
+        19,
+        216,
+        248
+      ],
+      "opaque": 27173
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "q",
+      "size": 32,
+      "bounds": [
+        4,
+        1,
+        27,
+        30
+      ],
+      "opaque": 474
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "q",
+      "size": 64,
+      "bounds": [
+        9,
+        2,
+        54,
+        61
+      ],
+      "opaque": 1818
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "q",
+      "size": 128,
+      "bounds": [
+        19,
+        4,
+        108,
+        124
+      ],
+      "opaque": 7081
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "q",
+      "size": 256,
+      "bounds": [
+        37,
+        8,
+        218,
+        248
+      ],
+      "opaque": 27862
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "r",
+      "size": 32,
+      "bounds": [
+        5,
+        5,
+        26,
+        30
+      ],
+      "opaque": 435
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "r",
+      "size": 64,
+      "bounds": [
+        9,
+        10,
+        54,
+        61
+      ],
+      "opaque": 1699
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "r",
+      "size": 128,
+      "bounds": [
+        19,
+        21,
+        108,
+        124
+      ],
+      "opaque": 6660
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "r",
+      "size": 256,
+      "bounds": [
+        39,
+        43,
+        216,
+        248
+      ],
+      "opaque": 26302
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "b",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 381
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "b",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        61
+      ],
+      "opaque": 1471
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "b",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        124
+      ],
+      "opaque": 5800
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "b",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        248
+      ],
+      "opaque": 22954
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "n",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 481
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "n",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        61
+      ],
+      "opaque": 1860
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "n",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        124
+      ],
+      "opaque": 7347
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "n",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        248
+      ],
+      "opaque": 29104
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "p",
+      "size": 32,
+      "bounds": [
+        5,
+        4,
+        26,
+        30
+      ],
+      "opaque": 374
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "p",
+      "size": 64,
+      "bounds": [
+        9,
+        9,
+        54,
+        61
+      ],
+      "opaque": 1448
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "p",
+      "size": 128,
+      "bounds": [
+        19,
+        19,
+        108,
+        124
+      ],
+      "opaque": 5675
+    },
+    {
+      "theme": "light",
+      "color": "w",
+      "kind": "p",
+      "size": 256,
+      "bounds": [
+        39,
+        38,
+        216,
+        248
+      ],
+      "opaque": 22430
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "k",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 455
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "k",
+      "size": 64,
+      "bounds": [
+        9,
+        4,
+        54,
+        61
+      ],
+      "opaque": 1761
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "k",
+      "size": 128,
+      "bounds": [
+        19,
+        9,
+        108,
+        124
+      ],
+      "opaque": 6882
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "k",
+      "size": 256,
+      "bounds": [
+        39,
+        19,
+        216,
+        248
+      ],
+      "opaque": 27173
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "q",
+      "size": 32,
+      "bounds": [
+        4,
+        1,
+        27,
+        30
+      ],
+      "opaque": 474
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "q",
+      "size": 64,
+      "bounds": [
+        9,
+        2,
+        54,
+        61
+      ],
+      "opaque": 1818
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "q",
+      "size": 128,
+      "bounds": [
+        19,
+        4,
+        108,
+        124
+      ],
+      "opaque": 7081
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "q",
+      "size": 256,
+      "bounds": [
+        37,
+        8,
+        218,
+        248
+      ],
+      "opaque": 27862
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "r",
+      "size": 32,
+      "bounds": [
+        5,
+        5,
+        26,
+        30
+      ],
+      "opaque": 435
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "r",
+      "size": 64,
+      "bounds": [
+        9,
+        10,
+        54,
+        61
+      ],
+      "opaque": 1699
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "r",
+      "size": 128,
+      "bounds": [
+        19,
+        21,
+        108,
+        124
+      ],
+      "opaque": 6660
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "r",
+      "size": 256,
+      "bounds": [
+        39,
+        43,
+        216,
+        248
+      ],
+      "opaque": 26302
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "b",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 381
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "b",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        61
+      ],
+      "opaque": 1471
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "b",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        124
+      ],
+      "opaque": 5800
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "b",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        248
+      ],
+      "opaque": 22954
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "n",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        30
+      ],
+      "opaque": 481
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "n",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        61
+      ],
+      "opaque": 1860
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "n",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        124
+      ],
+      "opaque": 7347
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "n",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        248
+      ],
+      "opaque": 29104
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "p",
+      "size": 32,
+      "bounds": [
+        5,
+        4,
+        26,
+        30
+      ],
+      "opaque": 374
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "p",
+      "size": 64,
+      "bounds": [
+        9,
+        9,
+        54,
+        61
+      ],
+      "opaque": 1448
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "p",
+      "size": 128,
+      "bounds": [
+        19,
+        19,
+        108,
+        124
+      ],
+      "opaque": 5675
+    },
+    {
+      "theme": "light",
+      "color": "b",
+      "kind": "p",
+      "size": 256,
+      "bounds": [
+        39,
+        38,
+        216,
+        248
+      ],
+      "opaque": 22430
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "k",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 435
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "k",
+      "size": 64,
+      "bounds": [
+        9,
+        4,
+        54,
+        59
+      ],
+      "opaque": 1685
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "k",
+      "size": 128,
+      "bounds": [
+        19,
+        9,
+        108,
+        119
+      ],
+      "opaque": 6548
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "k",
+      "size": 256,
+      "bounds": [
+        39,
+        19,
+        216,
+        239
+      ],
+      "opaque": 25903
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "q",
+      "size": 32,
+      "bounds": [
+        4,
+        1,
+        27,
+        29
+      ],
+      "opaque": 454
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "q",
+      "size": 64,
+      "bounds": [
+        9,
+        2,
+        54,
+        59
+      ],
+      "opaque": 1742
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "q",
+      "size": 128,
+      "bounds": [
+        19,
+        4,
+        108,
+        119
+      ],
+      "opaque": 6747
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "q",
+      "size": 256,
+      "bounds": [
+        37,
+        8,
+        218,
+        239
+      ],
+      "opaque": 26592
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "r",
+      "size": 32,
+      "bounds": [
+        5,
+        5,
+        26,
+        29
+      ],
+      "opaque": 415
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "r",
+      "size": 64,
+      "bounds": [
+        9,
+        10,
+        54,
+        59
+      ],
+      "opaque": 1623
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "r",
+      "size": 128,
+      "bounds": [
+        19,
+        21,
+        108,
+        119
+      ],
+      "opaque": 6326
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "r",
+      "size": 256,
+      "bounds": [
+        39,
+        43,
+        216,
+        239
+      ],
+      "opaque": 25032
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "b",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 361
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "b",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        59
+      ],
+      "opaque": 1396
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "b",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        119
+      ],
+      "opaque": 5468
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "b",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        239
+      ],
+      "opaque": 21690
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "n",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 461
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "n",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        59
+      ],
+      "opaque": 1784
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "n",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        119
+      ],
+      "opaque": 7013
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "n",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        239
+      ],
+      "opaque": 27834
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "p",
+      "size": 32,
+      "bounds": [
+        5,
+        4,
+        26,
+        29
+      ],
+      "opaque": 354
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "p",
+      "size": 64,
+      "bounds": [
+        9,
+        9,
+        54,
+        59
+      ],
+      "opaque": 1372
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "p",
+      "size": 128,
+      "bounds": [
+        19,
+        19,
+        108,
+        119
+      ],
+      "opaque": 5341
+    },
+    {
+      "theme": "tournament",
+      "color": "w",
+      "kind": "p",
+      "size": 256,
+      "bounds": [
+        39,
+        38,
+        216,
+        239
+      ],
+      "opaque": 21160
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "k",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 435
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "k",
+      "size": 64,
+      "bounds": [
+        9,
+        4,
+        54,
+        59
+      ],
+      "opaque": 1685
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "k",
+      "size": 128,
+      "bounds": [
+        19,
+        9,
+        108,
+        119
+      ],
+      "opaque": 6548
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "k",
+      "size": 256,
+      "bounds": [
+        39,
+        19,
+        216,
+        239
+      ],
+      "opaque": 25903
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "q",
+      "size": 32,
+      "bounds": [
+        4,
+        1,
+        27,
+        29
+      ],
+      "opaque": 454
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "q",
+      "size": 64,
+      "bounds": [
+        9,
+        2,
+        54,
+        59
+      ],
+      "opaque": 1742
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "q",
+      "size": 128,
+      "bounds": [
+        19,
+        4,
+        108,
+        119
+      ],
+      "opaque": 6747
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "q",
+      "size": 256,
+      "bounds": [
+        37,
+        8,
+        218,
+        239
+      ],
+      "opaque": 26592
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "r",
+      "size": 32,
+      "bounds": [
+        5,
+        5,
+        26,
+        29
+      ],
+      "opaque": 415
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "r",
+      "size": 64,
+      "bounds": [
+        9,
+        10,
+        54,
+        59
+      ],
+      "opaque": 1623
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "r",
+      "size": 128,
+      "bounds": [
+        19,
+        21,
+        108,
+        119
+      ],
+      "opaque": 6326
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "r",
+      "size": 256,
+      "bounds": [
+        39,
+        43,
+        216,
+        239
+      ],
+      "opaque": 25032
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "b",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 361
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "b",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        59
+      ],
+      "opaque": 1396
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "b",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        119
+      ],
+      "opaque": 5468
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "b",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        239
+      ],
+      "opaque": 21690
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "n",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 461
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "n",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        59
+      ],
+      "opaque": 1784
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "n",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        119
+      ],
+      "opaque": 7013
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "n",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        239
+      ],
+      "opaque": 27834
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "p",
+      "size": 32,
+      "bounds": [
+        5,
+        4,
+        26,
+        29
+      ],
+      "opaque": 354
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "p",
+      "size": 64,
+      "bounds": [
+        9,
+        9,
+        54,
+        59
+      ],
+      "opaque": 1372
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "p",
+      "size": 128,
+      "bounds": [
+        19,
+        19,
+        108,
+        119
+      ],
+      "opaque": 5341
+    },
+    {
+      "theme": "tournament",
+      "color": "b",
+      "kind": "p",
+      "size": 256,
+      "bounds": [
+        39,
+        38,
+        216,
+        239
+      ],
+      "opaque": 21160
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "k",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 435
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "k",
+      "size": 64,
+      "bounds": [
+        9,
+        4,
+        54,
+        59
+      ],
+      "opaque": 1685
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "k",
+      "size": 128,
+      "bounds": [
+        19,
+        9,
+        108,
+        119
+      ],
+      "opaque": 6548
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "k",
+      "size": 256,
+      "bounds": [
+        39,
+        19,
+        216,
+        239
+      ],
+      "opaque": 25903
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "q",
+      "size": 32,
+      "bounds": [
+        4,
+        1,
+        27,
+        29
+      ],
+      "opaque": 454
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "q",
+      "size": 64,
+      "bounds": [
+        9,
+        2,
+        54,
+        59
+      ],
+      "opaque": 1742
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "q",
+      "size": 128,
+      "bounds": [
+        19,
+        4,
+        108,
+        119
+      ],
+      "opaque": 6747
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "q",
+      "size": 256,
+      "bounds": [
+        37,
+        8,
+        218,
+        239
+      ],
+      "opaque": 26592
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "r",
+      "size": 32,
+      "bounds": [
+        5,
+        5,
+        26,
+        29
+      ],
+      "opaque": 415
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "r",
+      "size": 64,
+      "bounds": [
+        9,
+        10,
+        54,
+        59
+      ],
+      "opaque": 1623
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "r",
+      "size": 128,
+      "bounds": [
+        19,
+        21,
+        108,
+        119
+      ],
+      "opaque": 6326
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "r",
+      "size": 256,
+      "bounds": [
+        39,
+        43,
+        216,
+        239
+      ],
+      "opaque": 25032
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "b",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 361
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "b",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        59
+      ],
+      "opaque": 1396
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "b",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        119
+      ],
+      "opaque": 5468
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "b",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        239
+      ],
+      "opaque": 21690
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "n",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 461
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "n",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        59
+      ],
+      "opaque": 1784
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "n",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        119
+      ],
+      "opaque": 7013
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "n",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        239
+      ],
+      "opaque": 27834
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "p",
+      "size": 32,
+      "bounds": [
+        5,
+        4,
+        26,
+        29
+      ],
+      "opaque": 354
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "p",
+      "size": 64,
+      "bounds": [
+        9,
+        9,
+        54,
+        59
+      ],
+      "opaque": 1372
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "p",
+      "size": 128,
+      "bounds": [
+        19,
+        19,
+        108,
+        119
+      ],
+      "opaque": 5341
+    },
+    {
+      "theme": "contrast",
+      "color": "w",
+      "kind": "p",
+      "size": 256,
+      "bounds": [
+        39,
+        38,
+        216,
+        239
+      ],
+      "opaque": 21160
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "k",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 435
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "k",
+      "size": 64,
+      "bounds": [
+        9,
+        4,
+        54,
+        59
+      ],
+      "opaque": 1685
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "k",
+      "size": 128,
+      "bounds": [
+        19,
+        9,
+        108,
+        119
+      ],
+      "opaque": 6548
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "k",
+      "size": 256,
+      "bounds": [
+        39,
+        19,
+        216,
+        239
+      ],
+      "opaque": 25903
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "q",
+      "size": 32,
+      "bounds": [
+        4,
+        1,
+        27,
+        29
+      ],
+      "opaque": 454
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "q",
+      "size": 64,
+      "bounds": [
+        9,
+        2,
+        54,
+        59
+      ],
+      "opaque": 1742
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "q",
+      "size": 128,
+      "bounds": [
+        19,
+        4,
+        108,
+        119
+      ],
+      "opaque": 6747
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "q",
+      "size": 256,
+      "bounds": [
+        37,
+        8,
+        218,
+        239
+      ],
+      "opaque": 26592
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "r",
+      "size": 32,
+      "bounds": [
+        5,
+        5,
+        26,
+        29
+      ],
+      "opaque": 415
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "r",
+      "size": 64,
+      "bounds": [
+        9,
+        10,
+        54,
+        59
+      ],
+      "opaque": 1623
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "r",
+      "size": 128,
+      "bounds": [
+        19,
+        21,
+        108,
+        119
+      ],
+      "opaque": 6326
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "r",
+      "size": 256,
+      "bounds": [
+        39,
+        43,
+        216,
+        239
+      ],
+      "opaque": 25032
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "b",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 361
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "b",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        59
+      ],
+      "opaque": 1396
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "b",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        119
+      ],
+      "opaque": 5468
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "b",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        239
+      ],
+      "opaque": 21690
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "n",
+      "size": 32,
+      "bounds": [
+        5,
+        2,
+        26,
+        29
+      ],
+      "opaque": 461
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "n",
+      "size": 64,
+      "bounds": [
+        9,
+        5,
+        54,
+        59
+      ],
+      "opaque": 1784
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "n",
+      "size": 128,
+      "bounds": [
+        19,
+        11,
+        108,
+        119
+      ],
+      "opaque": 7013
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "n",
+      "size": 256,
+      "bounds": [
+        39,
+        22,
+        216,
+        239
+      ],
+      "opaque": 27834
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "p",
+      "size": 32,
+      "bounds": [
+        5,
+        4,
+        26,
+        29
+      ],
+      "opaque": 354
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "p",
+      "size": 64,
+      "bounds": [
+        9,
+        9,
+        54,
+        59
+      ],
+      "opaque": 1372
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "p",
+      "size": 128,
+      "bounds": [
+        19,
+        19,
+        108,
+        119
+      ],
+      "opaque": 5341
+    },
+    {
+      "theme": "contrast",
+      "color": "b",
+      "kind": "p",
+      "size": 256,
+      "bounds": [
+        39,
+        38,
+        216,
+        239
+      ],
+      "opaque": 21160
+    }
+  ]
+}

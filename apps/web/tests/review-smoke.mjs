@@ -3,12 +3,12 @@ import {createServer} from 'node:http';
 import {readFile,mkdir,writeFile} from 'node:fs/promises';
 import {resolve,relative,extname} from 'node:path';
 import assert from 'node:assert/strict';
-const dist=resolve('dist-web'),MIME={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.wasm':'application/wasm'};
+const dist=resolve('dist-web'),MIME={'.html':'text/html; charset=utf-8','.js':'text/javascript','.css':'text/css','.svg':'image/svg+xml','.wav':'audio/wav','.woff2':'font/woff2','.wasm':'application/wasm'};
 await readFile(resolve(dist,'engine/stockfish-19-lite-single.wasm'));
 const server=createServer(async(req,res)=>{try{const path=new URL(req.url??'/','http://localhost').pathname,target=resolve(dist,'.'+(path==='/'?'/index.html':path));if(relative(dist,target).startsWith('..')){res.writeHead(403).end();return}const body=await readFile(target);res.writeHead(200,{'Content-Type':MIME[extname(target)]??'application/octet-stream','Cache-Control':'no-store'}).end(req.method==='HEAD'?undefined:body)}catch{res.writeHead(404).end()}});
 await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;
 const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
-const evidence='evidence/p04';await mkdir(evidence,{recursive:true});
+const evidence=process.env.REVIEW_EVIDENCE_DIR||'evidence/p04';await mkdir(evidence,{recursive:true});
 const cases=[],errors=[],workers=[],requests=[];
 const button=(p,name)=>p.getByRole('button',{name,exact:true});
 async function open(w=1366,h=900,touch=false){const ctx=await browser.newContext({viewport:{width:w,height:h},hasTouch:touch,isMobile:touch,deviceScaleFactor:1,locale:'ar'}),p=await ctx.newPage();connect(p);await p.goto(base);await p.locator('[data-square=e2]').waitFor();return {ctx,p}}

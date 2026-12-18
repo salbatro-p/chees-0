@@ -15,7 +15,7 @@ import {IndexedLearningStore} from './learning-idb.ts';
 import {LearningController} from './learning-controller.ts';
 import './learning.css';
 const store=new IndexedLearningStore();
-const glyphs={k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'};
+import {Brand,Piece,useAppearance} from './appearance.tsx';
 const names={k:'ملك',q:'وزير',r:'رخ',b:'فيل',n:'حصان',p:'بيدق'};
 const colorNames={w:'الأبيض',b:'الأسود'};
 const purposes:Record<Purpose,string>={diagnostic:'تشخيص',practice:'تدريب',transfer:'اختبار انتقال',review:'مراجعة مستحقة'};
@@ -25,6 +25,7 @@ type Timer={id:string;start:number|null;accumulated:number};
 function stamp(t:number){return new Intl.DateTimeFormat('ar',{dateStyle:'medium',timeStyle:'short'}).format(new Date(t))}
 function saveFile(name:string,raw:string){const url=URL.createObjectURL(new Blob([raw],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 export function Learning({theme,onBack}:{theme:string;onBack:()=>void}){
+ const {cue}=useAppearance();
  const [controller,setController]=useState<LearningController|null>(null),[state,setState]=useState<LearningState|null>(null),[error,setError]=useState(''),[busy,setBusy]=useState(false),[selectedSkill,setSelectedSkill]=useState<ActiveSkill>('F01');
  const [feedbackId,setFeedbackId]=useState<string|null>(null),[now,setNow]=useState(Date.now());
  const timer=useRef<Timer|null>(null),working=useRef(false);
@@ -62,16 +63,16 @@ export function Learning({theme,onBack}:{theme:string;onBack:()=>void}){
  }
  async function answer(a:Answer){
   const current=controller?.state.active;if(!current)return;
-  if(await act({type:'submit',attemptId:current.id,answer:a,elapsedMs:elapsed()}))setFeedbackId(current.id);
+  if(await act({type:'submit',attemptId:current.id,answer:a,elapsedMs:elapsed()})){setFeedbackId(current.id);const t=controller?.state.attempts.at(-1);cue(current.purpose==='diagnostic'||current.purpose==='transfer'?'confirm':t?.outcome==='correct'?'correct':'incorrect')}
  }
  async function skip(){const a=controller?.state.active;if(!a)return;if(await act({type:'skip',attemptId:a.id,elapsedMs:elapsed()}))setFeedbackId(a.id)}
- async function hint(){const a=controller?.state.active;if(a)await act({type:'hint',attemptId:a.id,elapsedMs:elapsed()})}
+ async function hint(){const a=controller?.state.active;if(a&&await act({type:'hint',attemptId:a.id,elapsedMs:elapsed()}))cue('hint')}
  async function back(){
   if(working.current)return;const a=controller?.state.active;
   if(a&&!await act({type:'checkpoint',attemptId:a.id,elapsedMs:elapsed()}))return;
   onBack()
  }
- const header=<header className="top"><div className="brand"><span className="monogram" aria-hidden="true">♞</span><div><strong>CHECKMATE ATELIER</strong><small>الأكاديمية</small></div></div><div className="header-actions"><button disabled={busy} onClick={()=>void back()}>العودة للعب</button></div></header>;
+ const header=<header className="top"><Brand subtitle="الأكاديمية"/><div className="header-actions"><button disabled={busy} onClick={()=>void back()}>العودة للعب</button></div></header>;
  if(!state)return <div className="app academy" data-theme={theme}>{header}<main><h1>الأكاديمية</h1><p role="status">{error||'استعادة ملف التعلم…'}</p>{error&&<button onClick={()=>void initialize()}>إعادة المحاولة</button>}</main></div>;
  const a=state.active,feedback=feedbackId?state.attempts.find(v=>v.id===feedbackId):undefined,current=a?item(a.itemId):feedback?item(feedback.itemId):null;
  const plan=buildPlan(state,now),all=allStats(state,now),selected=stats(state,selectedSkill,now);
@@ -143,7 +144,8 @@ export function Learning({theme,onBack}:{theme:string;onBack:()=>void}){
 function ExerciseBoard({item:i,enabled,blocked,feedback,onAnswer}:{item:Item;enabled:boolean;blocked:boolean;feedback?:Attempt|undefined;onAnswer:(a:Answer)=>Promise<void>}){
  const p=useMemo(()=>readPosition(i.fen),[i.fen]),flip=p.turn==='b';
  const [selected,setSelected]=useState<Square|null>(null),[focus,setFocus]=useState<Square>(flip?'e7':'e2'),[promotion,setPromotion]=useState<{from:Square;to:Square}|null>(null);
- const boardRef=useRef<HTMLDivElement|null>(null);
+ const boardRef=useRef<HTMLDivElement|null>(null),promotionRef=useRef<HTMLDivElement|null>(null);
+ useEffect(()=>{if(promotion)promotionRef.current?.querySelector('button')?.focus()},[promotion]);
  const proofMove=feedback&&i.proof.mode==='move'?(feedback.outcome==='correct'&&feedback.answer?.kind==='move'?feedback.answer.uci:i.proof.answers[0]):null;
  function pick(s:Square){
   if(!enabled||blocked||promotion)return;setFocus(s);const piece=p.pieces.find(x=>x.square===s);
@@ -158,7 +160,7 @@ function ExerciseBoard({item:i,enabled,blocked,feedback,onAnswer}:{item:Item;ena
  {Array.from({length:64},(_,k)=>{
   const row=Math.floor(k/8),col=k%8,s=squareAt(row,col,flip),piece=p.pieces.find(x=>x.square===s);
   const cls='square '+((row+col)%2?'dark':'light')+(selected===s&&enabled?' selected':'')+(proofMove&&(s===proofMove.slice(0,2)||s===proofMove.slice(2,4))?' solution-square':'');
-  const children=<>{col===0&&<span className="rank" aria-hidden="true">{s[1]}</span>}{row===7&&<span className="file" aria-hidden="true">{s[0]}</span>}{piece&&<span className={'piece '+(piece.color==='w'?'ivory':'ebony')} aria-hidden="true">{glyphs[piece.type]}</span>}</>;
+  const children=<>{col===0&&<span className="rank" aria-hidden="true">{s[1]}</span>}{row===7&&<span className="file" aria-hidden="true">{s[0]}</span>}{piece&&<Piece color={piece.color} kind={piece.type}/>} {piece?.type==='k'&&piece.color===p.turn&&p.check&&<span className="check-emblem" aria-hidden="true">!</span>}</>;
   if(!enabled)return <div key={s} className={cls+' readonly'} data-learning-square={s} role="img" aria-label={label(s)}>{children}</div>;
   return <button key={s} type="button" data-learning-square={s} tabIndex={focus===s?0:-1} aria-pressed={selected===s} aria-disabled={blocked} aria-label={label(s)} className={cls} onClick={()=>pick(s)} onKeyDown={e=>{
    if(e.key==='Escape'){setSelected(null);setPromotion(null);e.preventDefault();return}
@@ -167,6 +169,6 @@ function ExerciseBoard({item:i,enabled,blocked,feedback,onAnswer}:{item:Item;ena
    const f=squareAt(r,c,flip);setFocus(f);boardRef.current?.querySelector<HTMLButtonElement>('[data-learning-square="'+f+'"]')?.focus();
   }}>{children}</button>
  })}
- </div>{promotion&&enabled&&<div className="promotion" role="group" aria-label="ترقية البيدق"><b>اختر الترقية</b><div className="promotion-select">{(['q','r','b','n'] as Promotion[]).map(x=><button key={x} disabled={blocked} aria-label={names[x]} onClick={()=>{void onAnswer({kind:'move',uci:promotion.from+promotion.to+x});setPromotion(null)}}><span className="promo-icon">{glyphs[x]}</span><span>{names[x]}</span></button>)}</div><button onClick={()=>setPromotion(null)}>إلغاء</button></div>}</div>
+ </div>{promotion&&enabled&&<div ref={promotionRef} className="promotion" role="group" aria-label="ترقية البيدق" onKeyDown={e=>{if(e.key==='Escape'){e.stopPropagation();setPromotion(null);boardRef.current?.querySelector<HTMLButtonElement>('[data-learning-square="'+focus+'"]')?.focus()}else if(e.key==='Tab'){const buttons=[...e.currentTarget.querySelectorAll<HTMLButtonElement>('button:not(:disabled)')];if(buttons.length&&(e.shiftKey&&document.activeElement===buttons[0]||!e.shiftKey&&document.activeElement===buttons.at(-1))){e.preventDefault();(e.shiftKey?buttons.at(-1):buttons[0])?.focus()}}}}><b>اختر الترقية</b><div className="promotion-select">{(['q','r','b','n'] as Promotion[]).map(x=><button key={x} disabled={blocked} aria-label={names[x]} onClick={()=>{void onAnswer({kind:'move',uci:promotion.from+promotion.to+x});setPromotion(null)}}><Piece color={p.turn} kind={x} extra="promo-icon"/><span>{names[x]}</span></button>)}</div><button onClick={()=>setPromotion(null)}>إلغاء</button></div>}</div>
  <p className="learn-board-caption">حقوق التبييت: <b dir="ltr">{p.fen.split(' ')[2]}</b> · مربع الأخذ بالتجاوز: <b dir="ltr">{p.fen.split(' ')[3]}</b> (— لا حق متاح)</p></>
 }

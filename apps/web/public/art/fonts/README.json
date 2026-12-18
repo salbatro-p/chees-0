@@ -1,0 +1,26 @@
+{
+  "fonts": [
+    {
+      "path": "apps/web/public/art/fonts/NotoSansArabic-Regular.woff2",
+      "sourceFont": "NotoSansArabic-Regular.ttf",
+      "version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D arab -f none -a qsq -X \"\"",
+      "sourceSha256": "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+      "sha256": "a9df5a7cb8aa955b6ceb59710eb5c0fff1e03db50031f32f5102948545b3409e",
+      "bytes": 78672,
+      "license": "OFL-1.1",
+      "source": "Debian fonts-noto-core system distribution, format-only WOFF2 conversion; no contour modification"
+    },
+    {
+      "path": "apps/web/public/art/fonts/NotoSansArabic-Bold.woff2",
+      "sourceFont": "NotoSansArabic-Bold.ttf",
+      "version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D arab -f none -a qsq -X \"\"",
+      "sourceSha256": "ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952",
+      "sha256": "d319d4bdf56f0be80d88f6a4258ba9b58d4ccbd7388e882d86271b99522c3f0c",
+      "bytes": 81404,
+      "license": "OFL-1.1",
+      "source": "Debian fonts-noto-core system distribution, format-only WOFF2 conversion; no contour modification"
+    }
+  ],
+  "licenseFile": "LICENSE.txt",
+  "note": "Noto Sans Arabic; Google Inc./Google LLC; OFL-1.1. See bundled distribution copyright and license text."
+}

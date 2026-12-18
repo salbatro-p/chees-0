@@ -1,5 +1,10 @@
 # Change log
 
+## P05 Ember & Ivory original 2D presentation candidate — 2026-12-18
+- Replaced placeholder glyphs in play, learning, review, notebook and promotion choices with 48 original editable SVG pieces, four distinct appearance sets, deterministic original geometry/palettes, and 10 synthesized non-musical UI cues with checksum registry.
+- Integrated local Noto Sans Arabic WOFF2 regular/bold with distribution license, optional sound/volume, persistent themes and motion preferences, non-blocking committed-move motion, check badges and keyboard promotion improvements.
+- Added reproducible artwork validation and actual Chromium 45-case appearance matrix, 192 raster checks and measured desktop sampling; revalidated earlier modes. External usability, full accessibility and real-device release gates remain.
+
 ## P04 Review Studio & personal error notebook candidate — 2026-12-18
 - Added finished-game self-review before engine reveal, full legal history replay, bounded 120-ply preview batches, critical refinement with 3 MultiPV lines, same-root mover-perspective comparison, cancellation and legal arrow/branch navigation.
 - Added exact all-alternative mate/avoid-mate objective proofs, durable CAS error cards with game/ply provenance and spaced recall; separate deterministic original 24-item bank for one-shot new-position tests without crediting P03 mastery.

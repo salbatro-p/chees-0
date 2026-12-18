@@ -1,4 +1,4 @@
-name: Chess gameplay, engine, learning and review checks
+name: Chess gameplay, learning, review and art checks
 
 on:
   push:
@@ -34,6 +34,7 @@ jobs:
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
       - run: npm run test:learning:browser
+      - run: npm run test:appearance:browser
       # Pinned externally sourced WASM for internal tests only; never uploaded as an artifact.
       - name: Provision verified test engine
         run: |

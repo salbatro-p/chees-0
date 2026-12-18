@@ -1,7 +1,8 @@
 import React,{useEffect,useRef,useState} from 'react';
 import {squareAt,readPosition} from '../../../packages/chess-domain/src/rules.ts';
 import type {Square,Promotion,Color} from '../../../packages/chess-domain/src/rules.ts';
-const glyphs={k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'},names={k:'ملك',q:'وزير',r:'رخ',b:'فيل',n:'حصان',p:'بيدق'},colors={w:'الأبيض',b:'الأسود'};
+import {Piece} from './appearance.tsx';
+const names={k:'ملك',q:'وزير',r:'رخ',b:'فيل',n:'حصان',p:'بيدق'},colors={w:'الأبيض',b:'الأسود'};
 export function ReviewBoard({fen,flipped,enabled=false,busy=false,arrow,onMove}:{fen:string;flipped:boolean;enabled?:boolean;busy?:boolean;arrow?:string|null;onMove?:(uci:string)=>void}){
  const p=React.useMemo(()=>readPosition(fen),[fen]);const [from,setFrom]=useState<Square|null>(null),[focus,setFocus]=useState<Square>(flipped?'e7':'e2'),[promo,setPromo]=useState<string[]>([]);
  const ref=useRef<HTMLDivElement>(null),dialog=useRef<HTMLDivElement>(null);
@@ -19,8 +20,8 @@ export function ReviewBoard({fen,flipped,enabled=false,busy=false,arrow,onMove}:
  <div ref={ref} className="board" dir="ltr" aria-label="رقعة المراجعة">{Array.from({length:64},(_,i)=>{const row=Math.floor(i/8),col=i%8,s=squareAt(row,col,flipped),piece=p.pieces.find(v=>v.square===s),target=enabled&&p.legal.some(m=>m.from===from&&m.to===s);
  return <button type="button" key={s} data-square={s} tabIndex={focus===s?0:-1} aria-pressed={from===s} aria-disabled={!enabled||busy} aria-label={s+' '+(piece?names[piece.type]+' '+colors[piece.color]:'فارغ')} className={'square '+((row+col)%2?'dark':'light')+(from===s?' selected':'')+(target?' target':'')} onClick={()=>pick(s)} onKeyDown={e=>{
  if(e.key==='Escape'){setFrom(null);setPromo([]);return}const d:Record<string,[number,number]>={ArrowUp:[-1,0],ArrowDown:[1,0],ArrowLeft:[0,-1],ArrowRight:[0,1]};const m=d[e.key];if(!m)return;e.preventDefault();const r=row+m[0],c=col+m[1];if(r<0||r>=8||c<0||c>=8)return;const next=squareAt(r,c,flipped);setFocus(next);ref.current?.querySelector<HTMLButtonElement>('[data-square="'+next+'"]')?.focus()
- }}>{col===0&&<span className="rank">{s[1]}</span>}{row===7&&<span className="file">{s[0]}</span>}{piece&&<span className={'piece '+(piece.color==='w'?'ivory':'ebony')}>{glyphs[piece.type]}</span>}</button>})}</div>
+ }}>{col===0&&<span className="rank">{s[1]}</span>}{row===7&&<span className="file">{s[0]}</span>}{piece&&<Piece color={piece.color} kind={piece.type}/>} {piece?.type==='k'&&piece.color===p.turn&&p.check&&<span className="check-emblem" aria-hidden="true">!</span>}</button>})}</div>
  {a&&b&&<div aria-hidden="true" className="review-arrow" data-uci={legalArrow} style={{left:a.x+'%',top:a.y+'%',width:Math.hypot(b.x-a.x,b.y-a.y)+'%',transform:'rotate('+Math.atan2(b.y-a.y,b.x-a.x)+'rad)'}}/>}
- {promo.length>0&&<div role="dialog" aria-label="اختر الترقية" ref={dialog} className="review-promotion"><b>اختر قطعة الترقية</b><div>{promo.map(u=><button key={u} onClick={()=>{onMove?.(u);setPromo([]);setFrom(null)}}>{names[u[4] as Promotion]}</button>)}</div><button onClick={()=>setPromo([])}>إلغاء</button></div>}
+ {promo.length>0&&<div role="dialog" aria-label="اختر الترقية" ref={dialog} className="review-promotion" onKeyDown={e=>{if(e.key==='Escape'){e.stopPropagation();setPromo([]);ref.current?.querySelector<HTMLButtonElement>('[data-square="'+focus+'"]')?.focus()}else if(e.key==='Tab'){const buttons=[...e.currentTarget.querySelectorAll<HTMLButtonElement>('button:not(:disabled)')];if(buttons.length&&(e.shiftKey&&document.activeElement===buttons[0]||!e.shiftKey&&document.activeElement===buttons.at(-1))){e.preventDefault();(e.shiftKey?buttons.at(-1):buttons[0])?.focus()}}}}><b>اختر قطعة الترقية</b><div>{promo.map(u=><button key={u} onClick={()=>{onMove?.(u);setPromo([]);setFrom(null)}}><Piece color={p.turn} kind={u[4] as Promotion} extra="promo-piece"/>{names[u[4] as Promotion]}</button>)}</div><button onClick={()=>setPromo([])}>إلغاء</button></div>}
  </div></div></div>
 }
