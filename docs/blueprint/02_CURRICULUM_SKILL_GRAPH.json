@@ -1,0 +1,1866 @@
+{
+  "schema_version": "1.0.0",
+  "status": "curriculum_design_seed_not_approved_content",
+  "languages": [
+    "ar",
+    "en",
+    "tr"
+  ],
+  "language_note": "Arabic titles/objectives only. Translations required before release.",
+  "mastery_policy_note": "Proposed thresholds, to calibrate in pilot; do not interpret as scientifically validated.",
+  "skills": [
+    {
+      "id": "F01",
+      "stage": "foundation",
+      "domain": "rules",
+      "title_ar": "حركة القطع والأخذ",
+      "prerequisites": [],
+      "objective_ar": "تنفيذ حركة قانونية لكل شكل وتحديد عدم الشرعية",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "F02",
+      "stage": "foundation",
+      "domain": "safety",
+      "title_ar": "التهديد والقطع غير المحمية",
+      "prerequisites": [
+        "F01"
+      ],
+      "objective_ar": "كشف التهديدات قبل النقلات وتجنب خسارة قطعة مجانية",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "F03",
+      "stage": "foundation",
+      "domain": "rules",
+      "title_ar": "الكش والنجاة من الكش",
+      "prerequisites": [
+        "F01"
+      ],
+      "objective_ar": "تمييز الأخذ والحجب وهروب الملك",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "F04",
+      "stage": "foundation",
+      "domain": "rules",
+      "title_ar": "التبييت",
+      "prerequisites": [
+        "F03"
+      ],
+      "objective_ar": "تمييز التبييت القانوني وغير القانوني",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "F05",
+      "stage": "foundation",
+      "domain": "rules",
+      "title_ar": "الأخذ بالتجاوز والترقية",
+      "prerequisites": [
+        "F01"
+      ],
+      "objective_ar": "تنفيذ en passant والترقية بكل الخيارات",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "F06",
+      "stage": "foundation",
+      "domain": "rules",
+      "title_ar": "كش مات وردب وتعادل",
+      "prerequisites": [
+        "F03"
+      ],
+      "objective_ar": "تمييز نتائج المباراة المختلفة",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "F07",
+      "stage": "foundation",
+      "domain": "tactics",
+      "title_ar": "مات بنقلة واحدة",
+      "prerequisites": [
+        "F06"
+      ],
+      "objective_ar": "إيجاد مات قانوني مستقل",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "F08",
+      "stage": "foundation",
+      "domain": "endgames",
+      "title_ar": "مات الملك والوزير",
+      "prerequisites": [
+        "F06"
+      ],
+      "objective_ar": "إحراز المات دون ردب من بدايات مختلفة",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E02",
+      "stage": "foundation",
+      "domain": "endgames",
+      "title_ar": "مات الملك والرخ",
+      "prerequisites": [
+        "F06"
+      ],
+      "objective_ar": "حصر الملك وإتمام المات ضد دفاع قانوني",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "O01",
+      "stage": "foundation",
+      "domain": "opening",
+      "title_ar": "المركز والتطوير والتبييت",
+      "prerequisites": [
+        "F04",
+        "F02"
+      ],
+      "objective_ar": "اختيار تطوير آمن والتحكم بالمركز",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "C01",
+      "stage": "novice",
+      "domain": "calculation",
+      "title_ar": "الكش والأخذ والتهديد",
+      "prerequisites": [
+        "F02",
+        "F03"
+      ],
+      "objective_ar": "فحص مرشحات forcing والرد الأقوى",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T01",
+      "stage": "novice",
+      "domain": "tactics",
+      "title_ar": "الهجوم المزدوج",
+      "prerequisites": [
+        "C01"
+      ],
+      "objective_ar": "تمييز هجوم على هدفين بعد رد الخصم",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T03",
+      "stage": "novice",
+      "domain": "tactics",
+      "title_ar": "الشوكة",
+      "prerequisites": [
+        "T01"
+      ],
+      "objective_ar": "إيجاد شوكة مربحة في اختبار مختلط",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T04",
+      "stage": "novice",
+      "domain": "tactics",
+      "title_ar": "التثبيت",
+      "prerequisites": [
+        "C01"
+      ],
+      "objective_ar": "التمييز بين التثبيت المطلق والنسبي",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T05",
+      "stage": "novice",
+      "domain": "tactics",
+      "title_ar": "السيخ",
+      "prerequisites": [
+        "T04"
+      ],
+      "objective_ar": "تحديد ترتيب القطعتين واستغلال الخط",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T06",
+      "stage": "novice",
+      "domain": "tactics",
+      "title_ar": "الهجوم المكتشف",
+      "prerequisites": [
+        "C01"
+      ],
+      "objective_ar": "كشف هجوم بفتح خط",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T07",
+      "stage": "novice",
+      "domain": "tactics",
+      "title_ar": "الكش المزدوج",
+      "prerequisites": [
+        "T06"
+      ],
+      "objective_ar": "حصر الرد القانوني ومعالجة التهديد",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T08",
+      "stage": "novice",
+      "domain": "tactics",
+      "title_ar": "مات الصف الخلفي",
+      "prerequisites": [
+        "F07"
+      ],
+      "objective_ar": "حماية الملك واكتشاف المات دون تسمية مسبقة",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "C02",
+      "stage": "novice",
+      "domain": "calculation",
+      "title_ar": "المقارنة بين مرشحين",
+      "prerequisites": [
+        "C01"
+      ],
+      "objective_ar": "ذكر الرد الأقوى ومقارنة الناتج",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E03",
+      "stage": "novice",
+      "domain": "endgames",
+      "title_ar": "قاعدة مربع البيدق",
+      "prerequisites": [
+        "F01"
+      ],
+      "objective_ar": "تحديد قدرة الملك على الإمساك ببيدق",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E04",
+      "stage": "novice",
+      "domain": "endgames",
+      "title_ar": "المواجهة بين الملكين",
+      "prerequisites": [
+        "F06"
+      ],
+      "objective_ar": "اختيار المعارضة الملائمة للموضع وبيان سببها",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E05",
+      "stage": "novice",
+      "domain": "endgames",
+      "title_ar": "المربعات الرئيسية",
+      "prerequisites": [
+        "E04"
+      ],
+      "objective_ar": "تمييز المربعات الحاسمة في نهاية ملك وبيدق",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E06",
+      "stage": "novice",
+      "domain": "endgames",
+      "title_ar": "ملك وبيدق ضد ملك",
+      "prerequisites": [
+        "E03",
+        "E05"
+      ],
+      "objective_ar": "الترقية أو التعادل ضد دفاع مضبوط",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E07",
+      "stage": "novice",
+      "domain": "endgames",
+      "title_ar": "البيادق المارة",
+      "prerequisites": [
+        "E06"
+      ],
+      "objective_ar": "حساب سباق بيدقين من أمثلة جديدة",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S01",
+      "stage": "novice",
+      "domain": "strategy",
+      "title_ar": "سلامة الملك ونشاط القطع",
+      "prerequisites": [
+        "O01",
+        "F02"
+      ],
+      "objective_ar": "شرح لماذا قطعة نشطة أو ملك آمن",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S02",
+      "stage": "novice",
+      "domain": "strategy",
+      "title_ar": "تحسين أسوأ قطعة",
+      "prerequisites": [
+        "S01"
+      ],
+      "objective_ar": "اقتراح نقلة مع سبب موضوعي",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "O02",
+      "stage": "novice",
+      "domain": "opening",
+      "title_ar": "أفكار الإيطالية",
+      "prerequisites": [
+        "O01",
+        "C01"
+      ],
+      "objective_ar": "التصرف بعد نقلة غير مألوفة للخصم",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "O03",
+      "stage": "novice",
+      "domain": "opening",
+      "title_ar": "دفاع أسود ضد e4",
+      "prerequisites": [
+        "O01"
+      ],
+      "objective_ar": "شرح بنية مركزية واختيار رد طبيعي",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "O04",
+      "stage": "novice",
+      "domain": "opening",
+      "title_ar": "دفاع أسود ضد d4",
+      "prerequisites": [
+        "O01"
+      ],
+      "objective_ar": "تطوير القطع مع فهم التوتر المركزي",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T09",
+      "stage": "intermediate",
+      "domain": "tactics",
+      "title_ar": "إزالة المدافع",
+      "prerequisites": [
+        "T04",
+        "T06"
+      ],
+      "objective_ar": "تفسير المدافع وانهيار الحماية بعد الأخذ",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T10",
+      "stage": "intermediate",
+      "domain": "tactics",
+      "title_ar": "تشتيت المدافع",
+      "prerequisites": [
+        "T09"
+      ],
+      "objective_ar": "إجبار المدافع على ترك هدف",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T11",
+      "stage": "intermediate",
+      "domain": "tactics",
+      "title_ar": "الاستدراج",
+      "prerequisites": [
+        "T10"
+      ],
+      "objective_ar": "جذب قطعة إلى مربع ضعف",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T12",
+      "stage": "intermediate",
+      "domain": "tactics",
+      "title_ar": "التحميل الزائد",
+      "prerequisites": [
+        "T09"
+      ],
+      "objective_ar": "تمييز المدافع المكلف بوظيفتين",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T13",
+      "stage": "intermediate",
+      "domain": "tactics",
+      "title_ar": "النقلة الوسيطة",
+      "prerequisites": [
+        "C02"
+      ],
+      "objective_ar": "إيجاد forcing move قبل الاستعادة الطبيعية",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "T14",
+      "stage": "intermediate",
+      "domain": "tactics",
+      "title_ar": "التضحية المحسوبة",
+      "prerequisites": [
+        "T11",
+        "T13"
+      ],
+      "objective_ar": "حساب التعويض والرد الأفضل بلا تخمين",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "C03",
+      "stage": "intermediate",
+      "domain": "calculation",
+      "title_ar": "شجرة الحساب",
+      "prerequisites": [
+        "C02"
+      ],
+      "objective_ar": "استبعاد الفروع الرديئة دون إغفال رد حاسم",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "C04",
+      "stage": "intermediate",
+      "domain": "calculation",
+      "title_ar": "التقييم في نهاية الفرع",
+      "prerequisites": [
+        "C03",
+        "S01"
+      ],
+      "objective_ar": "مقارنة مادة ونشاط وملك وبنية",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E08",
+      "stage": "intermediate",
+      "domain": "endgames",
+      "title_ar": "نهايات البيادق المركبة",
+      "prerequisites": [
+        "E07",
+        "C02"
+      ],
+      "objective_ar": "حساب الاختراقات والسباقات",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E09",
+      "stage": "intermediate",
+      "domain": "endgames",
+      "title_ar": "نشاط الرخ والملك",
+      "prerequisites": [
+        "E02",
+        "S01"
+      ],
+      "objective_ar": "تفعيل الرخ خلف البيدق",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S03",
+      "stage": "intermediate",
+      "domain": "strategy",
+      "title_ar": "الأعمدة المفتوحة",
+      "prerequisites": [
+        "S02"
+      ],
+      "objective_ar": "اختيار ملف مفيد للرخ",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S04",
+      "stage": "intermediate",
+      "domain": "strategy",
+      "title_ar": "بنية البيادق",
+      "prerequisites": [
+        "S01"
+      ],
+      "objective_ar": "تمييز المعزولة والمضاعفة والمتأخرة",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S05",
+      "stage": "intermediate",
+      "domain": "strategy",
+      "title_ar": "المربعات الضعيفة والارتكاز",
+      "prerequisites": [
+        "S04"
+      ],
+      "objective_ar": "تحديد outpost وآلية بلوغه",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S06",
+      "stage": "intermediate",
+      "domain": "strategy",
+      "title_ar": "الفيل الجيد والسيئ",
+      "prerequisites": [
+        "S04"
+      ],
+      "objective_ar": "تقييم الفيل بالنسبة لهيكل البيادق",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S07",
+      "stage": "intermediate",
+      "domain": "strategy",
+      "title_ar": "التبادل والتحويل",
+      "prerequisites": [
+        "C04",
+        "S06"
+      ],
+      "objective_ar": "تفسير أثر التبادل في النهاية",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S08",
+      "stage": "intermediate",
+      "domain": "strategy",
+      "title_ar": "المساحة واختراق البيادق",
+      "prerequisites": [
+        "S04"
+      ],
+      "objective_ar": "اختيار وقت اختراق قابل للتبرير",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "D01",
+      "stage": "intermediate",
+      "domain": "defense",
+      "title_ar": "الدفاع النشط",
+      "prerequisites": [
+        "C04",
+        "S01"
+      ],
+      "objective_ar": "المقارنة بين رد سلبي ومبادرة دفاعية",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "O05",
+      "stage": "intermediate",
+      "domain": "opening",
+      "title_ar": "مكتبة مصغرة",
+      "prerequisites": [
+        "O02",
+        "O03",
+        "O04",
+        "S04"
+      ],
+      "objective_ar": "اختيار خطوط قليلة وفهم الخطط",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E10",
+      "stage": "advanced",
+      "domain": "endgames",
+      "title_ar": "Lucena",
+      "prerequisites": [
+        "E09"
+      ],
+      "objective_ar": "بناء الجسر من وضعيات معتمدة",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E11",
+      "stage": "advanced",
+      "domain": "endgames",
+      "title_ar": "Philidor",
+      "prerequisites": [
+        "E09"
+      ],
+      "objective_ar": "الدفاع على الصف الثالث وتجنب الأخطاء",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E12",
+      "stage": "advanced",
+      "domain": "endgames",
+      "title_ar": "نهايات الفيل والحصان",
+      "prerequisites": [
+        "E08",
+        "S06"
+      ],
+      "objective_ar": "اختيار المربع والنشاط الصحيحين",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "E13",
+      "stage": "advanced",
+      "domain": "endgames",
+      "title_ar": "نهايات استراتيجية",
+      "prerequisites": [
+        "E10",
+        "E11",
+        "E12"
+      ],
+      "objective_ar": "تقييم تحويل تفوق صغير",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "C05",
+      "stage": "advanced",
+      "domain": "calculation",
+      "title_ar": "حساب عميق متعدد المرشحين",
+      "prerequisites": [
+        "C04",
+        "T14"
+      ],
+      "objective_ar": "تدوين المرشحين والرد الحرج وتقييم الفرع",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S09",
+      "stage": "advanced",
+      "domain": "strategy",
+      "title_ar": "الوقاية",
+      "prerequisites": [
+        "D01",
+        "S08"
+      ],
+      "objective_ar": "توقع خطة الخصم وإبطالها",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S10",
+      "stage": "advanced",
+      "domain": "strategy",
+      "title_ar": "خلق نقطتي ضعف",
+      "prerequisites": [
+        "S05",
+        "S07"
+      ],
+      "objective_ar": "نقل الضغط بين هدفين",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S11",
+      "stage": "advanced",
+      "domain": "strategy",
+      "title_ar": "المناورة وإعادة التموضع",
+      "prerequisites": [
+        "S02",
+        "S09"
+      ],
+      "objective_ar": "تنفيذ خطة لعدة نقلات",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "S12",
+      "stage": "advanced",
+      "domain": "strategy",
+      "title_ar": "توازنات ديناميكية",
+      "prerequisites": [
+        "S08",
+        "T14"
+      ],
+      "objective_ar": "تقدير المبادرة مقابل المادة",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "O06",
+      "stage": "advanced",
+      "domain": "opening",
+      "title_ar": "بنى نموذجية وفروع بديلة",
+      "prerequisites": [
+        "O05",
+        "S12"
+      ],
+      "objective_ar": "فهم الخطوط المتفرعة والمواقف الناتجة",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "D02",
+      "stage": "advanced",
+      "domain": "defense",
+      "title_ar": "إنقاذ وضعيات صعبة",
+      "prerequisites": [
+        "D01",
+        "E13"
+      ],
+      "objective_ar": "إيجاد مصادر تعادل/مقاومة قانونية",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "X01",
+      "stage": "competitive",
+      "domain": "transfer",
+      "title_ar": "اختبار النقل إلى مباراة",
+      "prerequisites": [
+        "C02",
+        "S01"
+      ],
+      "objective_ar": "إظهار المهارة في مباريات مستقلة مع فرص تطبيق",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "X02",
+      "stage": "competitive",
+      "domain": "competition",
+      "title_ar": "إدارة وقت المباراة",
+      "prerequisites": [
+        "C05"
+      ],
+      "objective_ar": "توزيع وقت القرار دون تعجل أو إسراف",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "X03",
+      "stage": "competitive",
+      "domain": "competition",
+      "title_ar": "تحضير خصم افتراضي",
+      "prerequisites": [
+        "O06"
+      ],
+      "objective_ar": "إعداد أفكار دون مساعدة حية",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "X04",
+      "stage": "competitive",
+      "domain": "competition",
+      "title_ar": "محاكاة بطولة تدريبية",
+      "prerequisites": [
+        "X02",
+        "X01"
+      ],
+      "objective_ar": "استكمال جولات وتحليلها وتعديل الخطة",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    },
+    {
+      "id": "X05",
+      "stage": "competitive",
+      "domain": "competition",
+      "title_ar": "تحليل مباريات نموذجية",
+      "prerequisites": [
+        "S12",
+        "E13"
+      ],
+      "objective_ar": "اقتراح خطة ثم مقارنة دليل موثوق",
+      "content_status": "planned",
+      "assessment": {
+        "min_unassisted_new": 10,
+        "rolling_correct_target": 0.8,
+        "transfer_test_min_correct": 4,
+        "transfer_test_total": 5,
+        "review_intervals_days": [
+          1,
+          3,
+          7,
+          14,
+          30
+        ]
+      },
+      "item_sets": {
+        "lesson_examples": [],
+        "practice_items": [],
+        "held_out_transfer_items": []
+      }
+    }
+  ]
+}
