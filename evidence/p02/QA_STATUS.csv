@@ -1,0 +1,7 @@
+test_id,status,scope,evidence,remaining
+QA-019,PASS,Real Node UCI and Chromium worker startup ready search cancel error timeout restart,real-engine.json; browser-engine.json; check-output.txt,Device resource and browser diversity gate
+QA-020,PASS,Generation isolation and stale match replacement; revision identity; no illegal moves,check-output.txt; browser-engine.json,Extended stress on actual devices
+QA-021,PARTIAL,1000 seeded actual engine trajectories capped at 12 ply and 96 nodes; 12 actual profile paths capped at 24 ply,seeded-stress.json; real-engine.json,1000 completed representative games with production profiles
+QA-022,PARTIAL,Paired synthetic 24-position finite-engine baseline and bootstrap CI; no Elo labels,calibration.json,Fully representative independent corpus and paired completed match outcomes with tighter intervals
+QA-023,NOT_RUN,No licensed held-out human dataset or human model,../../docs/engineering/p02/README_AR.md,Human move distribution and performance study
+QA-024,PASS,Immutable seed profile style color and engine source across replay and reload,check-output.txt; browser-engine.json,No rated/online use

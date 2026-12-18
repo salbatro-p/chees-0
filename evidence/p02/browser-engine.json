@@ -1,0 +1,40 @@
+{
+  "scope": "Real Chromium worker, locally provisioned WASM; mobile viewport/touch emulated",
+  "browser": "158.0.8127.0",
+  "cases": [
+    {
+      "case": "actual worker MultiPV analysis, no board mutation, invalidates on move",
+      "pass": true
+    },
+    {
+      "case": "real reply, opponent profile fixed after reload, analysis unavailable live",
+      "pass": true
+    },
+    {
+      "case": "engine starts as White; human Black orientation and turn",
+      "pass": true
+    },
+    {
+      "case": "replace match during actual worker startup; stale result not committed; human cannot play bot color",
+      "pass": true
+    },
+    {
+      "case": "missing engine preflight preserves saved game",
+      "pass": true
+    },
+    {
+      "case": "worker failure, no silent fallback, retry real move",
+      "pass": true
+    },
+    {
+      "case": "timed game pause cancels pending engine turn; resume commits legal move",
+      "pass": true
+    },
+    {
+      "case": "390×844 touch-emulated real engine response and no horizontal overflow",
+      "pass": true
+    }
+  ],
+  "workerStarts": 7,
+  "pageErrors": []
+}

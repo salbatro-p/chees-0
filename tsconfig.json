@@ -31,6 +31,9 @@
     "apps/web/src/**/*.ts",
     "apps/web/src/**/*.tsx",
     "apps/web/tests/**/*.ts",
-    "packages/chess-domain/scripts/**/*.ts"
+    "packages/chess-domain/scripts/**/*.ts",
+    "packages/chess-ai/src/**/*.ts",
+    "packages/chess-ai/tests/**/*.ts",
+    "packages/chess-ai/scripts/**/*.ts"
   ]
 }

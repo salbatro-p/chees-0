@@ -12,3 +12,6 @@ __pycache__/
 *.local
 
 dist-web/
+
+# Opt-in local engine, not redistributed
+apps/web/public/engine/

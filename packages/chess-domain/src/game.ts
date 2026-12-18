@@ -1,14 +1,16 @@
 import { applyLegalMove, canonicalFen, INITIAL_FEN, opposite, readPosition, intentUci } from './rules.ts';
 import type { Color, Intent, Position } from './rules.ts';
+import { validateOpponent } from './opponent.ts';
+import type { Opponent } from './opponent.ts';
 import { deadByMaterial, deadByForcedProof, mateCapability, verifyMateWitness } from './adjudication.ts';
 
 export type Score='1-0'|'0-1'|'1/2-1/2';
 export type Reason='checkmate'|'stalemate'|'dead_material'|'dead_proven'|'fivefold'|'seventy_five'|'threefold_claim'|'fifty_move_claim'|'agreement'|'resignation'|'flag'|'flag_impossible'|'resignation_impossible'|'imported_result'|'local_settlement';
 export type Result=Readonly<{score:Score;reason:Reason;witness?:readonly string[]}>;
 export type ClockConfig=Readonly<{initialMs:number|null;incrementMs:number}>;
-export type Initial=Readonly<{id:string;fen:string;clock:ClockConfig;ruleset:'atelier-local-v1'}>;
+export type Initial=Readonly<{id:string;fen:string;clock:ClockConfig;ruleset:'atelier-local-v1';opponent?:Opponent}>;
 export type Command=(
- {type:'move';actor:Color;intent:Intent}|{type:'claim';actor:Color;basis:'threefold'|'fifty';prospective?:Intent}|
+ {type:'move';actor:Color;intent:Intent;source?:'human'|'engine'}|{type:'claim';actor:Color;source?:'human'|'engine';basis:'threefold'|'fifty';prospective?:Intent}|
  {type:'offer';actor:Color}|{type:'answer';actor:Color;accept:boolean}|{type:'resign';actor:Color}|
  {type:'pause'}|{type:'resume'}|{type:'tick'}|{type:'recover_pause'}|
  {type:'prove';witness:readonly string[]}|{type:'settle';score:Score}|{type:'import_result';score:Score}
@@ -20,7 +22,7 @@ export type Game=Readonly<{
  status:'paused'|'running'|'ended'|'adjudication';remaining:Readonly<{w:number|null;b:number|null}>;
  result:Result|null;offer:Color|null;pending:Readonly<{beneficiary:Color;cause:'flag'|'resignation'}>|null;
 }>;
-export type RejectReason='stale_revision'|'duplicate_request'|'invalid_command'|'terminal'|'paused'|'wrong_turn'|'illegal_move'|'promotion_required'|'invalid_claim'|'not_due'|'no_offer'|'wrong_actor'|'not_adjudication'|'invalid_witness';
+export type RejectReason='stale_revision'|'duplicate_request'|'invalid_command'|'terminal'|'paused'|'wrong_turn'|'illegal_move'|'promotion_required'|'invalid_claim'|'not_due'|'no_offer'|'wrong_actor'|'not_adjudication'|'invalid_witness'|'wrong_source';
 export type Dispatch={ok:true;game:Game}|{ok:false;reason:RejectReason};
 const win=(s:Color):Score=>s==='w'?'1-0':'0-1';
 const draw=(reason:Reason):Result=>({score:'1/2-1/2',reason});
@@ -33,11 +35,12 @@ function autoOutcome(p:Position,count:number):Result|null{
  if(p.halfmove>=150)return draw('seventy_five');
  return null;
 }
-export function createGame(id:string,fen=INITIAL_FEN,clock:ClockConfig={initialMs:null,incrementMs:0}):Game{
+export function createGame(id:string,fen=INITIAL_FEN,clock:ClockConfig={initialMs:null,incrementMs:0},opponent?:Opponent):Game{
  if(!/^[A-Za-z0-9_-]{1,64}$/.test(id)||!(clock.initialMs===null||(Number.isSafeInteger(clock.initialMs)&&clock.initialMs>=100&&clock.initialMs<=86_400_000))||
  !Number.isSafeInteger(clock.incrementMs)||clock.incrementMs<0||clock.incrementMs>600_000||(clock.initialMs===null&&clock.incrementMs!==0))throw new Error('invalid_game_config');
+ const fixed=opponent===undefined?undefined:validateOpponent(opponent);
  const normalized=canonicalFen(fen),position=readPosition(normalized),result=autoOutcome(position,1);
- return {initial:{id,fen:normalized,clock:{...clock},ruleset:'atelier-local-v1'},events:[],revision:0,position,repetition:{[position.key]:1},moves:[],
+ return {initial:{id,fen:normalized,clock:{...clock},ruleset:'atelier-local-v1',...(fixed?{opponent:fixed}:{})},events:[],revision:0,position,repetition:{[position.key]:1},moves:[],
  status:result?'ended':clock.initialMs===null?'running':'paused',remaining:{w:clock.initialMs,b:clock.initialMs},result,offer:null,pending:null};
 }
 export function availableClaims(game:Game){
@@ -68,8 +71,8 @@ function validCommand(value:unknown):value is Command{
  const c=value as Record<string,unknown>;
  if(typeof c.id!=='string'||!Number.isSafeInteger(c.expectedRevision)||Number(c.expectedRevision)<0)return false;
  switch(c.type){
- case 'move':return validColor(c.actor)&&validIntent(c.intent);
- case 'claim':return validColor(c.actor)&&(c.basis==='threefold'||c.basis==='fifty')&&(c.prospective===undefined||validIntent(c.prospective));
+ case 'move':return validColor(c.actor)&&validIntent(c.intent)&&(c.source===undefined||c.source==='human'||c.source==='engine');
+ case 'claim':return (c.source===undefined||c.source==='human'||c.source==='engine')&&validColor(c.actor)&&(c.basis==='threefold'||c.basis==='fifty')&&(c.prospective===undefined||validIntent(c.prospective));
  case 'offer':case 'resign':return validColor(c.actor);
  case 'answer':return validColor(c.actor)&&typeof c.accept==='boolean';
  case 'prove':return Array.isArray(c.witness)&&c.witness.length<=100&&c.witness.every(x=>typeof x==='string'&&/^[a-h][1-8][a-h][1-8][qrbn]?$/.test(x));
@@ -83,6 +86,12 @@ export function dispatch(game:Game,command:Command,elapsedMs:number):Dispatch{
  if(game.events.some(e=>e.command.id===command.id))return rejected('duplicate_request');
  if(command.expectedRevision!==game.revision)return rejected('stale_revision');
  if(game.status==='ended')return rejected('terminal');
+ const opp=game.initial.opponent;
+ if(command.type==='move'||command.type==='claim'){
+  const source=command.source??'human';
+  if(source!==(opp&&command.actor!==opp.human?'engine':'human'))return rejected('wrong_source');
+ }
+ if(opp&&(command.type==='offer'||command.type==='answer'||(command.type==='resign'&&command.actor!==opp.human)||command.type==='import_result'))return rejected('wrong_source');
  if(game.events.length>=20_000)return rejected('invalid_command');
  if(command.type==='recover_pause'&&elapsedMs!==0)return rejected('invalid_command');
  const turn=game.position.turn,remaining=projectedClock(game,elapsedMs);
@@ -150,7 +159,7 @@ export function dispatch(game:Game,command:Command,elapsedMs:number):Dispatch{
 }
 export function restore(initial:Initial,events:readonly Event[]):Game{
  if(initial.ruleset!=='atelier-local-v1'||events.length>20_000)throw new Error('unsupported_record');
- let game=createGame(initial.id,initial.fen,initial.clock);
+ let game=createGame(initial.id,initial.fen,initial.clock,initial.opponent);
  for(const event of events){
   const outcome=dispatch(game,event.command,event.elapsedMs);
   if(!outcome.ok)throw new Error('invalid_replay:'+outcome.reason);

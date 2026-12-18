@@ -71,3 +71,17 @@ export function squareAt(row:number,col:number,flipped:boolean):Square{
  if(!Number.isInteger(row)||!Number.isInteger(col)||row<0||row>7||col<0||col>7)throw new RangeError('square');
  return ('abcdefgh'[flipped?7-col:col]+String(flipped?row+1:8-row)) as Square;
 }
+// Validates every engine PV / replay path against the same authoritative rules.
+// Unlike the mutable library object, only immutable notation is returned.
+export function replayLine(fen:string,ucis:readonly string[]):readonly string[]{
+ if(ucis.length>2000)throw Error('line_too_long');
+ const g=new Chess(canonicalFen(fen)),san:string[]=[];
+ for(const uci of ucis)san.push(g.move(parseUci(uci)).san);
+ return san;
+}
+export function replayFen(fen:string,ucis:readonly string[]):string{
+ if(ucis.length>2000)throw Error('line_too_long');
+ const g=new Chess(canonicalFen(fen));
+ for(const u of ucis)g.move(parseUci(u));
+ return g.fen();
+}

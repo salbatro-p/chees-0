@@ -10,7 +10,7 @@ const server=createServer(async(req,res)=>{
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));const address=server.address();assert(address&&typeof address!=='string');
 const base='http://127.0.0.1:'+address.port, browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
-const cases=[],errors=[];await mkdir('evidence/p01',{recursive:true});
+const cases=[],errors=[],evidence=process.env.BROWSER_EVIDENCE_DIR??'evidence/p01';await mkdir(evidence,{recursive:true});
 async function waitSaved(p){await p.getByText('محفوظ محلياً',{exact:true}).waitFor()}
 async function startNew(p,fen='',tc='untimed'){
  await p.getByRole('button',{name:'مباراة جديدة',exact:true}).click();await p.getByRole('dialog').waitFor();
@@ -34,14 +34,14 @@ try{
   await page.locator('[data-square=g1]').focus();await page.locator('[data-square=g1]').press('ArrowLeft');assert.equal(await page.evaluate(()=>document.activeElement?.getAttribute('data-square')),'f1');
   await page.getByRole('button',{name:'اقلب الرقعة'}).click();assert.equal(await page.locator('.square').first().getAttribute('data-square'),'h1');
   await page.getByRole('button',{name:'اقلب الرقعة'}).click();await page.getByLabel('المظهر').selectOption('light');assert.equal(await page.locator('.app').getAttribute('data-theme'),'light');await page.getByLabel('المظهر').selectOption('studio');
-  if(w===1366||w===390)await page.screenshot({path:'evidence/p01/board-'+w+'.png',fullPage:true});
+  if(w===1366||w===390)await page.screenshot({path:evidence+'/board-'+w+'.png',fullPage:true});
   cases.push({viewport:[w,h],touchEmulated:mobile,case:'legal commits, IndexedDB reload, SAN, keyboard, flip, themes, no horizontal overflow',pass:true});await page.close()
  }
  const ctx=await browser.newContext({viewport:{width:1366,height:900},locale:'ar'});const p=await ctx.newPage();p.on('pageerror',e=>errors.push(e.message));await p.goto(base);await p.locator('[data-square=e2]').waitFor();
  await startNew(p,'7k/P7/8/8/8/8/8/7K w - - 0 1','10+5');assert((await p.getByTestId('status').innerText()).includes('متوقفة'));
  await p.getByRole('button',{name:'ابدأ / استأنف'}).click();await waitSaved(p);
  await p.locator('[data-square=a7]').click();await p.locator('[data-square=a8]').click();const modal=p.getByRole('dialog');await modal.waitFor();assert.equal(await modal.getByRole('button',{name:'حصان',exact:true}).count(),1);
- await p.screenshot({path:'evidence/p01/promotion.png',fullPage:true});
+ await p.screenshot({path:evidence+'/promotion.png',fullPage:true});
  await modal.getByRole('button',{name:'وزير',exact:true}).click();await modal.waitFor({state:'hidden'});await waitSaved(p);assert((await p.locator('[data-square=a8]').getAttribute('aria-label')).includes('وزير'));
  await p.reload();await p.getByTestId('status').waitFor();assert((await p.getByTestId('status').innerText()).includes('متوقفة'));assert((await p.locator('[data-square=a8]').getAttribute('aria-label')).includes('وزير'));
  await openPGN(p,'[Result "0-1"]\n\n1. e4 1-0',false);assert((await p.locator('[data-square=a8]').getAttribute('aria-label')).includes('وزير'));

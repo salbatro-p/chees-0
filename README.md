@@ -2,9 +2,13 @@
 
 Official private repository for an original chess education and gameplay project. Working title; no production release.
 
-## Current baseline — P01 local gameplay candidate
+## Current baseline — P02 local gameplay and engine candidate
 
-Playable **local, two-player standard chess** on one device; Arabic RTL interface; no online play, rating or automatic opponent.
+Playable **local standard chess** on one device, with opt-in **Stockfish 19 Lite** opponent and current-position analysis; Arabic RTL interface; no online play or rating. Engine files are not distributed in Git; see setup below.
+
+- [P02 implementation and setup (Arabic)](docs/engineering/p02/README_AR.md)
+- [P02 verification report](evidence/p02/README.md) · [QA overlay](evidence/p02/QA_STATUS.csv)
+- [Actual analysis screenshot](evidence/p02/analysis-1366.png) · [Simulator on mobile viewport](evidence/p02/simulator-390.png)
 
 - [P01 implementation, evidence and release blockers (Arabic)](docs/engineering/p01/README_AR.md)
 - [P01 verification report](evidence/p01/README.md) · [QA status overlay](evidence/p01/QA_STATUS.csv)
@@ -35,7 +39,16 @@ npm run test:browser
 npm run bench:p01
 ```
 
-P01 is an engineering candidate, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
+To enable the local engine, install and verify the pinned engine externally (Linux/WSL/macOS):
+```sh
+npm install --prefix "$HOME/.cache/checkmate-engine" --ignore-scripts --no-save stockfish@19.0.2
+export STOCKFISH_PACKAGE="$HOME/.cache/checkmate-engine/node_modules/stockfish"
+npm run engine:provision
+npm run dev
+```
+PowerShell users should set `$env:STOCKFISH_PACKAGE` to the installed package directory. No engine binaries checked in. Internal tests only; no external redistribution until compliance review. See P02 report for all actual engine tests.
+
+P01/P02 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
 
 ## Historical P00 baseline
 
@@ -46,4 +59,4 @@ P01 is an engineering candidate, not an announced finished AAA game. General dea
 
 ## Next gated phase
 
-Close the unresolved P01 acceptance criteria before P02 — engine lifecycle and analysis. No public deployment.
+Close unresolved P01/P02 gate criteria before P03 learning progression. The P02 engine integration was developed while the earlier gate remains open; no release sign-off or public deployment.

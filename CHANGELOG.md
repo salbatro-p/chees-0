@@ -1,5 +1,11 @@
 # Change log
 
+## P02 match simulation and analysis candidate — 2026-12-18
+- Implemented pinned Stockfish 19 Lite Single local opt-in worker, serialized UCI lifecycle, generation cancellation/restart, legal bestmove/PV and history validation.
+- Added persisted fixed opponent color/profile/style/seed, engine-side source enforcement, automated turns, profile-based bounded seeded selection, and three-PV analysis with score perspective and SAN.
+- Added real engine tests, 1000 bounded stress trajectories, initial engine-relative calibration baseline and actual browser validation; no Elo or human-likeness claim.
+- No engine binaries redistributed; P01 and P02 formal release gates remain open.
+
 ## P01 local gameplay candidate — 2026-12-18
 - Added rules adapter, deterministic event reducer, Fischer clock, legal move/claim enforcement, result provenance, bounded dead-position and cooperative-mate proof.
 - Added transactional local IndexedDB storage, bounded mainline PGN import/export, FEN setup, versioned replay and JSON export.

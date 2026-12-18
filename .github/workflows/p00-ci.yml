@@ -1,4 +1,4 @@
-name: Chess local game checks
+name: Chess gameplay and engine checks
 
 on:
   push:
@@ -33,3 +33,12 @@ jobs:
       - run: npm audit --audit-level=high
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser
+      # Pinned externally sourced WASM for internal tests only; never uploaded as an artifact.
+      - name: Provision verified test engine
+        run: |
+          npm install --prefix "$RUNNER_TEMP/atelier-engine" --ignore-scripts --no-save --no-audit --no-fund stockfish@19.0.2
+          STOCKFISH_PACKAGE="$RUNNER_TEMP/atelier-engine/node_modules/stockfish" npm run engine:provision
+          echo "STOCKFISH_JS=$RUNNER_TEMP/atelier-engine/node_modules/stockfish/bin/stockfish-19-lite-single.js" >> "$GITHUB_ENV"
+      - run: npm run build
+      - run: npm run test:engine:real
+      - run: npm run test:engine:browser
