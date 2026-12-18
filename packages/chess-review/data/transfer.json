@@ -1,0 +1,279 @@
+{
+  "version": 1,
+  "items": [
+    {
+      "id": "P04-mate_one-01",
+      "fen": "8/8/8/8/3r2Q1/8/7k/5K2 w - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "g4g2"
+      ],
+      "source": "original-composed",
+      "seed": 2484825106
+    },
+    {
+      "id": "P04-mate_one-02",
+      "fen": "3K4/8/3k4/7B/3rq3/8/8/8 b - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "e4a8"
+      ],
+      "source": "original-composed",
+      "seed": 4010852769
+    },
+    {
+      "id": "P04-mate_one-03",
+      "fen": "8/8/K7/3N4/k7/8/4n3/4Q3 w - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "e1b4"
+      ],
+      "source": "original-composed",
+      "seed": 3629600574
+    },
+    {
+      "id": "P04-mate_one-04",
+      "fen": "8/8/8/8/8/2k5/5q2/1K2R3 b - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "f2b2"
+      ],
+      "source": "original-composed",
+      "seed": 2569384818
+    },
+    {
+      "id": "P04-mate_one-05",
+      "fen": "8/8/6b1/3R4/5K1k/8/4Q3/8 w - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "e2g4",
+        "e2h2"
+      ],
+      "source": "original-composed",
+      "seed": 3114329500
+    },
+    {
+      "id": "P04-mate_one-06",
+      "fen": "K7/N7/k2n4/2q5/8/8/8/8 b - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "c5a7"
+      ],
+      "source": "original-composed",
+      "seed": 2871254845
+    },
+    {
+      "id": "P04-mate_one-07",
+      "fen": "4r1k1/4Q3/6K1/8/8/8/8/8 w - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "e7e8",
+        "e7g7"
+      ],
+      "source": "original-composed",
+      "seed": 849409393
+    },
+    {
+      "id": "P04-mate_one-08",
+      "fen": "8/7k/8/4q3/8/7K/4B1r1/8 b - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "e5g3",
+        "e5h2"
+      ],
+      "source": "original-composed",
+      "seed": 2647967187
+    },
+    {
+      "id": "P04-mate_one-09",
+      "fen": "8/3K3k/8/3n1NQ1/8/8/8/8 w - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "g5g7"
+      ],
+      "source": "original-composed",
+      "seed": 3926045016
+    },
+    {
+      "id": "P04-mate_one-10",
+      "fen": "K2R4/8/1k6/8/3q4/8/8/8 b - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "d4d8"
+      ],
+      "source": "original-composed",
+      "seed": 3203424964
+    },
+    {
+      "id": "P04-mate_one-11",
+      "fen": "8/8/8/8/K7/1Q1R4/5b2/4k3 w - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "b3d1"
+      ],
+      "source": "original-composed",
+      "seed": 593526278
+    },
+    {
+      "id": "P04-mate_one-12",
+      "fen": "4q2n/8/7K/8/8/3N4/7k/8 b - - 0 1",
+      "goal": "mate_one",
+      "answers": [
+        "e8g6"
+      ],
+      "source": "original-composed",
+      "seed": 3795186921
+    },
+    {
+      "id": "P04-avoid_mate_one-01",
+      "fen": "1k6/r7/1K6/8/2Q5/8/8/8 b - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "a7a6",
+        "a7b7",
+        "a7c7",
+        "a7d7",
+        "a7e7",
+        "a7f7",
+        "a7g7"
+      ],
+      "source": "original-composed",
+      "seed": 3247203745
+    },
+    {
+      "id": "P04-avoid_mate_one-02",
+      "fen": "8/8/1q6/3k4/K7/3B4/4r3/8 w - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "a4a3",
+        "d3b1",
+        "d3b5",
+        "d3c2",
+        "d3c4",
+        "d3e2",
+        "d3e4"
+      ],
+      "source": "original-composed",
+      "seed": 2943971441
+    },
+    {
+      "id": "P04-avoid_mate_one-03",
+      "fen": "8/8/8/kNK5/3Q4/8/4n3/8 b - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "a5a6",
+        "e2c1",
+        "e2c3",
+        "e2d4"
+      ],
+      "source": "original-composed",
+      "seed": 815937102
+    },
+    {
+      "id": "P04-avoid_mate_one-04",
+      "fen": "8/6R1/4qk1K/8/8/8/8/8 w - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "g7f7",
+        "g7g3",
+        "g7g4",
+        "g7g5",
+        "g7g6",
+        "h6h7"
+      ],
+      "source": "original-composed",
+      "seed": 740940166
+    },
+    {
+      "id": "P04-avoid_mate_one-05",
+      "fen": "8/8/8/8/7K/3b4/4RQ2/7k b - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "d3e2"
+      ],
+      "source": "original-composed",
+      "seed": 1594561770
+    },
+    {
+      "id": "P04-avoid_mate_one-06",
+      "fen": "8/8/8/8/8/8/q3kn2/1NK5 w - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "b1c3"
+      ],
+      "source": "original-composed",
+      "seed": 1697669528
+    },
+    {
+      "id": "P04-avoid_mate_one-07",
+      "fen": "2r1k3/Q7/4K3/8/8/8/8/8 b - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "c8c6",
+        "c8c7"
+      ],
+      "source": "original-composed",
+      "seed": 3779451880
+    },
+    {
+      "id": "P04-avoid_mate_one-08",
+      "fen": "8/8/8/8/3k4/7B/1q1r4/5K2 w - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "f1g1",
+        "h3g4"
+      ],
+      "source": "original-composed",
+      "seed": 856782950
+    },
+    {
+      "id": "P04-avoid_mate_one-09",
+      "fen": "8/2n5/1KN5/3Q4/8/k7/8/8 b - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "a3b2",
+        "c7a6",
+        "c7a8",
+        "c7b5",
+        "c7d5",
+        "c7e6",
+        "c7e8"
+      ],
+      "source": "original-composed",
+      "seed": 394086482
+    },
+    {
+      "id": "P04-avoid_mate_one-10",
+      "fen": "8/8/4q3/8/5k1K/8/3R4/8 w - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "d2d4",
+        "d2f2",
+        "h4h5"
+      ],
+      "source": "original-composed",
+      "seed": 2979665274
+    },
+    {
+      "id": "P04-avoid_mate_one-11",
+      "fen": "6b1/7k/8/6Q1/6R1/5K2/8/8 b - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "g8d5"
+      ],
+      "source": "original-composed",
+      "seed": 4041936679
+    },
+    {
+      "id": "P04-avoid_mate_one-12",
+      "fen": "8/8/8/8/2nq4/8/8/1KN2k2 w - - 0 1",
+      "goal": "avoid_mate_one",
+      "answers": [
+        "b1c2",
+        "c1d3"
+      ],
+      "source": "original-composed",
+      "seed": 1848684344
+    }
+  ]
+}

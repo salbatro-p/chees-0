@@ -1,0 +1,145 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 check
+> npm run typecheck && npm test && npm run validate:blueprint && npm run build:spike && npm run build
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 test
+> node --experimental-strip-types --test spikes/p00/tests/*.test.ts packages/chess-domain/tests/*.test.ts apps/web/tests/*.test.ts packages/chess-ai/tests/*.test.ts packages/chess-learn/tests/*.test.ts packages/chess-review/tests/*.test.ts
+
+✔ controller saves before publish, rollback on disk error and reload identical (85.112771ms)
+✔ fake clock rejects stale/illegal without granting increment and restoration pauses (27.158212ms)
+✔ learning controller publishes only after transaction; conflict does not create evidence (9.537333ms)
+✔ parse score and full PV; reject malformed, illegal and overflow lines (4.423744ms)
+✔ score perspective flips CP / mate sign and bound for Black (0.185252ms)
+✔ UCI ready, same generation reuse, clear hash and position history (29.862644ms)
+✔ cancel and restart ignores old generation and rejects simultaneous job (18.430009ms)
+✔ timeout, illegal move and transport failure clear generation; no fallback (79.248856ms)
+✔ terminal bypasses transport, rejects forged history and budget, identity includes game/revision/FEN (19.412885ms)
+✔ opponent fixed across successful moves and durable replay; source enforcement both colors (52.570071ms)
+✔ deterministic choice uses bounded exact candidates; mate preserved; challenge bestmove (1.332232ms)
+✔ checkmate and stalemate initial and post-move terminal (66.79657ms)
+✔ repetition third is claimable only; fifth auto (97.009333ms)
+✔ prospective repetition claim does not commit move (56.586945ms)
+✔ wrong claim fails; prospective 50 claim; 75 auto and mate precedence (23.416501ms)
+✔ dead material safe cases and two knights not automatic draw (2.661989ms)
+✔ actual mate witness or unknown; ignore bogus witness (6.424531ms)
+✔ clock respects monotonic elapsed, increment once, failed move unchanged (6.895523ms)
+✔ clock flag at exact deadline before move; proven possible and impossible (5.313013ms)
+✔ promotion pending consumes no commit and flag precedes selection (6.298745ms)
+✔ pause and recovery represent durable time; fake monotonic anchor (2.146391ms)
+✔ explicit local draw offer/accept, stale, wrong actor (1.997391ms)
+✔ event replay and corruption detection (56.475932ms)
+✔ PGN roundtrip initial and nonstandard FEN, typed result (55.176999ms)
+✔ PGN malformed, variations, contradictory result and size rejected (25.815784ms)
+✔ forced capture into dead material is detected without declaring general positions dead (3.770542ms)
+✔ mate witness cannot proceed after automatic 75-move or fivefold draw; mate has precedence (5.099879ms)
+✔ unproven resignation keeps the game in adjudication, not a fabricated win (246.367271ms)
+✔ canonical perft initial d0–d4 (540.95249ms)
+✔ canonical perft kiwipete d0–d4 (8447.669673ms)
+✔ canonical perft position3 d0–d4 (68.537077ms)
+✔ canonical perft position4 d0–d4 (650.608526ms)
+✔ seeded make/unmake identity including rights and counters (4985.848383ms)
+✔ pin and self-check rejected (2.407935ms)
+✔ castling through check and rights loss on return (22.82386ms)
+✔ en passant legal vs exposed king and repetition key (3.560022ms)
+✔ all four promotions for both colors; no default (5.417268ms)
+✔ FEN invalid kings, false castling, false en-passant, inactive in check, counters (0.649416ms)
+✔ board orientation stable and unique (0.395342ms)
+✔ QA-025: original 63-skill DAG valid, reject duplicate missing prerequisite cycle (2.333486ms)
+✔ QA-030/031 mechanical: 133 complete original candidates, split family and symmetry disjoint, all proof sets recompute (3237.681113ms)
+✔ 57 source game histories replay using actual game reducer and no early terminal (4904.193401ms)
+✔ all mate-in-one acceptance moves end in checkmate; non-mating moves rejected (214.291291ms)
+✔ promotion and en passant precise proof; castling questions include positive and negative (0.952733ms)
+✔ QA-026: assisted correct persists but does not increase alpha or independent evidence (1.420622ms)
+✔ unassisted first exposure correct/failure updates Beta; illegal UCI is graded wrong, not a board commit (0.514147ms)
+✔ QA-027: duplicate, stale and repeated completion do not advance state or evidence (0.383695ms)
+✔ diagnostic and transfer forbidden hints; assessment does not affect Beta; diagnostic unlocks transfer only (0.751526ms)
+✔ 10 new independent + 4/5 held-out qualifies provisional milestone; no assessment repeats (1.771188ms)
+✔ QA-028: UTC due exact, success expands spacing, failure/hint resets, review never boosts new evidence (0.575557ms)
+✔ skip records exposure, no independent evidence, future due review only; active cannot be replaced (0.445707ms)
+✔ durable active hint and checkpoint survive decode; copy cannot forge result or rewind revision (1.097786ms)
+✔ QA-029: budgets exact for all presets, max two secondary, review first and active preserved on manual config (2.005923ms)
+✔ diagnostic planner samples distinct skills before second item; transfer families cannot be used for training (0.748462ms)
+✔ seeded event stress: 40 learners random outcomes, hints, skip, review, config; replay identical (304.211571ms)
+✔ finished-only review; all actual plies retain exact FEN and original history (64.851385ms)
+✔ QA-033 perspective for black and white, invert bounds, mate never mapped to cp (1.01204ms)
+✔ QA-032 forced same-root comparison and valid PV/SAN branches (49.653005ms)
+✔ QA-032 stale search snapshot, fabricated SAN and illegal PV do not publish valid line (31.267663ms)
+✔ QA-034 alternative may be outside MultiPV; compare fresh forced root; close not rejected (24.280113ms)
+✔ cancellation aborts publication even if transport ignores signal (9.021064ms)
+✔ exact mate missed and opponent immediate mate proof accepts every solution, refutations legal (1097.196691ms)
+✔ 24 new original transfer candidates recompute exact answers and disjoint symmetry from P03 (1227.299015ms)
+✔ QA-037 personal card source, due, idempotency, unique fresh test, round trip and failure reschedule (236.8724ms)
+✔ tampered card proof / source ply / forged replay rejected (106.644947ms)
+✔ engine-only cards require stable two-budget concern, never pretend unique solution (75.855268ms)
+✔ start perft 0..4 against canonical counts (442.739589ms)
+✔ Kiwipete perft 1..3, independent canonical reference (172.35719ms)
+✔ legal e2-e4 produces SAN and turn; wrong turn rejected (9.210132ms)
+✔ stale revision rejects after reset (2.242983ms)
+✔ self check blocked by library (2.722518ms)
+✔ castling through attacked f1 rejected; legal castling accepted (5.055995ms)
+✔ en passant exposing king blocked; legal en passant commits (2.888493ms)
+✔ promotion is explicit and underpromotion works (2.542624ms)
+✔ checkmate and stalemate terminate spike move acceptance (0.338048ms)
+✔ 64 squares unique in each orientation; coordinates flip correctly (0.559414ms)
+✔ invalid FEN rejected before mutation (3.304425ms)
+ℹ tests 77
+ℹ suites 0
+ℹ pass 77
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 15015.316947
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 validate:blueprint
+> python docs/blueprint/validate_blueprint.py
+
+PASS | 63 unique skills; DAG valid; all content is marked planned
+PASS | 61 unique QA criteria; all production tests marked NOT_RUN
+PASS | 5 linked screen sections; 4 themes; static HTML IDs; inline JS syntax
+PASS | README links resolve
+LIMIT | no browser runtime or production engine here; visual/interaction/product QA not run
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 build:spike
+> vite build spikes/p00 --outDir ../../dist --emptyOutDir
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 17 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.40 kB │ gzip:  0.29 kB
+dist/assets/index-D_7jQEid.css    5.22 kB │ gzip:  1.95 kB
+dist/assets/index-CnwH_F8g.js   261.45 kB │ gzip: 82.65 kB
+
+✓ built in 201ms
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 build
+> vite build apps/web --outDir ../../dist-web --emptyOutDir
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 52 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-web/index.html                      0.44 kB │ gzip:  0.32 kB
+dist-web/assets/Review-V1sMWJvE.css      5.67 kB │ gzip:  1.70 kB
+dist-web/assets/Learning-wOKXNBlz.css    5.81 kB │ gzip:  1.64 kB
+dist-web/assets/index-mbwDJ9W8.css       9.87 kB │ gzip:  3.08 kB
+dist-web/assets/Learning-BCOTQARB.js    32.90 kB │ gzip: 11.20 kB
+dist-web/assets/Review-DIu1ranE.js      34.93 kB │ gzip: 11.57 kB
+dist-web/assets/content-DdpKuEwF.js    138.32 kB │ gzip: 15.91 kB
+dist-web/assets/index-Dt4R2l2H.js      305.51 kB │ gzip: 96.68 kB
+
+✓ built in 269ms

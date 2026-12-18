@@ -12,7 +12,7 @@ const server=createServer(async(req,res)=>{
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));const base='http://127.0.0.1:'+server.address().port;
 const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
-await mkdir('evidence/p03',{recursive:true});const cases=[],errors=[],engineRequests=[];
+const evidence=process.env.LEARNING_EVIDENCE_DIR||'evidence/p03';await mkdir(evidence,{recursive:true});const cases=[],errors=[],engineRequests=[];
 async function academy(p){await p.getByRole('button',{name:'الأكاديمية',exact:true}).click();await p.getByRole('heading',{name:'أكاديمية الشطرنج'}).waitFor({timeout:10000}).catch(async()=>{await p.getByTestId('learning-prompt').waitFor()})}
 async function open(w=1366,h=900,touch=false){
  const ctx=await browser.newContext({viewport:{width:w,height:h},hasTouch:touch,isMobile:touch,deviceScaleFactor:1,locale:'ar',timezoneId:'Europe/Istanbul'}),p=await ctx.newPage();
@@ -42,14 +42,14 @@ async function practice(p,id){if(id)await p.getByRole('button',{name:id,exact:tr
 try{
  const {ctx,p}=await open();
  assert.equal(await p.getByTestId('academy-independent').innerText(),'0');assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
- await p.screenshot({path:'evidence/p03/academy-1366.png',fullPage:true});
+ await p.screenshot({path:evidence+'/academy-1366.png',fullPage:true});
  await p.getByLabel('ميزانية الجلسة').selectOption('60');await p.waitForFunction(async()=>document.querySelector('select[aria-label="ميزانية الجلسة"]')?.value==='60');
  const mins=(await p.getByTestId('plan-blocks').locator('strong').allTextContents()).map(x=>Number.parseInt(x));assert.equal(mins.reduce((a,b)=>a+b,0),60);
  await p.getByRole('button',{name:'ابدأ التشخيص'}).click();await current(p);assert.equal(await p.getByRole('button',{name:'تلميح',exact:true}).count(),0);
  await solve(p);assert((await p.getByTestId('attempt-feedback').innerText()).includes('تم تسجيل المحاولة المستقلة'));assert.equal(await p.locator('.answer-list').count(),0);
  await dashboard(p);assert.equal(await p.getByTestId('academy-independent').innerText(),'0');
  cases.push({case:'plan budget and independent diagnostic with no hints/solution disclosure',pass:true});
- await practice(p,'حركة القطع والأخذ');await p.getByRole('button',{name:'تلميح',exact:true}).click();await p.getByText('تلميح 1/2',{exact:true}).waitFor();await p.screenshot({path:'evidence/p03/exercise-1366.png',fullPage:true});
+ await practice(p,'حركة القطع والأخذ');await p.getByRole('button',{name:'تلميح',exact:true}).click();await p.getByText('تلميح 1/2',{exact:true}).waitFor();await p.screenshot({path:evidence+'/exercise-1366.png',fullPage:true});
  await p.reload();await p.locator('[data-square=e2]').waitFor();await academy(p);await p.getByText('تلميح 1/2',{exact:true}).waitFor();
  await solve(p,true);assert((await p.getByTestId('attempt-feedback').innerText()).includes('لا تُضاف'));await dashboard(p);assert.equal(await p.getByTestId('academy-independent').innerText(),'0');
  cases.push({case:'hint durably committed before reveal; reload preserves assistance; keyboard correct does not increase independent evidence',pass:true});
@@ -84,13 +84,13 @@ try{
  cases.push({case:'running timed match blocks academy; explicit pause preserves move and clock state',pass:true});await ctx.close();
  for(const [w,h] of [[390,844],[360,800]]){
   const {ctx:mobile,p:m}=await open(w,h,true);assert(await m.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-  if(w===390)await m.screenshot({path:'evidence/p03/academy-390.png',fullPage:true});
+  if(w===390)await m.screenshot({path:evidence+'/academy-390.png',fullPage:true});
   await practice(m,'حركة القطع والأخذ');assert(await m.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
-  if(w===390)await m.screenshot({path:'evidence/p03/exercise-390.png',fullPage:true});
+  if(w===390)await m.screenshot({path:evidence+'/exercise-390.png',fullPage:true});
   await solve(m,false,true);await dashboard(m);assert.equal(await m.getByTestId('academy-independent').innerText(),'1');
   cases.push({case:w+'×'+h+' touch-emulated dashboard and board, no horizontal overflow',pass:true});await mobile.close();
  }
  assert.deepEqual(errors,[]);assert.deepEqual(engineRequests,[]);
  const report={scope:'Real headless Chromium; browser-only clock simulation and touch emulation; no physical device or educational outcome claim',browser:browser.version(),cases,engineRequests,pageErrors:errors};
- await writeFile('evidence/p03/browser-learning.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
+ await writeFile(evidence+'/browser-learning.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
 }finally{await browser.close();server.close()}

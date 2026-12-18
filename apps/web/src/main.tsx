@@ -17,7 +17,8 @@ import type {SearchResult} from '../../../packages/chess-ai/src/types.ts';
 import {whiteScore} from '../../../packages/chess-ai/src/parser.ts';
 import {makeSession,enginePath} from './engine.ts';
 import './style.css';
-import {Learning} from './Learning.tsx';
+const Learning=React.lazy(()=>import('./Learning.tsx').then(m=>({default:m.Learning})));
+const Review=React.lazy(()=>import('./Review.tsx').then(m=>({default:m.Review})));
 const glyphs={k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'};
 const names={k:'ملك',q:'وزير',r:'رخ',b:'فيل',n:'حصان',p:'بيدق'};
 const themes=['studio','light','contrast'] as const;
@@ -31,7 +32,7 @@ const uuid=()=>crypto.randomUUID();
 function format(ms:number|null){if(ms===null)return '—';const seconds=Math.ceil(ms/1000);return String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')}
 function download(name:string,data:string,type:string){const url=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
 function App(){
- const [view,setView]=useState<'play'|'learn'>('play');
+ const [view,setView]=useState<'play'|'learn'|'review'|'notebook'>('play');
  const [controller,setController]=useState<GameController|null>(null),[game,setGame]=useState<Game|null>(null);
  const [theme,setTheme]=useState<Theme>('studio'),[flipped,setFlipped]=useState(false),[selected,setSelected]=useState<Square|null>(null),[focus,setFocus]=useState<Square>('e2');
  const [clock,setClock]=useState<{w:number|null;b:number|null}>({w:null,b:null}),[busy,setBusy]=useState(false),[error,setError]=useState(''),[message,setMessage]=useState(''),[storageFailure,setStorageFailure]=useState(false);
@@ -146,7 +147,8 @@ function App(){
   if(own?.color===game.position.turn){setSelected(s===selected?null:s);return}
   setSelected(null);
  }
- if(view==='learn')return <Learning theme={theme} onBack={()=>setView('play')}/>;
+ if((view==='review'||view==='notebook')&&game)return <React.Suspense fallback={<main className="loading">جارٍ فتح استوديو المراجعة…</main>}><Review game={game} theme={theme} initialNotebook={view==='notebook'} onBack={()=>setView('play')}/></React.Suspense>;
+ if(view==='learn')return <React.Suspense fallback={<main className="loading">جارٍ فتح الأكاديمية…</main>}><Learning theme={theme} onBack={()=>setView('play')}/></React.Suspense>;
  if(!game)return <main className="loading" dir="rtl"><h1>CHECKMATE ATELIER</h1><p>{error||'جارٍ استعادة المباراة المحفوظة…'}</p>{storageFailure&&<><button onClick={()=>void initialize()}>إعادة المحاولة</button><button onClick={async()=>{if(confirm('حذف الحفظ المحلي غير القابل للقراءة؟')){await store.discardCorrupt();await initialize()}}}>حذف الحفظ التالف</button></>}</main>;
  const turn=game.position.turn,claims=availableClaims(game);
  const last=game.moves.at(-1)?.uci,targets=new Set(game.position.legal.filter(m=>m.from===selected).map(m=>m.to));
@@ -173,6 +175,7 @@ function App(){
  {opp&&<section className="engine-strip" aria-label="الخصم الآلي"><div className="engine-heading"><span className={'engine-dot '+(engineState==='thinking'?'pulse':'')}/><div><b>Stockfish 19 Lite</b><small>{PROFILES[opp.profile].label} · {opp.profile==='challenge'?'أفضل نقلة':opp.style==='initiative'?'مبادرة':'توازن'} · غير مصنف</small></div><span className="engine-chip">{engineState==='thinking'?'يحسب':engineState==='error'?'خطأ':game.status==='ended'?'انتهت':'جاهز'}</span></div>{engineState==='error'&&<div className="warning" role="alert">تعذر تشغيل المحرك. لا تُستخدم نقلة بديلة عشوائية.<small dir="ltr">{engineError}</small><button disabled={busy} onClick={()=>setRetry(x=>x+1)}>إعادة المحاولة</button></div>}</section>}
  <div className="actions"><button disabled={!canInteract||!!game.offer||!!opp} onClick={()=>void run({type:'offer',actor:turn})}>عرض التعادل</button><button disabled={!canInteract} onClick={()=>{setClaimMove('');setDialog('claim')}}>مطالبة بالتعادل</button><button disabled={!isLive||busy} onClick={()=>{const actor=opp?.human??turn;if(confirm('تأكيد استسلام '+colors[actor]+'؟'))void run({type:'resign',actor})}}>استسلام</button></div>
  {(claims.threefold||claims.fifty)&&isLive&&<p className="claim-info">مطالبة متاحة: {claims.threefold?'التكرار الثالث ':''}{claims.fifty?'50 نقلة':''}</p>}
+ <div className="actions"><button className={game.status==='ended'&&game.moves.length?'primary':''} disabled={busy||game.status!=='ended'||!game.moves.length} onClick={()=>{cancelAnalysis();setView('review')}}>مراجعة المباراة</button><button disabled={busy||game.status==='adjudication'||(isLive&&(game.initial.clock.initialMs!==null||aiTurn))} onClick={()=>{cancelAnalysis();setView('notebook')}}>دفتر الأخطاء</button></div>
  <div className="divider"/><h2>النقلات <small>{game.moves.length}</small></h2><div className="moves" dir="ltr">{game.moves.length?game.moves.map((m,i)=><div key={i} className={'move '+(i===game.moves.length-1?'recent':'')}><span>{m.fullmove}{m.color==='w'?'.':'...'}</span><b>{m.san}</b><small>{format(m.color==='w'?m.whiteMs:m.blackMs)}</small></div>):<p className="muted" dir="rtl">لا توجد نقلات بعد.</p>}</div>
  <div className="divider"/><section className="analysis-panel" aria-label="تحليل الوضعية">
  <h2>تحليل الوضعية</h2>

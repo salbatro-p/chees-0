@@ -1,5 +1,10 @@
 # Change log
 
+## P04 Review Studio & personal error notebook candidate — 2026-12-18
+- Added finished-game self-review before engine reveal, full legal history replay, bounded 120-ply preview batches, critical refinement with 3 MultiPV lines, same-root mover-perspective comparison, cancellation and legal arrow/branch navigation.
+- Added exact all-alternative mate/avoid-mate objective proofs, durable CAS error cards with game/ply provenance and spaced recall; separate deterministic original 24-item bank for one-shot new-position tests without crediting P03 mastery.
+- Added on-demand application route chunks and real UCI/browser verification, including optional-engine failure, explicit promotion and stale tab recovery. Independent coach review and final art remain open.
+
 ## P03 adaptive academy candidate — 2026-12-18
 - Integrated an Arabic academy using the production legal board, 63-skill graph with 7 active foundations, 133 original machine-verified candidate items and explicit answer proofs.
 - Added deterministic event-sourced independent evidence, adaptive advisory time budgets, spaced review, hint-before-reveal persistence, explicit assessment separation, local CAS and JSON export.

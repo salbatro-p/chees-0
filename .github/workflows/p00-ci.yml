@@ -1,4 +1,4 @@
-name: Chess gameplay, engine and learning checks
+name: Chess gameplay, engine, learning and review checks
 
 on:
   push:
@@ -44,3 +44,5 @@ jobs:
       - run: npm run test:engine:real
       - run: npm run test:engine:browser
       - run: npm run verify:learning
+      - run: npm run test:review:real
+      - run: npm run test:review:browser

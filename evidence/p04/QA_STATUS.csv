@@ -1,0 +1,7 @@
+test_id,status,scope,evidence,remaining
+QA-032,PASS,Replay complete source history and PV/SAN; legal arrows and branch positions; stale/cancel suppression,check-output.txt; real-review.json; browser-review.json,Extended fuzz and device testing
+QA-033,PASS,Same pre-move root mover perspective for both colours; mate separate; bounds labeled; explicit perspective inversion tests,check-output.txt; real-review.json,Finite search uncertainty and future calibration
+QA-034,PARTIAL,All exact-goal legal alternatives accepted; arbitrary legal alternative tested by forced search; numerical margin and uncertain fallback,check-output.txt; real-review.json; browser-review.json,Expert adjudication and broader strategy coverage
+QA-035,PARTIAL,Machine-verified two narrow tactical objectives and 112 real searches,real-review.json; check-output.txt,Required independent blinded 100-sample coach review not performed
+QA-036,PASS,No engine request or PV until self proposal confirmed or explicit unknown; repeated visit gate,browser-review.json,Human usability study not performed
+QA-037,PASS,Verified game/ply/source FEN and skill; atomic duplicate/conflict protection due recall and distinct one-shot transfer,browser-review.json; check-output.txt,Generic C02 cards manual only; fuller archive and sync later

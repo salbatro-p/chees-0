@@ -2,7 +2,13 @@
 
 Official private repository for an original chess education and gameplay project. Working title; no production release.
 
-## Current baseline — P03 local adaptive academy candidate
+## Current baseline — P04 local review studio candidate
+
+A local **Review Studio & personal error notebook** for completed matches: self-review before engine reveal, bounded game-wide previews and deeper MultiPV, rule-proven one-move mate/avoid-mate objectives, branch exploration, deferred recall and a separate 24-position transfer candidate bank. The notebook is available separately from the board. Exact motifs work without Stockfish; comparative scores require the optional local engine.
+
+- [P04 implementation (Arabic)](docs/engineering/p04/README_AR.md)
+- [P04 verification report](evidence/p04/README.md) · [QA overlay](evidence/p04/QA_STATUS.csv)
+- [Desktop review](evidence/p04/review-1366.png) · [Mobile review](evidence/p04/review-390.png) · [Notebook](evidence/p04/notebook-1366.png)
 
 An Arabic **adaptive academy** on the actual legal board: 7 active foundational skills, 133 mechanically validated original candidate exercises, diagnostic/practice/held-out partitions, time-budgeted plans, spaced review, and durable independent evidence. Choose **الأكاديمية** from the game; no engine installation required for exercises.
 
@@ -43,6 +49,8 @@ npm run preview
 npx playwright install chromium
 npm run test:browser
 npm run test:learning:browser
+# after provisioning the local engine and rebuilding:
+# npm run test:review:browser
 npm run bench:p01
 ```
 
@@ -55,7 +63,7 @@ npm run dev
 ```
 PowerShell users should set `$env:STOCKFISH_PACKAGE` to the installed package directory. No engine binaries checked in. Internal tests only; no external redistribution until compliance review. See P02 report for all actual engine tests.
 
-P01/P02/P03 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
+P01/P02/P03/P04 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
 
 ## Historical P00 baseline
 
@@ -66,4 +74,4 @@ P01/P02/P03 are engineering candidates, not an announced finished AAA game. Gene
 
 ## Next gated phase
 
-P04 game review and targeted remediation is the next implementation phase, subject to unresolved P01–P03 release criteria. P03 is a bounded internal candidate, not final curriculum coverage or measured learning efficacy. No release sign-off or public deployment.
+P05 original art, UX, accessibility and audio is the next implementation phase, subject to unresolved P01–P04 release criteria. P04 and P03 are bounded internal candidates, not expert-approved coaching or measured learning efficacy. No release sign-off or public deployment.

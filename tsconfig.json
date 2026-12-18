@@ -38,6 +38,9 @@
     "packages/chess-ai/scripts/**/*.ts",
     "packages/chess-learn/src/**/*.ts",
     "packages/chess-learn/tests/**/*.ts",
-    "packages/chess-learn/scripts/**/*.ts"
+    "packages/chess-learn/scripts/**/*.ts",
+    "packages/chess-review/src/**/*.ts",
+    "packages/chess-review/tests/**/*.ts",
+    "packages/chess-review/scripts/**/*.ts"
   ]
 }

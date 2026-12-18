@@ -11,7 +11,7 @@
     "build": "vite build apps/web --outDir ../../dist-web --emptyOutDir",
     "preview": "vite preview apps/web --host 127.0.0.1 --outDir ../../dist-web",
     "typecheck": "tsc --noEmit",
-    "test": "node --experimental-strip-types --test spikes/p00/tests/*.test.ts packages/chess-domain/tests/*.test.ts apps/web/tests/*.test.ts packages/chess-ai/tests/*.test.ts packages/chess-learn/tests/*.test.ts",
+    "test": "node --experimental-strip-types --test spikes/p00/tests/*.test.ts packages/chess-domain/tests/*.test.ts apps/web/tests/*.test.ts packages/chess-ai/tests/*.test.ts packages/chess-learn/tests/*.test.ts packages/chess-review/tests/*.test.ts",
     "validate:blueprint": "python docs/blueprint/validate_blueprint.py",
     "bench:rules": "node --experimental-strip-types spikes/p00/scripts/bench-rules.ts",
     "probe:engine": "node --experimental-strip-types spikes/p00/scripts/probe-engine.ts",
@@ -30,7 +30,10 @@
     "calibrate:p02": "node --experimental-strip-types packages/chess-ai/scripts/calibrate.ts",
     "generate:learning": "node --experimental-strip-types packages/chess-learn/scripts/generate-bank.ts",
     "test:learning:browser": "node apps/web/tests/learning-smoke.mjs",
-    "verify:learning": "node --experimental-strip-types packages/chess-learn/scripts/verify-bank.ts"
+    "verify:learning": "node --experimental-strip-types packages/chess-learn/scripts/verify-bank.ts",
+    "generate:transfer": "node --experimental-strip-types packages/chess-review/scripts/generate-transfer.ts",
+    "test:review:browser": "node apps/web/tests/review-smoke.mjs",
+    "test:review:real": "node --experimental-strip-types packages/chess-review/scripts/real-review.ts"
   },
   "dependencies": {
     "chess.js": "1.4.0",
