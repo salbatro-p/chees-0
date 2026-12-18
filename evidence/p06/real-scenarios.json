@@ -1,0 +1,967 @@
+{
+  "scope": "Real pinned UCI engine on both sides; engine-generated learner moves are integration fixtures, not human performance or guaranteed optimal play",
+  "nodesPerSearch": 15000,
+  "engine": "stockfish@19.0.2/lite-single",
+  "records": [
+    {
+      "id": "S03",
+      "goal": "mate",
+      "ownMoves": 13,
+      "limit": 25,
+      "status": "success",
+      "finalFen": "1k6/1Q6/2K5/8/8/8/8/8 b - - 25 13",
+      "san": [
+        "Qe4",
+        "Kd7",
+        "Qd5+",
+        "Kc7",
+        "Kd4",
+        "Kc8",
+        "Qd6",
+        "Kb7",
+        "Kc3",
+        "Kc8",
+        "Kd2",
+        "Kb7",
+        "Kd3",
+        "Ka7",
+        "Qc6",
+        "Kb8",
+        "Qd7",
+        "Ka8",
+        "Kc4",
+        "Kb8",
+        "Kd5",
+        "Ka8",
+        "Kc6",
+        "Kb8",
+        "Qb7#"
+      ],
+      "replies": [
+        {
+          "source": "learner",
+          "uci": "c2e4",
+          "elapsedMs": 474.347981
+        },
+        {
+          "source": "engine",
+          "uci": "d6d7",
+          "elapsedMs": 78.62630999999999
+        },
+        {
+          "source": "learner",
+          "uci": "e4d5",
+          "elapsedMs": 53.491101999999955
+        },
+        {
+          "source": "engine",
+          "uci": "d7c7",
+          "elapsedMs": 35.677196000000095
+        },
+        {
+          "source": "learner",
+          "uci": "e3d4",
+          "elapsedMs": 49.534805000000006
+        },
+        {
+          "source": "engine",
+          "uci": "c7c8",
+          "elapsedMs": 90.03597500000001
+        },
+        {
+          "source": "learner",
+          "uci": "d5d6",
+          "elapsedMs": 38.85455499999989
+        },
+        {
+          "source": "engine",
+          "uci": "c8b7",
+          "elapsedMs": 32.25056900000004
+        },
+        {
+          "source": "learner",
+          "uci": "d4c3",
+          "elapsedMs": 45.30937199999994
+        },
+        {
+          "source": "engine",
+          "uci": "b7c8",
+          "elapsedMs": 40.568039
+        },
+        {
+          "source": "learner",
+          "uci": "c3d2",
+          "elapsedMs": 54.33611700000006
+        },
+        {
+          "source": "engine",
+          "uci": "c8b7",
+          "elapsedMs": 31.71324699999991
+        },
+        {
+          "source": "learner",
+          "uci": "d2d3",
+          "elapsedMs": 42.79025199999978
+        },
+        {
+          "source": "engine",
+          "uci": "b7a7",
+          "elapsedMs": 35.888266000000385
+        },
+        {
+          "source": "learner",
+          "uci": "d6c6",
+          "elapsedMs": 33.91342200000008
+        },
+        {
+          "source": "engine",
+          "uci": "a7b8",
+          "elapsedMs": 41.9558320000001
+        },
+        {
+          "source": "learner",
+          "uci": "c6d7",
+          "elapsedMs": 34.124518999999964
+        },
+        {
+          "source": "engine",
+          "uci": "b8a8",
+          "elapsedMs": 29.092608000000382
+        },
+        {
+          "source": "learner",
+          "uci": "d3c4",
+          "elapsedMs": 33.847941999999875
+        },
+        {
+          "source": "engine",
+          "uci": "a8b8",
+          "elapsedMs": 20.309221999999863
+        },
+        {
+          "source": "learner",
+          "uci": "c4d5",
+          "elapsedMs": 25.486607000000276
+        },
+        {
+          "source": "engine",
+          "uci": "b8a8",
+          "elapsedMs": 30.447503999999753
+        },
+        {
+          "source": "learner",
+          "uci": "d5c6",
+          "elapsedMs": 15.4867849999996
+        },
+        {
+          "source": "engine",
+          "uci": "a8b8",
+          "elapsedMs": 10.288457999999991
+        },
+        {
+          "source": "learner",
+          "uci": "d7b7",
+          "elapsedMs": 11.168468000000303
+        }
+      ]
+    },
+    {
+      "id": "S04",
+      "goal": "mate",
+      "ownMoves": 22,
+      "limit": 35,
+      "status": "success",
+      "finalFen": "8/8/8/8/8/6k1/8/1r4K1 w - - 43 23",
+      "san": [
+        "Kc5",
+        "Kd3",
+        "Re1",
+        "Kc3",
+        "Re2",
+        "Kd3",
+        "Re1",
+        "Kd2",
+        "Rg1",
+        "Ke3",
+        "Rg8",
+        "Kf3",
+        "Re8",
+        "Kg3",
+        "Re1",
+        "Kf3",
+        "Kd4",
+        "Kg3",
+        "Ke4",
+        "Kf2",
+        "Rb1",
+        "Ke2",
+        "Rh1",
+        "Kd2",
+        "Rh3",
+        "Kc2",
+        "Kd4",
+        "Kd2",
+        "Rh2+",
+        "Ke1",
+        "Kc4",
+        "Kd1",
+        "Kd3",
+        "Ke1",
+        "Rb2",
+        "Kf1",
+        "Ke3",
+        "Kg1",
+        "Kf3",
+        "Kh1",
+        "Kg3",
+        "Kg1",
+        "Rb1#"
+      ],
+      "replies": [
+        {
+          "source": "learner",
+          "uci": "d6c5",
+          "elapsedMs": 22.35899000000063
+        },
+        {
+          "source": "engine",
+          "uci": "e3d3",
+          "elapsedMs": 19.170204000000012
+        },
+        {
+          "source": "learner",
+          "uci": "c1e1",
+          "elapsedMs": 16.995961999999963
+        },
+        {
+          "source": "engine",
+          "uci": "d3c3",
+          "elapsedMs": 19.490364999999656
+        },
+        {
+          "source": "learner",
+          "uci": "e1e2",
+          "elapsedMs": 23.21659400000044
+        },
+        {
+          "source": "engine",
+          "uci": "c3d3",
+          "elapsedMs": 24.69704399999955
+        },
+        {
+          "source": "learner",
+          "uci": "e2e1",
+          "elapsedMs": 20.335164000000077
+        },
+        {
+          "source": "engine",
+          "uci": "d3d2",
+          "elapsedMs": 18.816061999999874
+        },
+        {
+          "source": "learner",
+          "uci": "e1g1",
+          "elapsedMs": 23.672714999999698
+        },
+        {
+          "source": "engine",
+          "uci": "d2e3",
+          "elapsedMs": 20.94979499999954
+        },
+        {
+          "source": "learner",
+          "uci": "g1g8",
+          "elapsedMs": 25.50177900000017
+        },
+        {
+          "source": "engine",
+          "uci": "e3f3",
+          "elapsedMs": 36.19438700000046
+        },
+        {
+          "source": "learner",
+          "uci": "g8e8",
+          "elapsedMs": 29.86028299999998
+        },
+        {
+          "source": "engine",
+          "uci": "f3g3",
+          "elapsedMs": 21.094378000000688
+        },
+        {
+          "source": "learner",
+          "uci": "e8e1",
+          "elapsedMs": 24.86755499999981
+        },
+        {
+          "source": "engine",
+          "uci": "g3f3",
+          "elapsedMs": 25.441000000000713
+        },
+        {
+          "source": "learner",
+          "uci": "c5d4",
+          "elapsedMs": 26.138747999999396
+        },
+        {
+          "source": "engine",
+          "uci": "f3g3",
+          "elapsedMs": 19.65308499999992
+        },
+        {
+          "source": "learner",
+          "uci": "d4e4",
+          "elapsedMs": 20.582648999999947
+        },
+        {
+          "source": "engine",
+          "uci": "g3f2",
+          "elapsedMs": 28.441114000000198
+        },
+        {
+          "source": "learner",
+          "uci": "e1b1",
+          "elapsedMs": 22.597592000000077
+        },
+        {
+          "source": "engine",
+          "uci": "f2e2",
+          "elapsedMs": 22.896912999999586
+        },
+        {
+          "source": "learner",
+          "uci": "b1h1",
+          "elapsedMs": 21.228415000000496
+        },
+        {
+          "source": "engine",
+          "uci": "e2d2",
+          "elapsedMs": 40.73221000000012
+        },
+        {
+          "source": "learner",
+          "uci": "h1h3",
+          "elapsedMs": 25.357836999999563
+        },
+        {
+          "source": "engine",
+          "uci": "d2c2",
+          "elapsedMs": 37.53310899999997
+        },
+        {
+          "source": "learner",
+          "uci": "e4d4",
+          "elapsedMs": 38.25766600000043
+        },
+        {
+          "source": "engine",
+          "uci": "c2d2",
+          "elapsedMs": 24.380026000000726
+        },
+        {
+          "source": "learner",
+          "uci": "h3h2",
+          "elapsedMs": 28.1210659999997
+        },
+        {
+          "source": "engine",
+          "uci": "d2e1",
+          "elapsedMs": 30.662379999999757
+        },
+        {
+          "source": "learner",
+          "uci": "d4c4",
+          "elapsedMs": 34.4955659999996
+        },
+        {
+          "source": "engine",
+          "uci": "e1d1",
+          "elapsedMs": 25.635786000000735
+        },
+        {
+          "source": "learner",
+          "uci": "c4d3",
+          "elapsedMs": 42.331850999999915
+        },
+        {
+          "source": "engine",
+          "uci": "d1e1",
+          "elapsedMs": 22.424737999999707
+        },
+        {
+          "source": "learner",
+          "uci": "h2b2",
+          "elapsedMs": 26.791259000000537
+        },
+        {
+          "source": "engine",
+          "uci": "e1f1",
+          "elapsedMs": 17.850529999999708
+        },
+        {
+          "source": "learner",
+          "uci": "d3e3",
+          "elapsedMs": 48.842475999999806
+        },
+        {
+          "source": "engine",
+          "uci": "f1g1",
+          "elapsedMs": 20.08384399999977
+        },
+        {
+          "source": "learner",
+          "uci": "e3f3",
+          "elapsedMs": 13.386179000000084
+        },
+        {
+          "source": "engine",
+          "uci": "g1h1",
+          "elapsedMs": 20.872491000000082
+        },
+        {
+          "source": "learner",
+          "uci": "f3g3",
+          "elapsedMs": 18.47653200000059
+        },
+        {
+          "source": "engine",
+          "uci": "h1g1",
+          "elapsedMs": 11.01231899999948
+        },
+        {
+          "source": "learner",
+          "uci": "b2b1",
+          "elapsedMs": 11.375554000000193
+        }
+      ]
+    },
+    {
+      "id": "S05",
+      "goal": "mate",
+      "ownMoves": 4,
+      "limit": 20,
+      "status": "success",
+      "finalFen": "1R1k4/5R2/8/8/8/4K3/8/8 b - - 7 4",
+      "san": [
+        "Rb6+",
+        "Kd7",
+        "Ra7+",
+        "Kc8",
+        "Rf7",
+        "Kd8",
+        "Rb8#"
+      ],
+      "replies": [
+        {
+          "source": "learner",
+          "uci": "b2b6",
+          "elapsedMs": 28.177029000000402
+        },
+        {
+          "source": "engine",
+          "uci": "e6d7",
+          "elapsedMs": 26.080611999999746
+        },
+        {
+          "source": "learner",
+          "uci": "a1a7",
+          "elapsedMs": 14.869520000000193
+        },
+        {
+          "source": "engine",
+          "uci": "d7c8",
+          "elapsedMs": 14.716875000000073
+        },
+        {
+          "source": "learner",
+          "uci": "a7f7",
+          "elapsedMs": 18.001663999999437
+        },
+        {
+          "source": "engine",
+          "uci": "c8d8",
+          "elapsedMs": 10.211138000000574
+        },
+        {
+          "source": "learner",
+          "uci": "b6b8",
+          "elapsedMs": 10.519953999999416
+        }
+      ]
+    },
+    {
+      "id": "S06",
+      "goal": "mate",
+      "ownMoves": 39,
+      "limit": 40,
+      "status": "success",
+      "finalFen": "8/8/8/8/8/8/2K5/kQ6 b - - 46 39",
+      "san": [
+        "Kd7",
+        "Kb7",
+        "e6",
+        "Kb6",
+        "Kd6",
+        "Kb5",
+        "Kd5",
+        "Kb6",
+        "e7",
+        "Ka5",
+        "Kc5",
+        "Ka4",
+        "Kc4",
+        "Ka3",
+        "Kc3",
+        "Ka2",
+        "Kd4",
+        "Kb2",
+        "Kc4",
+        "Kc2",
+        "Kc5",
+        "Kb1",
+        "Kd5",
+        "Kc2",
+        "Ke6",
+        "Kd3",
+        "Kd5",
+        "Ke3",
+        "Kd6",
+        "Ke4",
+        "e8=Q+",
+        "Kd4",
+        "Qf8",
+        "Kc3",
+        "Kd5",
+        "Kc2",
+        "Qc8+",
+        "Kd3",
+        "Qb8",
+        "Kd2",
+        "Ke4",
+        "Kc2",
+        "Ke3",
+        "Kc3",
+        "Qb6",
+        "Kc4",
+        "Kf3",
+        "Kd5",
+        "Qg6",
+        "Kc5",
+        "Ke2",
+        "Kd5",
+        "Qg4",
+        "Kc5",
+        "Qd7",
+        "Kc4",
+        "Ke3",
+        "Kb4",
+        "Qh3",
+        "Kb5",
+        "Qh6",
+        "Kc5",
+        "Qh1",
+        "Kc4",
+        "Qh5",
+        "Kc3",
+        "Qh7",
+        "Kb2",
+        "Kd2",
+        "Kb3",
+        "Qh4",
+        "Kb2",
+        "Qb4+",
+        "Ka2",
+        "Kc2",
+        "Ka1",
+        "Qb1#"
+      ],
+      "replies": [
+        {
+          "source": "learner",
+          "uci": "e6d7",
+          "elapsedMs": 21.31456199999957
+        },
+        {
+          "source": "engine",
+          "uci": "a8b7",
+          "elapsedMs": 17.95009199999913
+        },
+        {
+          "source": "learner",
+          "uci": "e5e6",
+          "elapsedMs": 22.89870499999961
+        },
+        {
+          "source": "engine",
+          "uci": "b7b6",
+          "elapsedMs": 24.00863500000014
+        },
+        {
+          "source": "learner",
+          "uci": "d7d6",
+          "elapsedMs": 24.223156000000017
+        },
+        {
+          "source": "engine",
+          "uci": "b6b5",
+          "elapsedMs": 19.550774000001184
+        },
+        {
+          "source": "learner",
+          "uci": "d6d5",
+          "elapsedMs": 17.204537999999957
+        },
+        {
+          "source": "engine",
+          "uci": "b5b6",
+          "elapsedMs": 20.777289999999994
+        },
+        {
+          "source": "learner",
+          "uci": "e6e7",
+          "elapsedMs": 21.4696899999999
+        },
+        {
+          "source": "engine",
+          "uci": "b6a5",
+          "elapsedMs": 22.509491999999227
+        },
+        {
+          "source": "learner",
+          "uci": "d5c5",
+          "elapsedMs": 15.56667600000037
+        },
+        {
+          "source": "engine",
+          "uci": "a5a4",
+          "elapsedMs": 18.256263000001127
+        },
+        {
+          "source": "learner",
+          "uci": "c5c4",
+          "elapsedMs": 20.41335000000072
+        },
+        {
+          "source": "engine",
+          "uci": "a4a3",
+          "elapsedMs": 17.708631000001333
+        },
+        {
+          "source": "learner",
+          "uci": "c4c3",
+          "elapsedMs": 23.56619899999896
+        },
+        {
+          "source": "engine",
+          "uci": "a3a2",
+          "elapsedMs": 16.914841999998316
+        },
+        {
+          "source": "learner",
+          "uci": "c3d4",
+          "elapsedMs": 25.15942499999983
+        },
+        {
+          "source": "engine",
+          "uci": "a2b2",
+          "elapsedMs": 26.445698999999877
+        },
+        {
+          "source": "learner",
+          "uci": "d4c4",
+          "elapsedMs": 17.45655899999838
+        },
+        {
+          "source": "engine",
+          "uci": "b2c2",
+          "elapsedMs": 16.025002000000313
+        },
+        {
+          "source": "learner",
+          "uci": "c4c5",
+          "elapsedMs": 19.075890000000072
+        },
+        {
+          "source": "engine",
+          "uci": "c2b1",
+          "elapsedMs": 16.010033999998996
+        },
+        {
+          "source": "learner",
+          "uci": "c5d5",
+          "elapsedMs": 16.63092499999948
+        },
+        {
+          "source": "engine",
+          "uci": "b1c2",
+          "elapsedMs": 16.90483800000038
+        },
+        {
+          "source": "learner",
+          "uci": "d5e6",
+          "elapsedMs": 15.734834000000774
+        },
+        {
+          "source": "engine",
+          "uci": "c2d3",
+          "elapsedMs": 16.618775999999343
+        },
+        {
+          "source": "learner",
+          "uci": "e6d5",
+          "elapsedMs": 19.085489000000962
+        },
+        {
+          "source": "engine",
+          "uci": "d3e3",
+          "elapsedMs": 35.55002299999978
+        },
+        {
+          "source": "learner",
+          "uci": "d5d6",
+          "elapsedMs": 25.102850999999646
+        },
+        {
+          "source": "engine",
+          "uci": "e3e4",
+          "elapsedMs": 23.02563299999929
+        },
+        {
+          "source": "learner",
+          "uci": "e7e8q",
+          "elapsedMs": 30.401409000000058
+        },
+        {
+          "source": "engine",
+          "uci": "e4d4",
+          "elapsedMs": 26.491747000000032
+        },
+        {
+          "source": "learner",
+          "uci": "e8f8",
+          "elapsedMs": 24.315209999998842
+        },
+        {
+          "source": "engine",
+          "uci": "d4c3",
+          "elapsedMs": 27.359004999998433
+        },
+        {
+          "source": "learner",
+          "uci": "d6d5",
+          "elapsedMs": 27.68613799999912
+        },
+        {
+          "source": "engine",
+          "uci": "c3c2",
+          "elapsedMs": 26.290656000001036
+        },
+        {
+          "source": "learner",
+          "uci": "f8c8",
+          "elapsedMs": 27.46529499999997
+        },
+        {
+          "source": "engine",
+          "uci": "c2d3",
+          "elapsedMs": 25.125966999999946
+        },
+        {
+          "source": "learner",
+          "uci": "c8b8",
+          "elapsedMs": 33.958799
+        },
+        {
+          "source": "engine",
+          "uci": "d3d2",
+          "elapsedMs": 28.288151999999172
+        },
+        {
+          "source": "learner",
+          "uci": "d5e4",
+          "elapsedMs": 25.64520099999936
+        },
+        {
+          "source": "engine",
+          "uci": "d2c2",
+          "elapsedMs": 28.764995000001363
+        },
+        {
+          "source": "learner",
+          "uci": "e4e3",
+          "elapsedMs": 26.471668000000136
+        },
+        {
+          "source": "engine",
+          "uci": "c2c3",
+          "elapsedMs": 24.12629399999969
+        },
+        {
+          "source": "learner",
+          "uci": "b8b6",
+          "elapsedMs": 27.981440999999904
+        },
+        {
+          "source": "engine",
+          "uci": "c3c4",
+          "elapsedMs": 37.096025000000736
+        },
+        {
+          "source": "learner",
+          "uci": "e3f3",
+          "elapsedMs": 20.526961999999912
+        },
+        {
+          "source": "engine",
+          "uci": "c4d5",
+          "elapsedMs": 22.837475000000268
+        },
+        {
+          "source": "learner",
+          "uci": "b6g6",
+          "elapsedMs": 61.51523899999847
+        },
+        {
+          "source": "engine",
+          "uci": "d5c5",
+          "elapsedMs": 26.260467000000062
+        },
+        {
+          "source": "learner",
+          "uci": "f3e2",
+          "elapsedMs": 31.50834500000019
+        },
+        {
+          "source": "engine",
+          "uci": "c5d5",
+          "elapsedMs": 24.067716999999902
+        },
+        {
+          "source": "learner",
+          "uci": "g6g4",
+          "elapsedMs": 29.515074000000823
+        },
+        {
+          "source": "engine",
+          "uci": "d5c5",
+          "elapsedMs": 31.487440999999308
+        },
+        {
+          "source": "learner",
+          "uci": "g4d7",
+          "elapsedMs": 22.84239300000081
+        },
+        {
+          "source": "engine",
+          "uci": "c5c4",
+          "elapsedMs": 31.955284000001484
+        },
+        {
+          "source": "learner",
+          "uci": "e2e3",
+          "elapsedMs": 47.9785780000002
+        },
+        {
+          "source": "engine",
+          "uci": "c4b4",
+          "elapsedMs": 26.531254999999874
+        },
+        {
+          "source": "learner",
+          "uci": "d7h3",
+          "elapsedMs": 25.525053000001208
+        },
+        {
+          "source": "engine",
+          "uci": "b4b5",
+          "elapsedMs": 27.329881999999998
+        },
+        {
+          "source": "learner",
+          "uci": "h3h6",
+          "elapsedMs": 34.920530999999755
+        },
+        {
+          "source": "engine",
+          "uci": "b5c5",
+          "elapsedMs": 24.101952999999412
+        },
+        {
+          "source": "learner",
+          "uci": "h6h1",
+          "elapsedMs": 31.670384999999442
+        },
+        {
+          "source": "engine",
+          "uci": "c5c4",
+          "elapsedMs": 27.29449999999997
+        },
+        {
+          "source": "learner",
+          "uci": "h1h5",
+          "elapsedMs": 21.404614999999467
+        },
+        {
+          "source": "engine",
+          "uci": "c4c3",
+          "elapsedMs": 24.170093000000634
+        },
+        {
+          "source": "learner",
+          "uci": "h5h7",
+          "elapsedMs": 20.41711000000032
+        },
+        {
+          "source": "engine",
+          "uci": "c3b2",
+          "elapsedMs": 23.339073999999528
+        },
+        {
+          "source": "learner",
+          "uci": "e3d2",
+          "elapsedMs": 26.344670000000406
+        },
+        {
+          "source": "engine",
+          "uci": "b2b3",
+          "elapsedMs": 30.3433589999986
+        },
+        {
+          "source": "learner",
+          "uci": "h7h4",
+          "elapsedMs": 31.086182999999437
+        },
+        {
+          "source": "engine",
+          "uci": "b3b2",
+          "elapsedMs": 21.721771000000444
+        },
+        {
+          "source": "learner",
+          "uci": "h4b4",
+          "elapsedMs": 21.74826600000233
+        },
+        {
+          "source": "engine",
+          "uci": "b2a2",
+          "elapsedMs": 17.04067699999723
+        },
+        {
+          "source": "learner",
+          "uci": "d2c2",
+          "elapsedMs": 19.016536999999516
+        },
+        {
+          "source": "engine",
+          "uci": "a2a1",
+          "elapsedMs": 12.922802000000956
+        },
+        {
+          "source": "learner",
+          "uci": "b4b1",
+          "elapsedMs": 12.591089000001375
+        }
+      ]
+    }
+  ]
+}

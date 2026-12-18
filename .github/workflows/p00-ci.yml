@@ -1,4 +1,4 @@
-name: Chess gameplay, learning, review and art checks
+name: Chess gameplay, learning, review, art and practice lab checks
 
 on:
   push:
@@ -47,3 +47,5 @@ jobs:
       - run: npm run verify:learning
       - run: npm run test:review:real
       - run: npm run test:review:browser
+      - run: npm run test:lab:real
+      - run: npm run test:lab:browser

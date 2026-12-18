@@ -1,0 +1,130 @@
+[
+  {
+    "id": "E01",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 1,
+    "defenderBranches": 0,
+    "distance": 1
+  },
+  {
+    "id": "E02",
+    "states": 14,
+    "visited": 57,
+    "alternatives": 5,
+    "defenderBranches": 2,
+    "distance": 3
+  },
+  {
+    "id": "E03",
+    "states": 4,
+    "visited": 53,
+    "alternatives": 1,
+    "defenderBranches": 1,
+    "distance": 3
+  },
+  {
+    "id": "E04",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 1,
+    "defenderBranches": 0,
+    "distance": 1
+  },
+  {
+    "id": "E05",
+    "states": 50,
+    "visited": 601,
+    "alternatives": 9,
+    "defenderBranches": 5,
+    "distance": 3
+  },
+  {
+    "id": "E06",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 2,
+    "defenderBranches": 0,
+    "distance": 1
+  },
+  {
+    "id": "E07",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 2,
+    "defenderBranches": 0,
+    "distance": 1
+  },
+  {
+    "id": "E08",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 2,
+    "defenderBranches": 0,
+    "distance": 1
+  },
+  {
+    "id": "E09",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 1,
+    "defenderBranches": 0,
+    "distance": 1
+  },
+  {
+    "id": "E10",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 1,
+    "defenderBranches": 0,
+    "distance": 1
+  },
+  {
+    "id": "E11",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 1,
+    "defenderBranches": 0,
+    "distance": 1
+  },
+  {
+    "id": "E12",
+    "states": 10,
+    "visited": 24,
+    "alternatives": 1,
+    "defenderBranches": 1,
+    "distance": 3
+  },
+  {
+    "id": "E13",
+    "states": 5,
+    "visited": 21,
+    "alternatives": 1,
+    "defenderBranches": 1,
+    "distance": 3
+  },
+  {
+    "id": "E14",
+    "states": 7,
+    "visited": 20,
+    "alternatives": 1,
+    "defenderBranches": 1,
+    "distance": 3
+  },
+  {
+    "id": "S01",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 1,
+    "defenderBranches": 0,
+    "distance": 1
+  },
+  {
+    "id": "S02",
+    "states": 1,
+    "visited": 1,
+    "alternatives": 2,
+    "defenderBranches": 0,
+    "distance": 1
+  }
+]

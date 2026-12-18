@@ -2,7 +2,14 @@
 
 Official private repository for an original chess education and gameplay project. Working title; no production release.
 
-## Current baseline — P05 original 2D art and presentation candidate
+## Current baseline — P06 practice lab candidate
+
+**Chess Practice Lab** adds 26 playable training units: 14 endgames, six opening plan trainers with 12 legal branches and off-book continuation, and six practical scenarios (four with the real optional engine). Exact bounded certificates accept all guaranteed goal moves; training results stay separate from academy mastery. Open the academy and select **افتح المختبر**.
+
+- [P06 engineering report (Arabic)](docs/engineering/p06/README_AR.md) · [P06 evidence](evidence/p06/README.md) · [QA overlay](evidence/p06/QA_STATUS.csv)
+- [Lab desktop](evidence/p06/catalog-1366.png) · [Mobile training](evidence/p06/endgame-390.png) · [Opening tree](evidence/p06/opening-tree-1366.png) · [Engine scenario](evidence/p06/scenario-1366.png)
+
+## P05 original 2D art and presentation candidate
 
 **Ember & Ivory** is now integrated across play, academy, review and notebook: 48 original vector piece masters across four themes, ten optional original synthesized sounds, local Noto Sans Arabic (OFL-1.1), durable appearance settings, non-blocking move motion and reduced-motion support. See [P05 implementation (Arabic)](docs/engineering/p05/README_AR.md), [actual rendering evidence](evidence/p05/README.md), [piece gallery](evidence/p05/piece-gallery.png), [desktop game](evidence/p05/play-1366.png), [mobile game](evidence/p05/play-390.png).
 
@@ -54,6 +61,8 @@ npm run test:learning:browser
 npm run test:appearance:browser
 # after provisioning the local engine and rebuilding:
 # npm run test:review:browser
+# npm run test:lab:browser
+# STOCKFISH_JS=/path/to/stockfish-19-lite-single.js npm run test:lab:real
 npm run bench:p01
 ```
 
@@ -66,7 +75,7 @@ npm run dev
 ```
 PowerShell users should set `$env:STOCKFISH_PACKAGE` to the installed package directory. No engine binaries checked in. Internal tests only; no external redistribution until compliance review. See P02 report for all actual engine tests.
 
-P01/P02/P03/P04/P05 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
+P01/P02/P03/P04/P05/P06 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
 
 ## Historical P00 baseline
 
@@ -77,4 +86,4 @@ P01/P02/P03/P04/P05 are engineering candidates, not an announced finished AAA ga
 
 ## Next gated phase
 
-P06 endgame, opening and scenario production is the next implementation phase, subject to unresolved P01–P05 release criteria. P05 is a working 2D art candidate for existing modes; independent visual usability, physical-device performance, language coverage and the remaining planned screens are not complete. No release sign-off or public deployment.
+P07 learning transfer and usability evaluation is the next gated phase, subject to unresolved P01–P06 release criteria. P06 is a working bounded curriculum candidate, not an expert-approved comprehensive repertoire or evidence of human skill gain. No release sign-off or public deployment.

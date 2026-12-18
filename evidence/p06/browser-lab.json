@@ -1,0 +1,141 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "case": "Exact proof alternative, actual defense, hint persisted across reload, goal-based mate, history preview immutable",
+      "pass": true
+    },
+    {
+      "case": "Promotion cancel without mutation and rook alternative accepted",
+      "pass": true
+    },
+    {
+      "case": "Opening tree SAN/board sync and legal off-book continuation, abandoned run persisted",
+      "pass": true
+    },
+    {
+      "case": "Real Stockfish worker replies, durable reload and ordinary game unaffected",
+      "pass": true
+    },
+    {
+      "case": "Unavailable real engine: no invented move, saved learner move and successful retry",
+      "pass": true
+    },
+    {
+      "case": "Goal filter, keyboard promotion, stale tab conflict rejected and winning durable move restored",
+      "pass": true
+    },
+    {
+      "case": "20 category/live viewport combinations from 360 to 1920, no horizontal overflow and square board",
+      "pass": true
+    }
+  ],
+  "matrix": [
+    {
+      "w": 360,
+      "category": "النهايات",
+      "pass": true
+    },
+    {
+      "w": 360,
+      "category": "الافتتاحيات",
+      "pass": true
+    },
+    {
+      "w": 360,
+      "category": "المواقف التطبيقية",
+      "pass": true
+    },
+    {
+      "w": 360,
+      "category": "live",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "category": "النهايات",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "category": "الافتتاحيات",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "category": "المواقف التطبيقية",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "category": "live",
+      "pass": true
+    },
+    {
+      "w": 768,
+      "category": "النهايات",
+      "pass": true
+    },
+    {
+      "w": 768,
+      "category": "الافتتاحيات",
+      "pass": true
+    },
+    {
+      "w": 768,
+      "category": "المواقف التطبيقية",
+      "pass": true
+    },
+    {
+      "w": 768,
+      "category": "live",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "category": "النهايات",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "category": "الافتتاحيات",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "category": "المواقف التطبيقية",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "category": "live",
+      "pass": true
+    },
+    {
+      "w": 1920,
+      "category": "النهايات",
+      "pass": true
+    },
+    {
+      "w": 1920,
+      "category": "الافتتاحيات",
+      "pass": true
+    },
+    {
+      "w": 1920,
+      "category": "المواقف التطبيقية",
+      "pass": true
+    },
+    {
+      "w": 1920,
+      "category": "live",
+      "pass": true
+    }
+  ],
+  "workers": [
+    "http://127.0.0.1:46753/engine/stockfish-19-lite-single.js",
+    "http://127.0.0.1:46753/engine/stockfish-19-lite-single.js",
+    "http://127.0.0.1:46753/engine/stockfish-19-lite-single.js"
+  ],
+  "pageErrors": []
+}

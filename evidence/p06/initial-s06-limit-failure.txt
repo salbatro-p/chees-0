@@ -1,0 +1,22 @@
+S06 failed 25 انتهى حد النقلات دون تحقق الهدف؛ لا يعني خسارة الوضعية. Kd7 Kb7 e6 Kb6 Kd6 Kb5 Kd5 Kb6 e7 Ka5 Kc5 Ka4 Kc4 Ka3 Kc3 Ka2 Kd4 Kb2 Kc4 Kc2 Kc5 Kb1 Kd5 Kc2 Ke6 Kd3 Kd5 Ke3 Kd6 Ke4 e8=Q+ Kd4 Qf8 Kc3 Kd5 Kc2 Qc8+ Kd3 Qb8 Kd2 Ke4 Kc2 Ke3 Kc3 Qb6 Kc4 Kf3 Kd5 Qg6
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: S06 did not convert within the declared limit
++ actual - expected
+
++ 'failed'
+- 'success'
+
+    at file:///workspace/scratch/3f5031346c3b/atelier-p00/packages/chess-learn/scripts/real-p06.ts:16:93
+    at process.processTicksAndRejections (node:internal/process/task_queues:104:5) {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: 'failed',
+  expected: 'success',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v24.24.0

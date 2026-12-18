@@ -1,0 +1,18 @@
+✔ P06 catalog canonical legal fixtures, unique IDs, source skill links, 12 legal opening branches (75.650967ms)
+✔ P06 deterministic regenerated certificates; every certified attack and every legal reply terminates in objective (6626.290109ms)
+✔ Every certified root alternative succeeds against delay-maximizing defender (3396.371637ms)
+✔ Legal but non-proving move is not rejected as illegal; counterexample played, no false success (33.12773ms)
+✔ Both safe promotions accepted, knight underpromotion does not meet stated goal; black orientation valid (11.850303ms)
+✔ All 12 book variants pass plan criteria based on board and move history (2662.458405ms)
+✔ Off-book opening reply is legal and lesson continues; alternate development succeeds (612.433451ms)
+✔ Invalid move/actor, forged defense, post-terminal move and unexpected engine reply are rejected (21.069892ms)
+✔ Durable event state: hints, archive, exact replay, no duplicate IDs or unfinished archive (10.668082ms)
+✔ Engine scenario snapshots preserve full history and validated color/turn (32.941266ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 13674.170957

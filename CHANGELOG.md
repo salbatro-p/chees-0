@@ -1,5 +1,11 @@
 # Change log
 
+## P06 Practice Lab candidate — 2026-12-18
+- Added 14 playable endgames, six branching opening plan trainers, two bounded tactical scenarios and four real optional UCI engine conversion scenarios.
+- Added reproducible adversarial goal certificates, all legal defender branches, off-book legal continuation with explicit limited policy, and SAN-synchronized opening previews.
+- Added separate local CAS persistence, training goal feedback and replay, accessible promotion cancellation and strict legal UCI validation; preserve previous ordinary games and academy mastery.
+- Added 10 unit tests, seven actual browser case groups, 20 responsive checks, real UCI self-play conversion fixtures and CI gates. Independent coach/content and real-player evaluation remain open.
+
 ## P05 Ember & Ivory original 2D presentation candidate — 2026-12-18
 - Replaced placeholder glyphs in play, learning, review, notebook and promotion choices with 48 original editable SVG pieces, four distinct appearance sets, deterministic original geometry/palettes, and 10 synthesized non-musical UI cues with checksum registry.
 - Integrated local Noto Sans Arabic WOFF2 regular/bold with distribution license, optional sound/volume, persistent themes and motion preferences, non-blocking committed-move motion, check badges and keyboard promotion improvements.

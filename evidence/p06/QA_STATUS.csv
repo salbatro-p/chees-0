@@ -1,0 +1,3 @@
+test_id,status,scope,evidence,remaining
+QA-047,PARTIAL,16 bounded objectives with 100 certificate nodes and all legal defender responses; four real UCI conversion scenarios,proof-generation.json; unit-p06.txt; real-scenarios.json; browser-lab.json,Independent coach approval; comprehensive endgames and actual human conversion study
+QA-048,PARTIAL,12 legal authored opening branches with criteria; deterministic legal continuation out of book; browser SAN-board preview,unit-p06.txt; browser-lab.json; opening-tree-1366.png; opening-deviation-1366.png,Independent coach review of repertoire/criteria across broad off-book play and usability pilot

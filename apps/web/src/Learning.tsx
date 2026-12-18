@@ -14,6 +14,7 @@ import type {Square,Promotion} from '../../../packages/chess-domain/src/rules.ts
 import {IndexedLearningStore} from './learning-idb.ts';
 import {LearningController} from './learning-controller.ts';
 import './learning.css';
+const Lab=React.lazy(()=>import('./Lab.tsx').then(m=>({default:m.Lab})));
 const store=new IndexedLearningStore();
 import {Brand,Piece,useAppearance} from './appearance.tsx';
 const names={k:'ملك',q:'وزير',r:'رخ',b:'فيل',n:'حصان',p:'بيدق'};
@@ -26,6 +27,7 @@ function stamp(t:number){return new Intl.DateTimeFormat('ar',{dateStyle:'medium'
 function saveFile(name:string,raw:string){const url=URL.createObjectURL(new Blob([raw],{type:'application/json'})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000)}
 export function Learning({theme,onBack}:{theme:string;onBack:()=>void}){
  const {cue}=useAppearance();
+ const [labOpen,setLabOpen]=useState(false);
  const [controller,setController]=useState<LearningController|null>(null),[state,setState]=useState<LearningState|null>(null),[error,setError]=useState(''),[busy,setBusy]=useState(false),[selectedSkill,setSelectedSkill]=useState<ActiveSkill>('F01');
  const [feedbackId,setFeedbackId]=useState<string|null>(null),[now,setNow]=useState(Date.now());
  const timer=useRef<Timer|null>(null),working=useRef(false);
@@ -72,6 +74,7 @@ export function Learning({theme,onBack}:{theme:string;onBack:()=>void}){
   if(a&&!await act({type:'checkpoint',attemptId:a.id,elapsedMs:elapsed()}))return;
   onBack()
  }
+ if(labOpen)return <React.Suspense fallback={<main className="loading">جارٍ فتح المختبر…</main>}><Lab theme={theme} onBack={()=>setLabOpen(false)}/></React.Suspense>;
  const header=<header className="top"><Brand subtitle="الأكاديمية"/><div className="header-actions"><button disabled={busy} onClick={()=>void back()}>العودة للعب</button></div></header>;
  if(!state)return <div className="app academy" data-theme={theme}>{header}<main><h1>الأكاديمية</h1><p role="status">{error||'استعادة ملف التعلم…'}</p>{error&&<button onClick={()=>void initialize()}>إعادة المحاولة</button>}</main></div>;
  const a=state.active,feedback=feedbackId?state.attempts.find(v=>v.id===feedbackId):undefined,current=a?item(a.itemId):feedback?item(feedback.itemId):null;
@@ -110,6 +113,7 @@ export function Learning({theme,onBack}:{theme:string;onBack:()=>void}){
  return <div className="app academy" data-theme={theme}>{header}<main className="academy-main">
   <div className="academy-head"><div><span className="academy-kicker">استرجاع نشط · تدريب هادف</span><h1>أكاديمية الشطرنج</h1><p>تدرّب على المهارة التي تحتاجها، ثم أثبتها بمحاولة جديدة دون تلميح.</p></div><button disabled={busy||!diagLeft} className="primary" onClick={()=>void begin('diagnostic')}>ابدأ التشخيص</button></div>
   {disclaimer}{errorBox}
+  <section className="learn-card lab-entry" style={{display:'flex',flexWrap:'wrap',alignItems:'center',justifyContent:'space-between',gap:12,marginBottom:16}}><div><h2>مختبر الشطرنج</h2><p className="learn-small">النهايات، أفكار الافتتاحيات، ومواقف لعب ضد دفاع فعلي.</p></div><button className="primary" disabled={busy} onClick={()=>setLabOpen(true)}>افتح المختبر</button></section>
   <div className="learn-stats">
     <div className="learn-stat"><strong data-testid="academy-independent">{all.reduce((n,t)=>n+t.independent,0)}</strong><span>محاولات مستقلة جديدة</span></div>
     <div className="learn-stat"><strong data-testid="academy-due">{plan.due}</strong><span>مراجعات مستحقة</span></div>
