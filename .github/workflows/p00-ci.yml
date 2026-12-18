@@ -1,4 +1,4 @@
-name: Chess gameplay, learning, review, art and practice lab checks
+name: Chess gameplay, learning, review, art, practice lab and evaluation checks
 
 on:
   push:
@@ -49,3 +49,8 @@ jobs:
       - run: npm run test:review:browser
       - run: npm run test:lab:real
       - run: npm run test:lab:browser
+      - name: Reproduce P07 held-out forms
+        run: |
+          npm run generate:study
+          git diff --exit-code -- packages/chess-learn/data/p07/forms.json
+      - run: npm run test:study:browser

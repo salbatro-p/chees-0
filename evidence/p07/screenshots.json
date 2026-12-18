@@ -1,0 +1,56 @@
+[
+  {
+    "path": "evidence/p07/assessment-1366.webp",
+    "width": 1366,
+    "height": 1105,
+    "pngBytes": 330376,
+    "webpBytes": 213542,
+    "sha256": "31dd24ee118d02d0633a93fdd5065b949b59cbbfc6c314dec20079fa2a739483",
+    "decodedPixelsIdentical": true
+  },
+  {
+    "path": "evidence/p07/assessment-390.webp",
+    "width": 390,
+    "height": 973,
+    "pngBytes": 131611,
+    "webpBytes": 93672,
+    "sha256": "8719fe156b9abd6f01ad1cbfd15af700da002eaf15ef3e28091b0c0c5211037a",
+    "decodedPixelsIdentical": true
+  },
+  {
+    "path": "evidence/p07/baseline-1366.webp",
+    "width": 1366,
+    "height": 1502,
+    "pngBytes": 394038,
+    "webpBytes": 228526,
+    "sha256": "05eb9c3fe7f82b829723c21a02bbed4d5264fbbfb9ab09e382cf6a942875dee5",
+    "decodedPixelsIdentical": true
+  },
+  {
+    "path": "evidence/p07/comparison-1366.webp",
+    "width": 1366,
+    "height": 1502,
+    "pngBytes": 396731,
+    "webpBytes": 230280,
+    "sha256": "307941d2c088a9a6e5f0ae21382a41193a8d59b2a515e569b91a13c9cb5a36a8",
+    "decodedPixelsIdentical": true
+  },
+  {
+    "path": "evidence/p07/dashboard-1366.webp",
+    "width": 1366,
+    "height": 1329,
+    "pngBytes": 386257,
+    "webpBytes": 228422,
+    "sha256": "90f47c161a1b6181d7e71ec1f6661ed434a27d490961ec631b92e4a9b565e77c",
+    "decodedPixelsIdentical": true
+  },
+  {
+    "path": "evidence/p07/dashboard-390.webp",
+    "width": 390,
+    "height": 1825,
+    "pngBytes": 160909,
+    "webpBytes": 94338,
+    "sha256": "5d2c8d57e10d1a7b3f18ae552b1cc40abcc21e958d41d80adb1bc8a3916b3bd9",
+    "decodedPixelsIdentical": true
+  }
+]

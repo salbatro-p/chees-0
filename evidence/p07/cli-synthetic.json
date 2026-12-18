@@ -1,0 +1,200 @@
+{
+  "scope": "synthetic CLI validation, zero actual participants, no effectiveness estimate",
+  "allocation": {
+    "protocol": "p07-protocol-v1",
+    "seed": 982,
+    "assignments": [
+      {
+        "id": "synthetic-1",
+        "band": "beginner",
+        "arm": "adaptive",
+        "rotation": 2
+      },
+      {
+        "id": "synthetic-2",
+        "band": "beginner",
+        "arm": "comparison",
+        "rotation": 4
+      },
+      {
+        "id": "synthetic-3",
+        "band": "intermediate",
+        "arm": "comparison",
+        "rotation": 4
+      },
+      {
+        "id": "synthetic-4",
+        "band": "intermediate",
+        "arm": "adaptive",
+        "rotation": 1
+      }
+    ],
+    "codes": [
+      {
+        "id": "synthetic-1",
+        "code": "P07:synthetic-1:beginner:adaptive:2"
+      },
+      {
+        "id": "synthetic-2",
+        "code": "P07:synthetic-2:beginner:comparison:4"
+      },
+      {
+        "id": "synthetic-3",
+        "code": "P07:synthetic-3:intermediate:comparison:4"
+      },
+      {
+        "id": "synthetic-4",
+        "code": "P07:synthetic-4:intermediate:adaptive:1"
+      }
+    ]
+  },
+  "analysisNoSummaries": {
+    "protocol": "p07-protocol-v1",
+    "scope": "available-case exploratory change; not ITT estimate or efficacy proof",
+    "assigned": 4,
+    "received": 0,
+    "groups": [
+      {
+        "arm": "adaptive",
+        "assigned": 2,
+        "observed": 0,
+        "absent": 2,
+        "withdrawn": 0,
+        "baselineOnly": 0,
+        "missing": 2,
+        "retentionCompleted": [
+          0,
+          0,
+          0
+        ],
+        "meanChangePoints": null,
+        "assignedBound": [
+          -100,
+          100
+        ]
+      },
+      {
+        "arm": "comparison",
+        "assigned": 2,
+        "observed": 0,
+        "absent": 2,
+        "withdrawn": 0,
+        "baselineOnly": 0,
+        "missing": 2,
+        "retentionCompleted": [
+          0,
+          0,
+          0
+        ],
+        "meanChangePoints": null,
+        "assignedBound": [
+          -100,
+          100
+        ]
+      }
+    ],
+    "differencePercentagePoints": null,
+    "bootstrap95AvailableCases": null,
+    "bootstrapSeed": 87123,
+    "bootstrapReplicates": 0,
+    "assignedDifferenceBound": [
+      -200,
+      200
+    ],
+    "limitations": [
+      "No imputation for missing participants; assigned bounds show extreme possible scores, not a CI.",
+      "Forms structurally matched but not psychometrically equated.",
+      "Equal full dose and intervention compliance require external observation; academy time is partial.",
+      "No causal conclusion or Elo conversion."
+    ]
+  },
+  "usabilityEmpty": {
+    "participants": 0,
+    "taskOpportunities": 0,
+    "unassisted": 0,
+    "taskCompletionFraction": null,
+    "target": 0.9,
+    "targetDescriptivelyMet": null,
+    "allTasksUnassisted": 0,
+    "participantWilson95": null,
+    "perTask": [
+      {
+        "task": "onboarding",
+        "assigned": 0,
+        "observed": 0,
+        "unassisted": 0,
+        "assisted": 0,
+        "failed": 0,
+        "notAttempted": 0,
+        "unrecorded": 0,
+        "meanUnassistedSeconds": null
+      },
+      {
+        "task": "promotion",
+        "assigned": 0,
+        "observed": 0,
+        "unassisted": 0,
+        "assisted": 0,
+        "failed": 0,
+        "notAttempted": 0,
+        "unrecorded": 0,
+        "meanUnassistedSeconds": null
+      },
+      {
+        "task": "lesson",
+        "assigned": 0,
+        "observed": 0,
+        "unassisted": 0,
+        "assisted": 0,
+        "failed": 0,
+        "notAttempted": 0,
+        "unrecorded": 0,
+        "meanUnassistedSeconds": null
+      },
+      {
+        "task": "analysis",
+        "assigned": 0,
+        "observed": 0,
+        "unassisted": 0,
+        "assisted": 0,
+        "failed": 0,
+        "notAttempted": 0,
+        "unrecorded": 0,
+        "meanUnassistedSeconds": null
+      },
+      {
+        "task": "cancel_job",
+        "assigned": 0,
+        "observed": 0,
+        "unassisted": 0,
+        "assisted": 0,
+        "failed": 0,
+        "notAttempted": 0,
+        "unrecorded": 0,
+        "meanUnassistedSeconds": null
+      },
+      {
+        "task": "find_due",
+        "assigned": 0,
+        "observed": 0,
+        "unassisted": 0,
+        "assisted": 0,
+        "failed": 0,
+        "notAttempted": 0,
+        "unrecorded": 0,
+        "meanUnassistedSeconds": null
+      }
+    ],
+    "scope": "Target is descriptive; no independent CI treating correlated tasks as independent observations."
+  },
+  "powerHypothetical": {
+    "alpha": 0.05,
+    "power": 0.8,
+    "sdPercentagePoints": 20,
+    "minDifference": 10,
+    "dropout": 0.2,
+    "completePerArm": 63,
+    "enrollPerArm": 79,
+    "method": "Equal-arm normal approximation for difference in mean change; requires pilot variance and design review."
+  }
+}

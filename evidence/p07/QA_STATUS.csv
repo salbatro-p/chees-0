@@ -1,0 +1,3 @@
+test_id,status,scope,evidence,remaining
+QA-049,PARTIAL,80 structurally matched proof-verified assessment items; deterministic rotation and timing; independent scoring and partial dose; tested analysis CLI using synthetic fixtures,form-reproducibility.txt; check-output.txt; browser-study.json; cli-synthetic.json,Human psychometric calibration; recruitment; real controlled data; full dose logging; independent statistical review
+QA-050,PARTIAL,Seven automated Chromium case groups; ten viewport combinations; consent pause withdraw delete; human usability observation and aggregation scaffolding,browser-study.json; screenshots.json; cli-synthetic.json,Real diverse participant study and physical devices; assistive-technology audit; demonstrate >=90% unassisted completion

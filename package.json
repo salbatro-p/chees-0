@@ -39,7 +39,10 @@
     "test:appearance:browser": "node apps/web/tests/appearance-smoke.mjs",
     "generate:lab": "node --experimental-strip-types packages/chess-learn/scripts/generate-p06.ts",
     "test:lab:real": "node --experimental-strip-types packages/chess-learn/scripts/real-p06.ts",
-    "test:lab:browser": "node --experimental-strip-types apps/web/tests/lab-smoke.mjs"
+    "test:lab:browser": "node --experimental-strip-types apps/web/tests/lab-smoke.mjs",
+    "generate:study": "node --experimental-strip-types packages/chess-learn/scripts/generate-p07.ts",
+    "test:study:browser": "node --experimental-strip-types apps/web/tests/evaluation-smoke.mjs",
+    "pilot:p07": "node --experimental-strip-types packages/chess-learn/scripts/pilot-p07.ts"
   },
   "dependencies": {
     "chess.js": "1.4.0",

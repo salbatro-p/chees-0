@@ -2,7 +2,14 @@
 
 Official private repository for an original chess education and gameplay project. Working title; no production release.
 
-## Current baseline — P06 practice lab candidate
+## Current baseline — P07 independent evaluation candidate
+
+**Progress Center**: actual academy practice and transfer evidence, a personal error notebook and lab rollup, 80 separately held-out machine-verified positions in five structurally matched forms, independent pre/post/retention assessments, local consent and aggregated export. Choose **الأكاديمية → افتح مركز التطور**. No human effectiveness or psychometric equivalence claim.
+
+- [P07 engineering report (Arabic)](docs/engineering/p07/README_AR.md) · [Pilot protocol](docs/engineering/p07/PILOT_PROTOCOL.md) · [Asset and storage policy (Arabic)](docs/engineering/p07/ASSET_STORAGE_POLICY_AR.md)
+- [Evidence](evidence/p07/README.md) · [QA overlay](evidence/p07/QA_STATUS.csv) · [Desktop](evidence/p07/dashboard-1366.webp) · [Mobile](evidence/p07/assessment-390.webp)
+
+## P06 practice lab candidate
 
 **Chess Practice Lab** adds 26 playable training units: 14 endgames, six opening plan trainers with 12 legal branches and off-book continuation, and six practical scenarios (four with the real optional engine). Exact bounded certificates accept all guaranteed goal moves; training results stay separate from academy mastery. Open the academy and select **افتح المختبر**.
 
@@ -59,6 +66,7 @@ npx playwright install chromium
 npm run test:browser
 npm run test:learning:browser
 npm run test:appearance:browser
+npm run test:study:browser
 # after provisioning the local engine and rebuilding:
 # npm run test:review:browser
 # npm run test:lab:browser
@@ -75,7 +83,7 @@ npm run dev
 ```
 PowerShell users should set `$env:STOCKFISH_PACKAGE` to the installed package directory. No engine binaries checked in. Internal tests only; no external redistribution until compliance review. See P02 report for all actual engine tests.
 
-P01/P02/P03/P04/P05/P06 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
+P01/P02/P03/P04/P05/P06/P07 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
 
 ## Historical P00 baseline
 
@@ -86,4 +94,4 @@ P01/P02/P03/P04/P05/P06 are engineering candidates, not an announced finished AA
 
 ## Next gated phase
 
-P07 learning transfer and usability evaluation is the next gated phase, subject to unresolved P01–P06 release criteria. P06 is a working bounded curriculum candidate, not an expert-approved comprehensive repertoire or evidence of human skill gain. No release sign-off or public deployment.
+P08 persistence/synchronization and delivery preparation is the next gated engineering phase, subject to unresolved P01–P07 criteria. P07 is an evaluation-ready engineering candidate, not human efficacy or usability evidence. Independent coach review and the actual pilot remain open. No release sign-off or public deployment.

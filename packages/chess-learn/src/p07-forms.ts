@@ -1,0 +1,12 @@
+import raw from '../data/p07/forms.json' with {type:'json'};
+import type {Item} from './content-types.ts';
+export const FORM_VERSION=raw.version;
+export const FORM_IDS=['A','B','C','D','E'] as const;
+export type FormId=typeof FORM_IDS[number];
+const deepFreeze=<T>(v:T):T=>{if(v&&typeof v==='object'&&!Object.isFrozen(v)){for(const x of Object.values(v))deepFreeze(x);Object.freeze(v)}return v};
+export const FORMS=deepFreeze(raw.forms as {id:FormId;items:Item[]}[]);
+export const form=(id:FormId)=>{const f=FORMS.find(f=>f.id===id);if(!f)throw Error('invalid_form');return f.items};
+export const FORM_SIZE=16;
+export const WAVE_IDS=['baseline','post','retention4','retention8','retention12'] as const;
+export type Wave=typeof WAVE_IDS[number];
+export const waveForm=(rotation:number,wave:Wave):FormId=>{if(!Number.isInteger(rotation)||rotation<0||rotation>=FORM_IDS.length||!WAVE_IDS.includes(wave))throw Error('invalid_form_rotation');return FORM_IDS[(rotation+WAVE_IDS.indexOf(wave))%5]!};

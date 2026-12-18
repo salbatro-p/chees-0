@@ -1,0 +1,3 @@
+1d063e01287f7de79615a3964b5c5a24b57059dce24d1ffd994153c2614c9fc0  packages/chess-learn/data/p07/forms.json
+1d063e01287f7de79615a3964b5c5a24b57059dce24d1ffd994153c2614c9fc0  packages/chess-learn/data/p07/forms.json
+Byte-identical regeneration PASS

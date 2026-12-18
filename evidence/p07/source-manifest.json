@@ -1,0 +1,111 @@
+{
+  "baseline": "e67be26dd4e0241fc23b3a271d55d7e1fac53554",
+  "scope": "P07 changed engineering source/config/docs and data; QA evidence omitted from this manifest; Git tree includes evidence",
+  "files": [
+    {
+      "path": ".github/workflows/p00-ci.yml",
+      "sha256": "e5c873820293ff9cd068ae37ffe7e122b06673761ef698476e307a388d3c302f",
+      "bytes": 1923
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "7c1ccd1157fab17f4f99ead19ba810bb22b5d14bac8369fa5a9d888c935432e8",
+      "bytes": 293
+    },
+    {
+      "path": "README.md",
+      "sha256": "13604679a31bcfdeacc39c7856868519b3344b2aef482fe0a7052c62513f5d4b",
+      "bytes": 7301
+    },
+    {
+      "path": "apps/web/src/Evaluation.tsx",
+      "sha256": "322d6c6e0377fa4b7a617dc9b5c311b7389ab32f9a4812ba788ab7dd26f1b51a",
+      "bytes": 18676
+    },
+    {
+      "path": "apps/web/src/ExerciseBoard.tsx",
+      "sha256": "0729a3cd5641929bb3d7c1eaaac37d50f14bab6d0daed994eebf0f18b012b802",
+      "bytes": 5035
+    },
+    {
+      "path": "apps/web/src/Learning.tsx",
+      "sha256": "7b25205136076966733bf9d99817aa8b4046d2801701486baf2e960e2e821196",
+      "bytes": 19839
+    },
+    {
+      "path": "apps/web/src/evaluation.css",
+      "sha256": "a64a60b3784019c334a05b52395c16c7ab74d8d3519f3c7a6c8f80442bfa2dad",
+      "bytes": 5166
+    },
+    {
+      "path": "apps/web/src/study-idb.ts",
+      "sha256": "90e9d308f5d5f9d6fc16a61d6d0c2d095203eb6a72058e90732c71bc59123bda",
+      "bytes": 1936
+    },
+    {
+      "path": "apps/web/tests/evaluation-smoke.mjs",
+      "sha256": "96123f93235761afeaea6f136960f7636ad44832a621bf702feaae8774515dad",
+      "bytes": 10448
+    },
+    {
+      "path": "docs/engineering/p07/ASSET_STORAGE_POLICY_AR.md",
+      "sha256": "f2873ecac30d989dc5444b51f9421a8fc46e57711b6cae6a8c4878458c8129cb",
+      "bytes": 4411
+    },
+    {
+      "path": "docs/engineering/p07/PILOT_PROTOCOL.md",
+      "sha256": "01d085dbd55faf6660c7840bd1ce0dda3ca0833730e14015606ad2fac91b07b1",
+      "bytes": 6483
+    },
+    {
+      "path": "docs/engineering/p07/README_AR.md",
+      "sha256": "31a644f9e96d3ab023bad83f1aab7aeb37d96a6926a606c6f71754d195165312",
+      "bytes": 3999
+    },
+    {
+      "path": "package.json",
+      "sha256": "874167927d565509d91442ca0b4e72ee519b02103a723e922f54a93272e4a77b",
+      "bytes": 3619
+    },
+    {
+      "path": "packages/chess-learn/data/p07/forms.json",
+      "sha256": "1d063e01287f7de79615a3964b5c5a24b57059dce24d1ffd994153c2614c9fc0",
+      "bytes": 116743
+    },
+    {
+      "path": "packages/chess-learn/scripts/generate-p07.ts",
+      "sha256": "6abbbd8fbdbb226c1bfb7d7d1adbd048e47aa35c2d9430edf26f011f8b42af09",
+      "bytes": 10298
+    },
+    {
+      "path": "packages/chess-learn/scripts/pilot-p07.ts",
+      "sha256": "a2e858013d06edb0673a02269496200169811818a115b29dda4f94bf336d61d4",
+      "bytes": 1107
+    },
+    {
+      "path": "packages/chess-learn/src/p07-forms.ts",
+      "sha256": "f8a94bb46028dbb06e9f12ef3cc159e4c78130787eb6bd356ce051bb26e105c7",
+      "bytes": 993
+    },
+    {
+      "path": "packages/chess-learn/src/p07-measure.ts",
+      "sha256": "6e8d37bdcb226ffd83d77a15b0acf4b5acbfe9122e6eb288fbbabf34f47cdb56",
+      "bytes": 2632
+    },
+    {
+      "path": "packages/chess-learn/src/p07-pilot.ts",
+      "sha256": "99519430ec34343bb4f68b4e895aa5f46f55b2494c79e4ff8a5d760775f1ee1e",
+      "bytes": 9430
+    },
+    {
+      "path": "packages/chess-learn/src/p07-state.ts",
+      "sha256": "2fe0c8af21963ada69ceccce9bb90e69d36bcbf6da984d5fe09afc387b8bc414",
+      "bytes": 6986
+    },
+    {
+      "path": "packages/chess-learn/tests/p07.test.ts",
+      "sha256": "ab24aa8269abee6463a2bbb769f9e76f02a56351b6fa32eeec22cca3a038077e",
+      "bytes": 10188
+    }
+  ]
+}
