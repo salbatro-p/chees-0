@@ -1,0 +1,124 @@
+{
+  "scope": "P00 library feasibility; not product performance",
+  "environment": {
+    "node": "v24.24.0",
+    "platform": "linux",
+    "arch": "x64",
+    "kernel": "6.18.64",
+    "cpu": "AMD EPYC 9V74 80-Core Processor",
+    "logicalCpus": 9,
+    "totalMemoryBytes": 10451402752
+  },
+  "perft": [
+    {
+      "name": "initial",
+      "depth": 1,
+      "nodes": 20,
+      "samples_ms": [
+        1.559,
+        0.336,
+        0.358,
+        0.41,
+        1.344
+      ],
+      "p50_ms": 0.41,
+      "p95_ms": 1.559
+    },
+    {
+      "name": "initial",
+      "depth": 2,
+      "nodes": 400,
+      "samples_ms": [
+        2.119,
+        1.228,
+        1.163,
+        1.237,
+        0.918
+      ],
+      "p50_ms": 1.228,
+      "p95_ms": 2.119
+    },
+    {
+      "name": "initial",
+      "depth": 3,
+      "nodes": 8902,
+      "samples_ms": [
+        33.088,
+        18.822,
+        10.195,
+        9.277,
+        10.77
+      ],
+      "p50_ms": 10.77,
+      "p95_ms": 33.088
+    },
+    {
+      "name": "initial",
+      "depth": 4,
+      "nodes": 197281,
+      "samples_ms": [
+        244.155,
+        273.809,
+        251.799,
+        234.274,
+        225.32
+      ],
+      "p50_ms": 244.155,
+      "p95_ms": 273.809
+    },
+    {
+      "name": "kiwipete",
+      "depth": 1,
+      "nodes": 48,
+      "samples_ms": [
+        0.257,
+        0.127,
+        0.113,
+        0.109,
+        0.107
+      ],
+      "p50_ms": 0.113,
+      "p95_ms": 0.257
+    },
+    {
+      "name": "kiwipete",
+      "depth": 2,
+      "nodes": 2039,
+      "samples_ms": [
+        5.065,
+        3.122,
+        2.748,
+        2.582,
+        2.392
+      ],
+      "p50_ms": 2.748,
+      "p95_ms": 5.065
+    },
+    {
+      "name": "kiwipete",
+      "depth": 3,
+      "nodes": 97862,
+      "samples_ms": [
+        137.194,
+        122.462,
+        123.371,
+        143.275,
+        122.573
+      ],
+      "p50_ms": 123.371,
+      "p95_ms": 143.275
+    }
+  ],
+  "initial_snapshot": {
+    "n": 200,
+    "p50_ms": 0.611,
+    "p95_ms": 2.201
+  },
+  "memory": {
+    "rss": 91017216,
+    "heapTotal": 31891456,
+    "heapUsed": 14435048,
+    "external": 10664932,
+    "arrayBuffers": 254238
+  }
+}

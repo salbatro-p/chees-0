@@ -1,0 +1,19 @@
+{
+  "baseline": "9fb4c57537bfc600d7b93c0b0dd8ba830f74eb0b",
+  "sha256": {
+    ".github/workflows/p00-ci.yml": "b5d2666ec566387e69a8dd65d987884d2641cec0b9c6cb3d8264d0c627a9bfeb",
+    ".nvmrc": "68ca3fba3b7e864770cb61aeb306d4bd4354b68ab4dd38450860c5d823e42a53",
+    "package-lock.json": "31aab62639eee1f203d191260f2b52795b39c68071ab0f123c1ffe6c11c2f860",
+    "package.json": "aa1fcc8fa9321032001e10b266f6f9b741089e198549fa44458178cef41dd95e",
+    "spikes/p00/index.html": "45f5f116ae3bfcf53f84999ab8eb8a6fdd43bf9ee06cd7128bc4465c155749a2",
+    "spikes/p00/scripts/bench-rules.ts": "ea18bcee4a4b5dae8d3c62f8a3bb6b70241fc63e1cf70fdc0880f5a77493374b",
+    "spikes/p00/scripts/probe-engine-browser.mjs": "15fe28e1b7cef1e1593cbb1f9787a5699cdf6b42acfbfa21cd9de6993824c389",
+    "spikes/p00/scripts/probe-engine.ts": "4ee2a182175dbf1a07c213cac32a4b5652616b0a971923cabef7a11b4ca5f089",
+    "spikes/p00/scripts/smoke-browser.mjs": "e97df40a6808ae0a01142d4fe86d1a48a7af63c8d685834989585342ac66f727",
+    "spikes/p00/src/main.tsx": "f11b0a6c79ab1565a12a61488e3e6eb4fc14dd3148f280866c0f1495ed81a037",
+    "spikes/p00/src/rules-spike.ts": "0737eba35e8b101d9c3b5c05ed932300672aedeeaa8689e9d21a5c44cfbddd9f",
+    "spikes/p00/src/style.css": "0d3c3de09507cc787b0e348344cf517eb6ca75a8438979ca417f3b6b874f0391",
+    "spikes/p00/tests/rules.test.ts": "aae91151fc2b8d9d4c06ef036604069e7d486ffb2b7eeeb6d61b886260738f63",
+    "tsconfig.json": "b372ba71dfd94103127deddb316c9ce1ba616bef4100193f7f28bf2d22302463"
+  }
+}

@@ -1,12 +1,28 @@
 # CHECKMATE ATELIER — Chess Learning & Simulation
 
-Official repository for an original chess education and gameplay project. Working title; no playable release yet.
+Official private repository for an original chess education and gameplay project. Working title; no production release.
 
-## Start here
-- [Official production blueprint](docs/blueprint/README.md)
-- [Master blueprint (Arabic)](docs/blueprint/01_MASTER_BLUEPRINT_AR.md)
-- [Implementation directive (Arabic)](docs/blueprint/05_CODEX_MASTER_DIRECTIVE_AR.md)
-- [QA acceptance matrix](docs/blueprint/04_QA_ACCEPTANCE_MATRIX.csv)
+## Official development baseline
 
-## Baseline
-The blueprint defines the proposed product, curriculum, visual system, testing gates and development roadmap. Start with P00 (research and foundation), then P01 (rules and board vertical slice). No claim of completed gameplay, measured improvement or final graphics.
+- [Master production blueprint (Arabic)](docs/blueprint/01_MASTER_BLUEPRINT_AR.md)
+- [Blueprint index](docs/blueprint/README.md)
+- [P00 engineering foundation](docs/engineering/p00/README_AR.md)
+- [P00 tested evidence](evidence/p00/README.md)
+- [Implementation directive](docs/blueprint/05_CODEX_MASTER_DIRECTIVE_AR.md)
+- [Production QA acceptance matrix](docs/blueprint/04_QA_ACCEPTANCE_MATRIX.csv)
+
+## Run the engineering spike
+
+Prerequisites: Node.js 24, npm, Python 3.12 (or compatible).
+
+```sh
+npm ci --ignore-scripts
+npm run check
+npm run dev
+```
+
+Open the loopback URL printed by Vite. P00 validates the architecture with a small legal-move board, not a complete chess game. Engine probes are opt-in and require a separately installed Stockfish.js; no engine distributed. See [P00 instructions](docs/engineering/p00/README_AR.md).
+
+## Next phase
+
+P01 — full rules and board vertical slice. P00 evidence does not replace production QA, final art, real mobile-device tests or scientific learning validation. No public deployment.
