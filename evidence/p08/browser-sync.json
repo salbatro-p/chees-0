@@ -1,0 +1,113 @@
+{
+  "browser": "143.0.7499.0",
+  "scope": "synthetic data only; real Chromium and local SQLite HTTP",
+  "cases": [
+    {
+      "case": "Portable export excludes P07, full opt-in includes it; all seeded domain records replay; tampering rejected",
+      "pass": true
+    },
+    {
+      "case": "Verified web manifest and both icons; offline reload of real precached build, legal offline move, backup; cache contains no API or engine",
+      "pass": true,
+      "cachedFiles": 86
+    },
+    {
+      "case": "Restore CAS prevents snapshot race; successful full restore; old tab cannot overwrite restored data",
+      "pass": true
+    },
+    {
+      "case": "Injected second-store write fault leaves durable journal; fresh page completes idempotent roll-forward",
+      "pass": true
+    },
+    {
+      "case": "Real encrypted transfer between isolated browser contexts; P07 remains device-only; first contact conflict requires local backup",
+      "pass": true
+    },
+    {
+      "case": "Independent divergent moves become explicit conflict; neither lost silently; user selects remote after exporting both",
+      "pass": true
+    },
+    {
+      "case": "Identical snapshot does not increment remote revision; revocation/deletion isolated; full local deletion resets prior records",
+      "pass": true
+    },
+    {
+      "case": "Five mobile/desktop viewport sizes, no horizontal overflow",
+      "pass": true
+    }
+  ],
+  "matrix": [
+    {
+      "width": 360,
+      "height": 800,
+      "pass": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "pass": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "pass": true
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "pass": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "pass": true
+    }
+  ],
+  "requests": [
+    {
+      "method": "GET",
+      "path": "/api/p08/offline-probe"
+    },
+    {
+      "method": "GET",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    },
+    {
+      "method": "PUT",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    },
+    {
+      "method": "GET",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/p08/accounts/[synthetic-account]"
+    }
+  ],
+  "pageErrors": []
+}

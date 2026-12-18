@@ -20,3 +20,10 @@ apps/web/public/engine/
 pilot-private/
 .local-study/
 *.local-pilot.json
+
+# Private sync database and keys
+.local-sync/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.atelier-backup.json

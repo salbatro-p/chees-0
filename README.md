@@ -2,7 +2,14 @@
 
 Official private repository for an original chess education and gameplay project. Working title; no production release.
 
-## Current baseline — P07 independent evaluation candidate
+## Current baseline — P08 reliability candidate
+
+**Data Center** adds local-first backup/import, restart-safe cross-database restore journal, stale-tab protection, optional encrypted snapshot synchronization with a real local SQLite reference API, explicit reconciliation and deletion. It also provides a versioned offline static shell and original app icons/web manifest. Open **الحفظ والبيانات** from the game. The sync API is loopback-only; no production service or store build has shipped.
+
+- [P08 engineering (Arabic)](docs/engineering/p08/README_AR.md) · [Store readiness gates](docs/engineering/p08/STORE_READINESS_AR.md) · [P08 evidence](evidence/p08/README.md) · [QA overlay](evidence/p08/QA_STATUS.csv)
+- [Desktop data center](evidence/p08/data-1366.webp) · [Mobile data center](evidence/p08/data-390.webp) · [Mobile conflict screen](evidence/p08/conflict-390.webp)
+
+## P07 independent evaluation candidate
 
 **Progress Center**: actual academy practice and transfer evidence, a personal error notebook and lab rollup, 80 separately held-out machine-verified positions in five structurally matched forms, independent pre/post/retention assessments, local consent and aggregated export. Choose **الأكاديمية → افتح مركز التطور**. No human effectiveness or psychometric equivalence claim.
 
@@ -67,6 +74,7 @@ npm run test:browser
 npm run test:learning:browser
 npm run test:appearance:browser
 npm run test:study:browser
+npm run test:sync:browser
 # after provisioning the local engine and rebuilding:
 # npm run test:review:browser
 # npm run test:lab:browser
@@ -83,7 +91,7 @@ npm run dev
 ```
 PowerShell users should set `$env:STOCKFISH_PACKAGE` to the installed package directory. No engine binaries checked in. Internal tests only; no external redistribution until compliance review. See P02 report for all actual engine tests.
 
-P01/P02/P03/P04/P05/P06/P07 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
+P01/P02/P03/P04/P05/P06/P07/P08 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
 
 ## Historical P00 baseline
 
@@ -94,4 +102,4 @@ P01/P02/P03/P04/P05/P06/P07 are engineering candidates, not an announced finishe
 
 ## Next gated phase
 
-P08 persistence/synchronization and delivery preparation is the next gated engineering phase, subject to unresolved P01–P07 criteria. P07 is an evaluation-ready engineering candidate, not human efficacy or usability evidence. Independent coach review and the actual pilot remain open. No release sign-off or public deployment.
+P09 server-authoritative online play is the next gated engineering phase, subject to unresolved P01–P08 release criteria. P08 is a local reference implementation, not production sync, a store release, or an audited security/privacy service. Independent human pilot, real-device coverage and production operations remain open. No release sign-off or public deployment.

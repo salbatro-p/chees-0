@@ -1,0 +1,284 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 check
+> npm run typecheck && npm test && npm run test:sync:server && npm run validate:blueprint && npm run validate:art && npm run build:spike && npm run build
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 test
+> node --experimental-strip-types --test spikes/p00/tests/*.test.ts packages/chess-domain/tests/*.test.ts apps/web/tests/*.test.ts packages/chess-ai/tests/*.test.ts packages/chess-learn/tests/*.test.ts packages/chess-review/tests/*.test.ts
+
+✔ appearance settings normalize corrupted and old values safely (1.425329ms)
+✔ controller saves before publish, rollback on disk error and reload identical (65.990212ms)
+✔ fake clock rejects stale/illegal without granting increment and restoration pauses (42.132094ms)
+✔ learning controller publishes only after transaction; conflict does not create evidence (3.042101ms)
+✔ P08 backup canonical stable order, exact replay, all four portable records and optional fifth (107.450091ms)
+✔ P08 tampered, malformed, unsupported version, private-scope and corrupt domain data rejected (17.456746ms)
+✔ P08 AES-GCM sealed portable record, fresh nonce, authenticated account binding and tamper rejection (43.871565ms)
+✔ P08 explicit conflict on unknown base or concurrent change; identical and one-sided change classification (0.46133ms)
+✔ parse score and full PV; reject malformed, illegal and overflow lines (5.217765ms)
+✔ score perspective flips CP / mate sign and bound for Black (0.260664ms)
+✔ UCI ready, same generation reuse, clear hash and position history (13.83732ms)
+✔ cancel and restart ignores old generation and rejects simultaneous job (13.845336ms)
+✔ timeout, illegal move and transport failure clear generation; no fallback (83.581277ms)
+✔ terminal bypasses transport, rejects forged history and budget, identity includes game/revision/FEN (15.929557ms)
+✔ opponent fixed across successful moves and durable replay; source enforcement both colors (82.988094ms)
+✔ deterministic choice uses bounded exact candidates; mate preserved; challenge bestmove (1.199627ms)
+✔ checkmate and stalemate initial and post-move terminal (75.574784ms)
+✔ repetition third is claimable only; fifth auto (96.590998ms)
+✔ prospective repetition claim does not commit move (40.069301ms)
+✔ wrong claim fails; prospective 50 claim; 75 auto and mate precedence (22.528952ms)
+✔ dead material safe cases and two knights not automatic draw (2.785373ms)
+✔ actual mate witness or unknown; ignore bogus witness (9.496467ms)
+✔ clock respects monotonic elapsed, increment once, failed move unchanged (12.878758ms)
+✔ clock flag at exact deadline before move; proven possible and impossible (19.928071ms)
+✔ promotion pending consumes no commit and flag precedes selection (14.198632ms)
+✔ pause and recovery represent durable time; fake monotonic anchor (5.243854ms)
+✔ explicit local draw offer/accept, stale, wrong actor (2.436439ms)
+✔ event replay and corruption detection (121.271179ms)
+✔ PGN roundtrip initial and nonstandard FEN, typed result (111.003906ms)
+✔ PGN malformed, variations, contradictory result and size rejected (22.700805ms)
+✔ forced capture into dead material is detected without declaring general positions dead (3.080376ms)
+✔ mate witness cannot proceed after automatic 75-move or fivefold draw; mate has precedence (5.000175ms)
+✔ unproven resignation keeps the game in adjudication, not a fabricated win (253.099471ms)
+✔ canonical perft initial d0–d4 (655.967154ms)
+✔ canonical perft kiwipete d0–d4 (9437.775934ms)
+✔ canonical perft position3 d0–d4 (102.31974ms)
+✔ canonical perft position4 d0–d4 (850.629932ms)
+✔ seeded make/unmake identity including rights and counters (5714.15561ms)
+✔ pin and self-check rejected (3.6263ms)
+✔ castling through check and rights loss on return (23.567792ms)
+✔ en passant legal vs exposed king and repetition key (3.957339ms)
+✔ all four promotions for both colors; no default (5.674608ms)
+✔ FEN invalid kings, false castling, false en-passant, inactive in check, counters (0.853667ms)
+✔ board orientation stable and unique (0.315845ms)
+✔ QA-025: original 63-skill DAG valid, reject duplicate missing prerequisite cycle (9.494865ms)
+✔ QA-030/031 mechanical: 133 complete original candidates, split family and symmetry disjoint, all proof sets recompute (3780.887112ms)
+✔ 57 source game histories replay using actual game reducer and no early terminal (5385.793104ms)
+✔ all mate-in-one acceptance moves end in checkmate; non-mating moves rejected (191.091443ms)
+✔ promotion and en passant precise proof; castling questions include positive and negative (1.176452ms)
+✔ QA-026: assisted correct persists but does not increase alpha or independent evidence (1.572486ms)
+✔ unassisted first exposure correct/failure updates Beta; illegal UCI is graded wrong, not a board commit (0.672049ms)
+✔ QA-027: duplicate, stale and repeated completion do not advance state or evidence (0.291099ms)
+✔ diagnostic and transfer forbidden hints; assessment does not affect Beta; diagnostic unlocks transfer only (0.898073ms)
+✔ 10 new independent + 4/5 held-out qualifies provisional milestone; no assessment repeats (1.635449ms)
+✔ QA-028: UTC due exact, success expands spacing, failure/hint resets, review never boosts new evidence (0.460619ms)
+✔ skip records exposure, no independent evidence, future due review only; active cannot be replaced (0.568607ms)
+✔ durable active hint and checkpoint survive decode; copy cannot forge result or rewind revision (1.442424ms)
+✔ QA-029: budgets exact for all presets, max two secondary, review first and active preserved on manual config (1.504325ms)
+✔ diagnostic planner samples distinct skills before second item; transfer families cannot be used for training (0.524753ms)
+✔ seeded event stress: 40 learners random outcomes, hints, skip, review, config; replay identical (384.717918ms)
+✔ P06 catalog canonical legal fixtures, unique IDs, source skill links, 12 legal opening branches (125.28816ms)
+✔ P06 deterministic regenerated certificates; every certified attack and every legal reply terminates in objective (7406.173116ms)
+✔ Every certified root alternative succeeds against delay-maximizing defender (1491.727537ms)
+✔ Legal but non-proving move is not rejected as illegal; counterexample played, no false success (27.054206ms)
+✔ Both safe promotions accepted, knight underpromotion does not meet stated goal; black orientation valid (11.368855ms)
+✔ All 12 book variants pass plan criteria based on board and move history (2620.583762ms)
+✔ Off-book opening reply is legal and lesson continues; alternate development succeeds (526.961645ms)
+✔ Invalid move/actor, forged defense, post-terminal move and unexpected engine reply are rejected (14.1089ms)
+✔ Durable event state: hints, archive, exact replay, no duplicate IDs or unfinished archive (7.77433ms)
+✔ Engine scenario snapshots preserve full history and validated color/turn (23.652101ms)
+✔ QA-049 structural holdout: 80 exact proofs, five matched slot profiles, no symmetry repeats in prior static banks or lab demonstrated branches (1600.298338ms)
+✔ all five waves rotate uniquely and each wave receives every form across rotations (0.575928ms)
+✔ one-shot responses and checkpoint progress; stale, foreign, early, forged and over-cap events rejected (2.826342ms)
+✔ post/retention due from completed waves; aggregate dose and withdrawal, distinct forms (24.696214ms)
+✔ active clock excludes unfocused time and preserves unsaved remainder after commit (0.412467ms)
+✔ dose counts completed practice only inside whole interval; independent skill evidence separate (2.273087ms)
+✔ coordinator randomization deterministic, balanced by band and rotation, rejects duplicates and invalid codes (12.897876ms)
+✔ synthetic pilot only: participant-level comparison, missing and withdrawal retained in assignment denominator, bootstrap guarded (51.576865ms)
+✔ synthetic usability: missing counts against 90% target; uncertainty based on participants, not correlated tasks (1.000464ms)
+✔ finished-only review; all actual plies retain exact FEN and original history (51.6954ms)
+✔ QA-033 perspective for black and white, invert bounds, mate never mapped to cp (1.121601ms)
+✔ QA-032 forced same-root comparison and valid PV/SAN branches (53.401442ms)
+✔ QA-032 stale search snapshot, fabricated SAN and illegal PV do not publish valid line (49.691723ms)
+✔ QA-034 alternative may be outside MultiPV; compare fresh forced root; close not rejected (45.17093ms)
+✔ cancellation aborts publication even if transport ignores signal (19.54078ms)
+✔ exact mate missed and opponent immediate mate proof accepts every solution, refutations legal (1299.903984ms)
+✔ 24 new original transfer candidates recompute exact answers and disjoint symmetry from P03 (1373.673706ms)
+✔ QA-037 personal card source, due, idempotency, unique fresh test, round trip and failure reschedule (241.500071ms)
+✔ tampered card proof / source ply / forged replay rejected (109.602127ms)
+✔ engine-only cards require stable two-budget concern, never pretend unique solution (67.893506ms)
+✔ start perft 0..4 against canonical counts (581.008246ms)
+✔ Kiwipete perft 1..3, independent canonical reference (238.013996ms)
+✔ legal e2-e4 produces SAN and turn; wrong turn rejected (13.601642ms)
+✔ stale revision rejects after reset (2.57354ms)
+✔ self check blocked by library (3.676265ms)
+✔ castling through attacked f1 rejected; legal castling accepted (4.748504ms)
+✔ en passant exposing king blocked; legal en passant commits (2.642171ms)
+✔ promotion is explicit and underpromotion works (3.601004ms)
+✔ checkmate and stalemate terminate spike move acceptance (0.385017ms)
+✔ 64 squares unique in each orientation; coordinates flip correctly (0.910711ms)
+✔ invalid FEN rejected before mutation (6.19222ms)
+ℹ tests 101
+ℹ suites 0
+ℹ pass 101
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 17093.483563
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 test:sync:server
+> node --test apps/sync/*.test.mjs
+
+✔ SQLite durable token auth, exact retry across restart, stale CAS, operation reuse and deletion (15.503183ms)
+✔ HTTP real API enforces auth, method, origin, JSON, CAS; concurrent put only one commits (84.93432ms)
+ℹ tests 2
+ℹ suites 0
+ℹ pass 2
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 274.405237
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 validate:blueprint
+> python docs/blueprint/validate_blueprint.py
+
+PASS | 63 unique skills; DAG valid; all content is marked planned
+PASS | 61 unique QA criteria; all production tests marked NOT_RUN
+PASS | 5 linked screen sections; 4 themes; static HTML IDs; inline JS syntax
+PASS | README links resolve
+LIMIT | no browser runtime or production engine here; visual/interaction/product QA not run
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 validate:art
+> python scripts/validate-art.py && python scripts/validate-app-icon.py
+
+{
+  "licensedFonts": [
+    {
+      "path": "apps/web/public/art/fonts/NotoSansArabic-Regular.woff2",
+      "sourceFont": "NotoSansArabic-Regular.ttf",
+      "version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D arab -f none -a qsq -X \"\"",
+      "sourceSha256": "504d7407d86875acf7d04dfaa0fd7524d0b8797723bc4aa18022f29db25b0b6e",
+      "sha256": "a9df5a7cb8aa955b6ceb59710eb5c0fff1e03db50031f32f5102948545b3409e",
+      "bytes": 78672,
+      "license": "OFL-1.1",
+      "source": "Debian fonts-noto-core system distribution, format-only WOFF2 conversion; no contour modification"
+    },
+    {
+      "path": "apps/web/public/art/fonts/NotoSansArabic-Bold.woff2",
+      "sourceFont": "NotoSansArabic-Bold.ttf",
+      "version": "Version 2.005; ttfautohint (v1.8.3) -l 8 -r 50 -G 200 -x 14 -D arab -f none -a qsq -X \"\"",
+      "sourceSha256": "ded6fc7359ca36d15d7aab9ef0c066e21ce48b26a069994d6602fa2cb9a1b952",
+      "sha256": "d319d4bdf56f0be80d88f6a4258ba9b58d4ccbd7388e882d86271b99522c3f0c",
+      "bytes": 81404,
+      "license": "OFL-1.1",
+      "source": "Debian fonts-noto-core system distribution, format-only WOFF2 conversion; no contour modification"
+    }
+  ],
+  "valid": true,
+  "vectorPieces": 48,
+  "synthesizedCues": 10,
+  "totalBytes": 128690,
+  "audio": [
+    {
+      "cue": "branch",
+      "durationMs": 70.0,
+      "peak": 8960
+    },
+    {
+      "cue": "capture",
+      "durationMs": 160.0,
+      "peak": 13504
+    },
+    {
+      "cue": "check",
+      "durationMs": 190.0,
+      "peak": 12012
+    },
+    {
+      "cue": "confirm",
+      "durationMs": 90.0,
+      "peak": 10356
+    },
+    {
+      "cue": "correct",
+      "durationMs": 130.0,
+      "peak": 11023
+    },
+    {
+      "cue": "end",
+      "durationMs": 260.0,
+      "peak": 11978
+    },
+    {
+      "cue": "hint",
+      "durationMs": 90.0,
+      "peak": 9232
+    },
+    {
+      "cue": "incorrect",
+      "durationMs": 130.0,
+      "peak": 9959
+    },
+    {
+      "cue": "move",
+      "durationMs": 100.0,
+      "peak": 9977
+    },
+    {
+      "cue": "select",
+      "durationMs": 55.0,
+      "peak": 7794
+    }
+  ]
+}
+PASS | app icon source, PNG dimensions, registry hashes and web manifest verified
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 build:spike
+> vite build spikes/p00 --outDir ../../dist --emptyOutDir
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 17 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.40 kB │ gzip:  0.29 kB
+dist/assets/index-D_7jQEid.css    5.22 kB │ gzip:  1.95 kB
+dist/assets/index-CnwH_F8g.js   261.45 kB │ gzip: 82.65 kB
+
+✓ built in 225ms
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 build
+> vite build apps/web --outDir ../../dist-web --emptyOutDir && node scripts/build-offline.mjs
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 75 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-web/index.html                        0.61 kB │ gzip:   0.39 kB
+dist-web/assets/DataCenter-vw_Zt3CA.css    4.37 kB │ gzip:   1.38 kB
+dist-web/assets/Evaluation-B5bU1Gyd.css    5.15 kB │ gzip:   1.46 kB
+dist-web/assets/review-V1sMWJvE.css        5.67 kB │ gzip:   1.70 kB
+dist-web/assets/Learning-wOKXNBlz.css      5.81 kB │ gzip:   1.64 kB
+dist-web/assets/Lab-Z8inoIQ0.css           7.60 kB │ gzip:   2.03 kB
+dist-web/assets/index-DpF11n9z.css        17.08 kB │ gzip:   4.77 kB
+dist-web/assets/lab-idb-Bbg7Ua29.js        1.22 kB │ gzip:   0.60 kB
+dist-web/assets/review-idb-CiLVOdOZ.js     1.26 kB │ gzip:   0.60 kB
+dist-web/assets/review-C6go-zYO.js         3.60 kB │ gzip:   1.75 kB
+dist-web/assets/record-BnHQ28f5.js         6.05 kB │ gzip:   2.37 kB
+dist-web/assets/notebook-B7J7u5Wp.js      12.78 kB │ gzip:   4.34 kB
+dist-web/assets/Lab-D4flblCB.js           17.07 kB │ gzip:   5.82 kB
+dist-web/assets/Evaluation-CnoTftAC.js    18.29 kB │ gzip:   6.53 kB
+dist-web/assets/Review-DJ-uiyHq.js        18.50 kB │ gzip:   6.22 kB
+dist-web/assets/DataCenter-C93g_D0v.js    18.82 kB │ gzip:   6.30 kB
+dist-web/assets/Learning-C-J87fKh.js      29.90 kB │ gzip:  10.29 kB
+dist-web/assets/p06-state-BBRs8pLJ.js     34.08 kB │ gzip:   8.99 kB
+dist-web/assets/p07-state-BLkHcj8O.js     73.83 kB │ gzip:  10.71 kB
+dist-web/assets/content-D5Stb1no.js      138.32 kB │ gzip:  15.91 kB
+dist-web/assets/index-DrOB0GIN.js        318.37 kB │ gzip: 100.66 kB
+
+✓ built in 431ms
+Offline shell: 781d3c58222b82eeef30 86 files, 1308956 bytes (engine/API excluded)

@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "provenance": "Original P05 studio-w-n.svg, original P08 master app-icon.svg",
+  "rights": "Original project art; release rights approval pending",
+  "assets": [
+    {
+      "path": "art/source/app-icon.svg",
+      "sha256": "1748251f1c5b66ef2044efb292fefa017f6e40f9394cca1e935b87ab2dc23c71",
+      "bytes": 2556
+    },
+    {
+      "path": "apps/web/public/art/app/icon-192.png",
+      "sha256": "826f9c3be635fa3f1182883135aaf38098a0b00f168059ab307703cdd89e6a75",
+      "bytes": 39930
+    },
+    {
+      "path": "apps/web/public/art/app/icon-512.png",
+      "sha256": "0c7be610b4e6dbc7172d3e8940ffff8ada63ff0eb6572a9d67b60c61dc9be523",
+      "bytes": 234696
+    }
+  ]
+}

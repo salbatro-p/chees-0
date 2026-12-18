@@ -1,4 +1,4 @@
-name: Chess gameplay, learning, review, art, practice lab and evaluation checks
+name: Chess gameplay, learning, review, art, evaluation and reliability checks
 
 on:
   push:
@@ -54,3 +54,4 @@ jobs:
           npm run generate:study
           git diff --exit-code -- packages/chess-learn/data/p07/forms.json
       - run: npm run test:study:browser
+      - run: npm run test:sync:browser

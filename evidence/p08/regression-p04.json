@@ -1,0 +1,64 @@
+{
+  "scope": "Actual headless Chromium local worker; viewport/touch and clock simulation, no physical device claim",
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "case": "Finished-only review; self proposal mandatory or explicit skip; no worker/PV/arrow before consent",
+      "pass": true
+    },
+    {
+      "case": "Actual Worker preview/refinement, bounded mover-perspective scores, legal PV replay and arrow",
+      "pass": true
+    },
+    {
+      "case": "Alternative independently compared without rejecting exact mate solution",
+      "pass": true
+    },
+    {
+      "case": "Durable personal card, duplicate disabled, wrong recall reschedules, simulated day unlocks correct recall and new position",
+      "pass": true
+    },
+    {
+      "case": "Transfer exposure resumes after reload, one attempt only, notebook export and survives game replacement",
+      "pass": true
+    },
+    {
+      "case": "Multi-tab notebook compare-and-swap rejects stale save; recovery preserves one card",
+      "pass": true
+    },
+    {
+      "case": "Real imported complete game, critical white move, proved black reply and navigation",
+      "pass": true
+    },
+    {
+      "case": "Cancellation permits navigation; no stale published board",
+      "pass": true
+    },
+    {
+      "case": "Review board explicit underpromotion self-review, before engine reveal",
+      "pass": true
+    },
+    {
+      "case": "Missing optional engine reports error; exact legal card remains usable offline",
+      "pass": true
+    },
+    {
+      "case": "360\u00d7800 review viewport; legal touch-emulated move and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "case": "390\u00d7844 review viewport; legal touch-emulated move and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "case": "768\u00d7900 review viewport; legal touch-emulated move and no horizontal overflow",
+      "pass": true
+    },
+    {
+      "case": "1920\u00d71080 review viewport; legal desktop move and no horizontal overflow",
+      "pass": true
+    }
+  ],
+  "workerCount": 3,
+  "pageErrors": []
+}

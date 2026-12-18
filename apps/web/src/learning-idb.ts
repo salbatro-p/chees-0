@@ -1,3 +1,4 @@
+import {withProfileLock} from './profile-storage.ts';
 import {decodeLearning,encodeLearning,storedLearningRef} from '../../../packages/chess-learn/src/record.ts';
 import type {LearningRef} from '../../../packages/chess-learn/src/record.ts';
 import type {LearningState} from '../../../packages/chess-learn/src/state.ts';
@@ -9,14 +10,14 @@ function open():Promise<IDBDatabase>{return new Promise((resolve,reject)=>{
 })}
 export interface LearningStore{load():Promise<LearningState|null>;commit(expected:LearningRef|null,s:LearningState):Promise<void>}
 export class IndexedLearningStore implements LearningStore{
- async load():Promise<LearningState|null>{
+ async load():Promise<LearningState|null>{return withProfileLock(async()=>{
   const db=await open();return new Promise((resolve,reject)=>{
    const tx=db.transaction(STORE,'readonly'),r=tx.objectStore(STORE).get(KEY);let s:LearningState|null=null,failure:unknown;
    r.onsuccess=()=>{try{s=r.result===undefined?null:decodeLearning(r.result)}catch(e){failure=e;tx.abort()}};
    tx.oncomplete=()=>{db.close();resolve(s)};tx.onerror=tx.onabort=()=>{db.close();reject(failure??tx.error??Error('learning_storage_read'))};
   });
- }
- async commit(expected:LearningRef|null,s:LearningState):Promise<void>{
+ })}
+ async commit(expected:LearningRef|null,s:LearningState):Promise<void>{return withProfileLock(async()=>{
   const encoded=encodeLearning(s),db=await open();return new Promise((resolve,reject)=>{
    const tx=db.transaction(STORE,'readwrite',{durability:'strict'}),store=tx.objectStore(STORE),r=store.get(KEY);let failure:unknown;
    r.onsuccess=()=>{try{
@@ -26,5 +27,5 @@ export class IndexedLearningStore implements LearningStore{
    }catch(e){failure=e;tx.abort()}};
    tx.oncomplete=()=>{db.close();resolve()};tx.onerror=tx.onabort=()=>{db.close();reject(failure??tx.error??Error('learning_storage_write'))};
   });
- }
+ })}
 }

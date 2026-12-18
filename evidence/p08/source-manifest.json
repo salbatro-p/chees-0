@@ -1,0 +1,166 @@
+{
+  "parent": "029b9f283ee2d686c29355c562661726e26b79cc",
+  "scope": "changed source/config/art only; no credentials, private data or generated build",
+  "files": [
+    {
+      "path": ".github/workflows/p00-ci.yml",
+      "sha256": "38df89a52613b44e52f9fab40164e56779d0219f6b30e71444ccfcdd4477301f",
+      "bytes": 1961
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "69545aa4468bdc8d98f71a6b4dc1fa928987007defc882e4f902091390d10600",
+      "bytes": 397
+    },
+    {
+      "path": "README.md",
+      "sha256": "bf2a46d7720581564661aca8a71df01127ea3d2670bf2edcd59d737ccff41853",
+      "bytes": 8249
+    },
+    {
+      "path": "apps/sync/account.mjs",
+      "sha256": "7b86367cb20e0b55f3981883bbaa5132709618e79feadd62c918679d901d44d8",
+      "bytes": 340
+    },
+    {
+      "path": "apps/sync/server.mjs",
+      "sha256": "18480b7dab6f5b5ad8db71cb3e3ff305c9db6b5d70b7af20b98d6fd863bb7ba4",
+      "bytes": 3840
+    },
+    {
+      "path": "apps/sync/store.mjs",
+      "sha256": "5b1da7ebad3be3c02f35de1f01d1faf6e745a1be4534bfa56fdb9045bc797564",
+      "bytes": 3669
+    },
+    {
+      "path": "apps/sync/store.test.mjs",
+      "sha256": "8d29820f6dc7b5c95e043f4de04bb4568ec1ff9e7ff32d995ba0df6fcae4e986",
+      "bytes": 3463
+    },
+    {
+      "path": "apps/web/index.html",
+      "sha256": "5335fa284e189661e7efbb24e8f27b7837ad3f6bcc4860b7d1fc2e4ccb2426f2",
+      "bytes": 512
+    },
+    {
+      "path": "apps/web/public/art/app/icon-192.png",
+      "sha256": "826f9c3be635fa3f1182883135aaf38098a0b00f168059ab307703cdd89e6a75",
+      "bytes": 39930
+    },
+    {
+      "path": "apps/web/public/art/app/icon-512.png",
+      "sha256": "0c7be610b4e6dbc7172d3e8940ffff8ada63ff0eb6572a9d67b60c61dc9be523",
+      "bytes": 234696
+    },
+    {
+      "path": "apps/web/public/manifest.webmanifest",
+      "sha256": "b01826742c4f9b2ec46e6fb4a37b978a861492845de80111c8219c43b006654e",
+      "bytes": 538
+    },
+    {
+      "path": "apps/web/src/DataCenter.tsx",
+      "sha256": "5b165c7351e881112161d9f2997c3edc9cc16379497b367568604d36a5dfd59f",
+      "bytes": 18727
+    },
+    {
+      "path": "apps/web/src/data-center.css",
+      "sha256": "7650949953673b1ca3acd93d0a7f06dd02810c8d86f83bc5fecd22edda3d5005",
+      "bytes": 4414
+    },
+    {
+      "path": "apps/web/src/idb.ts",
+      "sha256": "fca5d7262478a64bd2dd96334e0aaf7b49f116d3203b6ce19d606eed083f93b2",
+      "bytes": 2646
+    },
+    {
+      "path": "apps/web/src/lab-idb.ts",
+      "sha256": "98888904db96f3b3ddfc65369445b954ccf55fbe49f5580b23e4e1ae89438157",
+      "bytes": 1696
+    },
+    {
+      "path": "apps/web/src/learning-idb.ts",
+      "sha256": "96959d6d65a521f114d78caaa4e3853276720d95040d48c915529d362d02e46a",
+      "bytes": 2276
+    },
+    {
+      "path": "apps/web/src/main.tsx",
+      "sha256": "2f1860fe8c052e0af6d3f79494c61e4e32a7571d4b9a78435acc11d8e52c97d1",
+      "bytes": 33721
+    },
+    {
+      "path": "apps/web/src/profile-codec.ts",
+      "sha256": "5a005e40c633513aa317b35c380ed7820258be0aa1e0515935afb052a12adbc6",
+      "bytes": 4336
+    },
+    {
+      "path": "apps/web/src/profile-storage.ts",
+      "sha256": "dacf700584d3da949d9d006832c8b9da77bdb76534b5aa365557b202b7fc8cfc",
+      "bytes": 5857
+    },
+    {
+      "path": "apps/web/src/review-idb.ts",
+      "sha256": "4bf306408204008b69903248cefe784c820aa344f6d2f30d1fe865a18c35e329",
+      "bytes": 1758
+    },
+    {
+      "path": "apps/web/src/study-idb.ts",
+      "sha256": "230bb60a9133340e21285b42845eab8b1eb4fa601e826973b6b9bccf8a6a5eb9",
+      "bytes": 2025
+    },
+    {
+      "path": "apps/web/src/sync-client.ts",
+      "sha256": "a78e46631c8948537060fcf6b867285fd340546ead124ccb61cefdd6414f6b89",
+      "bytes": 3983
+    },
+    {
+      "path": "apps/web/tests/profile-smoke.mjs",
+      "sha256": "2b8371bf8ec91607d39e46c9f3fc2e94318d38edc7475e522f306fa118e06043",
+      "bytes": 16122
+    },
+    {
+      "path": "apps/web/tests/profile.test.ts",
+      "sha256": "238332bebb86dd175c20bee1fb3c6ce63edbd44a10238b19d5b522a54486511c",
+      "bytes": 3941
+    },
+    {
+      "path": "art/source/app-icon-register.json",
+      "sha256": "ca5d215d5da783d936491055c5966bb8a59f350c8f4ba5d73e869789224fcea4",
+      "bytes": 690
+    },
+    {
+      "path": "art/source/app-icon.svg",
+      "sha256": "1748251f1c5b66ef2044efb292fefa017f6e40f9394cca1e935b87ab2dc23c71",
+      "bytes": 2556
+    },
+    {
+      "path": "docs/engineering/p08/README_AR.md",
+      "sha256": "729bedc9fb123499ed99454e4fdb7d9fd880c74221bc66be3cc059ccff511961",
+      "bytes": 8737
+    },
+    {
+      "path": "docs/engineering/p08/STORE_READINESS_AR.md",
+      "sha256": "ca1881ab92b30548c188c81519bf8c971c4615107cdd3734a939ca249468c4a5",
+      "bytes": 4642
+    },
+    {
+      "path": "package.json",
+      "sha256": "08af650db65cfae03e9f904441743e7a6ea203555da27c73548d6f70ea9b3fcb",
+      "bytes": 4034
+    },
+    {
+      "path": "scripts/build-offline.mjs",
+      "sha256": "e9d4c678035526fec2a2c5837c587574e2807f3f6cb4ff0d9fda7bfc5e7f1e62",
+      "bytes": 2006
+    },
+    {
+      "path": "scripts/generate-app-icon.py",
+      "sha256": "b335097570ebdc180b4b77416db066643e4fb192b2a3d5e825d03f42c671b220",
+      "bytes": 2221
+    },
+    {
+      "path": "scripts/validate-app-icon.py",
+      "sha256": "6d3ad242aa8e037efa9a725065538c95bfaa4ed9369c2484a6393735e48b2d58",
+      "bytes": 933
+    }
+  ]
+}

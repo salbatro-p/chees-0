@@ -1,3 +1,4 @@
+import {withProfileLock} from './profile-storage.ts';
 import { decode, encode, storedRef } from '../../../packages/chess-domain/src/record.ts';
 import type { GameStore, Ref } from '../../../packages/chess-domain/src/record.ts';
 import type { Game } from '../../../packages/chess-domain/src/game.ts';
@@ -13,7 +14,7 @@ function open():Promise<IDBDatabase>{
 }
 /** Single-record transactional CAS. Refuse corrupt or conflicting records; explicit reset only. */
 export class IndexedGameStore implements GameStore{
- async load():Promise<Game|null>{
+ async load():Promise<Game|null>{return withProfileLock(async()=>{
   const db=await open();
   return new Promise((resolve,reject)=>{
    const tx=db.transaction(STORE,'readonly'),request=tx.objectStore(STORE).get(KEY);
@@ -22,8 +23,8 @@ export class IndexedGameStore implements GameStore{
    tx.oncomplete=()=>{db.close();resolve(result)};
    tx.onabort=tx.onerror=()=>{db.close();reject(tx.error??new Error('storage_read'))};
   });
- }
- async commit(expected:Ref|null,game:Game):Promise<void>{
+ })}
+ async commit(expected:Ref|null,game:Game):Promise<void>{return withProfileLock(async()=>{
   const envelope=encode(game),db=await open();
   return new Promise((resolve,reject)=>{
    const tx=db.transaction(STORE,'readwrite',{durability:'strict'}),store=tx.objectStore(STORE),get=store.get(KEY);
@@ -38,12 +39,12 @@ export class IndexedGameStore implements GameStore{
    tx.oncomplete=()=>{db.close();resolve()};
    tx.onabort=tx.onerror=()=>{db.close();reject(failure??tx.error??new Error('storage_write'))};
   });
- }
- async discardCorrupt():Promise<void>{
+ })}
+ async discardCorrupt():Promise<void>{return withProfileLock(async()=>{
   const db=await open();
   return new Promise((resolve,reject)=>{
    const t=db.transaction(STORE,'readwrite',{durability:'strict'});t.objectStore(STORE).delete(KEY);
    t.oncomplete=()=>{db.close();resolve()};t.onabort=t.onerror=()=>{db.close();reject(t.error??new Error('storage_discard'))};
   });
- }
+ })}
 }

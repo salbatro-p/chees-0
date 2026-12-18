@@ -1,0 +1,29 @@
+[
+  {
+    "path": "evidence/p08/conflict-390.webp",
+    "width": 390,
+    "height": 2079,
+    "pngBytes": 188447,
+    "webpBytes": 115098,
+    "sha256": "63f21189e5c86ada80dd69955167e45f79c9a15dcd01edc5ee65d8e9afbbda47",
+    "decodedPixelsIdentical": true
+  },
+  {
+    "path": "evidence/p08/data-1366.webp",
+    "width": 1366,
+    "height": 1017,
+    "pngBytes": 299707,
+    "webpBytes": 171796,
+    "sha256": "bd484c7e5e7ec61d4bfaa71411b2a7bd927a0a3300fbad8e79673fa25ffad0a0",
+    "decodedPixelsIdentical": true
+  },
+  {
+    "path": "evidence/p08/data-390.webp",
+    "width": 390,
+    "height": 1398,
+    "pngBytes": 149327,
+    "webpBytes": 89376,
+    "sha256": "40afa5f592727fce40c46acb286b037546a6570c5cd6f8742a7726f35fe1e2fa",
+    "decodedPixelsIdentical": true
+  }
+]

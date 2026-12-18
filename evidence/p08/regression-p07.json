@@ -1,0 +1,87 @@
+{
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "case": "Consent enforced; real board, no feedback, monotonic checkpoint and reload resume",
+      "pass": true
+    },
+    {
+      "case": "16 one-shot answers, correct aggregate denominator incl skips, post locked for four weeks",
+      "pass": true
+    },
+    {
+      "case": "Time-advanced post with different form, real 25pp synthetic result, aggregate-only export",
+      "pass": true
+    },
+    {
+      "case": "Withdrawal prevents future waves, isolated deletion, academy available",
+      "pass": true
+    },
+    {
+      "case": "Privacy accessible during an incomplete assessment: pause, resume, withdraw and delete without answering",
+      "pass": true
+    },
+    {
+      "case": "Stale tab rejected, durable response restored without duplication",
+      "pass": true
+    },
+    {
+      "case": "10 dashboard/assessment Chromium viewport checks; no horizontal overflow and board square",
+      "pass": true
+    }
+  ],
+  "matrix": [
+    {
+      "w": 360,
+      "view": "dashboard",
+      "pass": true
+    },
+    {
+      "w": 360,
+      "view": "assessment",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "view": "dashboard",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "view": "assessment",
+      "pass": true
+    },
+    {
+      "w": 768,
+      "view": "dashboard",
+      "pass": true
+    },
+    {
+      "w": 768,
+      "view": "assessment",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "view": "dashboard",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "view": "assessment",
+      "pass": true
+    },
+    {
+      "w": 1920,
+      "view": "dashboard",
+      "pass": true
+    },
+    {
+      "w": 1920,
+      "view": "assessment",
+      "pass": true
+    }
+  ],
+  "pageErrors": [],
+  "fixture": "synthetic browser interactions only; no human outcome data"
+}

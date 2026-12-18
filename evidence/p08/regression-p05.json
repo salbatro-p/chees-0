@@ -1,0 +1,515 @@
+{
+  "scope": "Actual Chromium; viewport/touch emulation; automated colour and asset checks, not human silhouette testing or full accessibility certification",
+  "browser": "143.0.7499.0",
+  "cases": [
+    {
+      "case": "20 play theme/viewport combinations and 25 existing academy/exercise/self-review/review/notebook viewport combinations; all assets loaded; no horizontal overflow",
+      "pass": true
+    },
+    {
+      "case": "48 source SVGs rendered to 32/64/128/256; 192 raster bounds and opacity checks",
+      "pass": true
+    },
+    {
+      "case": "Settings appearance/sound/volume/motion durable reload; actual optional audio resource requests",
+      "pass": true
+    },
+    {
+      "case": "Board roving keyboard focus, Escape cancels promotion without commit, keyboard underpromotion and useful square labels",
+      "pass": true
+    },
+    {
+      "case": "System prefers-reduced-motion suppresses piece animation without affecting durable move",
+      "pass": true
+    }
+  ],
+  "matrix": [
+    {
+      "width": 360,
+      "height": 800,
+      "theme": "studio",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "theme": "light",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "theme": "tournament",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 360,
+      "height": 800,
+      "theme": "contrast",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 360,
+      "theme": "contrast",
+      "route": "academy",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "theme": "contrast",
+      "route": "exercise",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "theme": "contrast",
+      "route": "self-review",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "theme": "contrast",
+      "route": "review",
+      "passed": true
+    },
+    {
+      "width": 360,
+      "theme": "contrast",
+      "route": "notebook",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "studio",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "light",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "tournament",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "theme": "contrast",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "academy",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "exercise",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "self-review",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "review",
+      "passed": true
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "route": "notebook",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "theme": "studio",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "theme": "light",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "theme": "tournament",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "theme": "contrast",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 768,
+      "theme": "tournament",
+      "route": "academy",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "theme": "tournament",
+      "route": "exercise",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "theme": "tournament",
+      "route": "self-review",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "theme": "tournament",
+      "route": "review",
+      "passed": true
+    },
+    {
+      "width": 768,
+      "theme": "tournament",
+      "route": "notebook",
+      "passed": true
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "theme": "studio",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "theme": "light",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "theme": "tournament",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "theme": "contrast",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 1366,
+      "theme": "studio",
+      "route": "academy",
+      "passed": true
+    },
+    {
+      "width": 1366,
+      "theme": "studio",
+      "route": "exercise",
+      "passed": true
+    },
+    {
+      "width": 1366,
+      "theme": "studio",
+      "route": "self-review",
+      "passed": true
+    },
+    {
+      "width": 1366,
+      "theme": "studio",
+      "route": "review",
+      "passed": true
+    },
+    {
+      "width": 1366,
+      "theme": "studio",
+      "route": "notebook",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "studio",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "light",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "tournament",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "theme": "contrast",
+      "route": "play",
+      "images": 32,
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "theme": "tournament",
+      "route": "academy",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "theme": "tournament",
+      "route": "exercise",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "theme": "tournament",
+      "route": "self-review",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "theme": "tournament",
+      "route": "review",
+      "passed": true
+    },
+    {
+      "width": 1920,
+      "theme": "tournament",
+      "route": "notebook",
+      "passed": true
+    }
+  ],
+  "contrast": [
+    {
+      "theme": "studio",
+      "textSurface": 13.507528291489013,
+      "mutedRaised": 7.534852126505363,
+      "primary": 8.135584583441801,
+      "darkCoordinates": 4.523177047702505,
+      "lightCoordinates": 8.869865117968917
+    },
+    {
+      "theme": "light",
+      "textSurface": 12.150953003535879,
+      "mutedRaised": 5.2818573218076725,
+      "primary": 4.804068669010572,
+      "darkCoordinates": 5.4527466906461095,
+      "lightCoordinates": 9.96034245360376
+    },
+    {
+      "theme": "tournament",
+      "textSurface": 12.309774575453014,
+      "mutedRaised": 7.664172611862319,
+      "primary": 10.63854289099409,
+      "darkCoordinates": 5.649329652692087,
+      "lightCoordinates": 9.964915657896215
+    },
+    {
+      "theme": "contrast",
+      "textSurface": 17.87065118867356,
+      "mutedRaised": 11.251454642754892,
+      "primary": 14.931062437935303,
+      "darkCoordinates": 6.246569103974629,
+      "lightCoordinates": 11.715735484712972
+    }
+  ],
+  "rasterChecks": 192,
+  "benchmark": {
+    "scope": "Headless Chromium local desktop, 120 idle RAF intervals and 12 legal input-to-animation-frame after durable move; not physical device or gameplay FPS certification",
+    "frames": [
+      16.648000000000025,
+      16.69999999999999,
+      16.599999999999966,
+      16.600000000000023,
+      16.69999999999999,
+      16.69999999999999,
+      16.700000000000045,
+      16.600000000000023,
+      16.699999999999932,
+      33.30000000000007,
+      66.69999999999993,
+      16.700000000000045,
+      33.299999999999955,
+      16.600000000000023,
+      16.799999999999955,
+      16.600000000000023,
+      16.700000000000045,
+      16.600000000000023,
+      16.699999999999932,
+      16.700000000000045,
+      16.699999999999932,
+      16.600000000000023,
+      16.700000000000045,
+      16.600000000000023,
+      16.699999999999932,
+      16.700000000000045,
+      16.699999999999932,
+      16.600000000000023,
+      16.700000000000045,
+      16.600000000000023,
+      16.699999999999932,
+      16.700000000000045,
+      16.600000000000023,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.59999999999991,
+      16.799999999999955,
+      16.600000000000136,
+      16.59999999999991,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.799999999999955,
+      16.600000000000136,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.699999999999818,
+      16.600000000000136,
+      16.700000000000045,
+      16.699999999999818,
+      16.600000000000136,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.700000000000045,
+      16.699999999999818,
+      16.600000000000136,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.59999999999991,
+      16.799999999999955,
+      16.600000000000136,
+      16.700000000000045,
+      16.699999999999818,
+      16.600000000000136,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.59999999999991,
+      16.700000000000045,
+      16.700000000000045,
+      16.59999999999991,
+      16.59999999999991,
+      16.800000000000182,
+      16.59999999999991,
+      16.699999999999818,
+      16.700000000000273,
+      16.59999999999991,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.699999999999818,
+      16.700000000000273,
+      16.59999999999991,
+      16.699999999999818,
+      16.600000000000364,
+      16.699999999999818,
+      16.59999999999991,
+      16.800000000000182,
+      16.59999999999991,
+      16.59999999999991,
+      16.700000000000273,
+      16.699999999999818,
+      16.59999999999991,
+      16.700000000000273,
+      16.699999999999818,
+      16.699999999999818
+    ],
+    "latencies": [
+      37.39999999990687,
+      29.4000000001397,
+      22.199999999953434,
+      44.799999999813735,
+      36.5999999998603,
+      28.800000000046566,
+      24.4000000001397,
+      27.9000000001397,
+      26.899999999906868,
+      27.899999999906868,
+      26.300000000046566,
+      27.899999999906868
+    ],
+    "p95FrameMs": 16.799999999999955,
+    "p95InputMs": 44.799999999813735
+  },
+  "pageErrors": []
+}

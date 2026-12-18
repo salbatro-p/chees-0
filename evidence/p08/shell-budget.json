@@ -1,0 +1,14 @@
+{
+  "scope": "actual uncompressed static precache, engine and generated SW excluded",
+  "files": 86,
+  "bytes": 1308956,
+  "budgetBytes": 3145728,
+  "pass": true,
+  "entryJS": [
+    {
+      "path": "assets/index-DrOB0GIN.js",
+      "bytes": 318379
+    }
+  ],
+  "serviceWorkerSHA256": "ccaeb8cce89ddf9e23fb1fed358f320a6f3f8a79d076c48758e39f5a5c652af4"
+}

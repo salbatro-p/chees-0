@@ -17,6 +17,7 @@ import type {SearchResult} from '../../../packages/chess-ai/src/types.ts';
 import {whiteScore} from '../../../packages/chess-ai/src/parser.ts';
 import {makeSession,enginePath} from './engine.ts';
 import './style.css';
+const DataCenter=React.lazy(()=>import('./DataCenter.tsx').then(m=>({default:m.DataCenter})));
 const Learning=React.lazy(()=>import('./Learning.tsx').then(m=>({default:m.Learning})));
 const Review=React.lazy(()=>import('./Review.tsx').then(m=>({default:m.Review})));
 import {AppearanceProvider,AppearanceSettings,Brand,Piece,useAppearance} from './appearance.tsx';
@@ -32,7 +33,7 @@ const uuid=()=>crypto.randomUUID();
 function format(ms:number|null){if(ms===null)return '—';const seconds=Math.ceil(ms/1000);return String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')}
 function download(name:string,data:string,type:string){const url=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
 function App(){
- const [view,setView]=useState<'play'|'learn'|'review'|'notebook'>('play');
+ const [view,setView]=useState<'play'|'learn'|'review'|'notebook'|'data'>('play');
  const [controller,setController]=useState<GameController|null>(null),[game,setGame]=useState<Game|null>(null);
  const {prefs,update,cue}=useAppearance(),theme=prefs.theme;
  const [animated,setAnimated]=useState<{uci:string;revision:number}|null>(null);
@@ -150,9 +151,10 @@ function App(){
   if(own?.color===game.position.turn){setSelected(s===selected?null:s);cue('select');return}
   setSelected(null);
  }
+ if(view==='data')return <React.Suspense fallback={<main className="loading">جارٍ فتح مركز البيانات…</main>}><DataCenter onBack={()=>setView('play')}/></React.Suspense>;
  if((view==='review'||view==='notebook')&&game)return <React.Suspense fallback={<main className="loading">جارٍ فتح استوديو المراجعة…</main>}><Review game={game} theme={theme} initialNotebook={view==='notebook'} onBack={()=>setView('play')}/></React.Suspense>;
  if(view==='learn')return <React.Suspense fallback={<main className="loading">جارٍ فتح الأكاديمية…</main>}><Learning theme={theme} onBack={()=>setView('play')}/></React.Suspense>;
- if(!game)return <main className="loading" dir="rtl"><h1>CHECKMATE ATELIER</h1><p>{error||'جارٍ استعادة المباراة المحفوظة…'}</p>{storageFailure&&<><button onClick={()=>void initialize()}>إعادة المحاولة</button><button onClick={async()=>{if(confirm('حذف الحفظ المحلي غير القابل للقراءة؟')){await store.discardCorrupt();await initialize()}}}>حذف الحفظ التالف</button></>}</main>;
+ if(!game)return <main className="loading" dir="rtl"><h1>CHECKMATE ATELIER</h1><p>{error||'جارٍ استعادة المباراة المحفوظة…'}</p>{storageFailure&&<><button onClick={()=>void initialize()}>إعادة المحاولة</button><button onClick={()=>location.reload()}>إعادة تحميل الصفحة</button><button onClick={()=>setView('data')}>الحفظ والبيانات</button><button onClick={async()=>{if(confirm('حذف الحفظ المحلي غير القابل للقراءة؟')){try{await store.discardCorrupt();await initialize()}catch(e){setError(String(e))}}}}>حذف الحفظ التالف</button></>}</main>;
  const turn=game.position.turn,claims=availableClaims(game);
  const last=game.moves.at(-1)?.uci,targets=new Set(game.position.legal.filter(m=>m.from===selected).map(m=>m.to));
  const isLive=game.status==='running',opp=game.initial.opponent,aiTurn=!!opp&&turn!==opp.human,canInteract=isLive&&!busy&&!aiTurn;
@@ -188,13 +190,13 @@ function App(){
  {analysis&&matches(analysis.snapshot,game)&&<div data-testid="analysis-result" className="analysis-result"><p className="muted small">Stockfish 19 Lite · التقييم من منظور الأبيض · {Math.round(analysis.elapsedMs)} ms</p><p>اقتراح المحرك: <b dir="ltr">{analysis.bestmove??"—"}</b></p>{analysis.lines.length?analysis.lines.map(pv=>{const score=whiteScore(pv.score,game.position.turn),first=analysis.lines.find(v=>v.rank===1),gap=first?.score.kind==='cp'&&first.score.bound==='exact'&&pv.score.kind==='cp'&&pv.score.bound==='exact'&&first.depth===pv.depth?first.score.value-pv.score.value:null;
  return <div key={pv.rank} className="pv-row"><span className="pv-score" dir="ltr">{score.bound==='lower'?'≥':score.bound==='upper'?'≤':''}{score.kind==='mate'?'M'+(score.value>0?'+':'')+score.value:(score.value>0?'+':'')+(score.value/100).toFixed(2)}</span><div><b dir="ltr">{pv.san.join(' ')}</b><small>عمق {pv.depth} · مسار قانوني{gap!==null&&pv.rank!==1&&gap>=0?' · أقل من الأول بـ '+(gap/100).toFixed(2):''}</small><small>{pv.score.kind==='mate'?(score.value>0?'تقدير: مات للأبيض':'تقدير: مات للأسود'):'نقلة '+(pv.rank===1?'مرشحة أولى':'بديلة')}{/[x]/.test(pv.san[0]??'')?' · أخذ':''}{/[+#]/.test(pv.san[0]??'')?' · كش':''}{/=[QRBN]/.test(pv.san[0]??'')?' · ترقية':''}</small></div></div>}):<p>أفضل نقلة: {analysis.bestmove??'—'}؛ لا تقييم كامل متاح.</p>}<p className="muted small">تقدير محدود بميزانية البحث، لا احتمال فوز أو مؤشر تعلم.</p></div>}
  </>}</section>
- <div className="divider"/><h2>ملفات المباراة</h2><div className="actions"><button onClick={()=>{setPgn('');setDialog('pgn');setError('')}}>استيراد PGN</button><button onClick={()=>download('atelier-game.pgn',exportPgn(game),'application/x-chess-pgn')}>تصدير PGN</button><button onClick={()=>download('atelier-game.json',JSON.stringify(encode(game),null,2),'application/json')}>نسخة JSON</button></div><details><summary>الوضعية FEN</summary><textarea aria-label="FEN الحالي" readOnly dir="ltr" rows={2} value={game.position.fen}/></details>
- {error&&<div className="warning" role="alert">{error}{storageFailure&&<button onClick={()=>void initialize()}>استعادة المحفوظ</button>}</div>}
+ <div className="divider"/><h2>ملفات المباراة</h2><div className="actions"><button onClick={()=>{setPgn('');setDialog('pgn');setError('')}}>استيراد PGN</button><button onClick={()=>download('atelier-game.pgn',exportPgn(game),'application/x-chess-pgn')}>تصدير PGN</button><button onClick={()=>download('atelier-game.json',JSON.stringify(encode(game),null,2),'application/json')}>نسخة JSON</button><button disabled={busy||(isLive&&(game.initial.clock.initialMs!==null||aiTurn))} onClick={()=>{cancelAnalysis();setView('data')}}>الحفظ والبيانات</button></div><details><summary>الوضعية FEN</summary><textarea aria-label="FEN الحالي" readOnly dir="ltr" rows={2} value={game.position.fen}/></details>
+ {error&&<div className="warning" role="alert">{error}{storageFailure&&<><button onClick={()=>void initialize()}>استعادة المحفوظ</button><button onClick={()=>location.reload()}>إعادة تحميل الصفحة</button></>}</div>}
  <p className="muted small">الحفظ بعد كل حدث ناجح. عند إعادة التحميل، تعود الساعة المؤقتة إلى آخر حدث محفوظ وهي متوقفة. مباراة محلية غير مصنفة.</p></aside></div>
- <footer>CHECKMATE ATELIER · محاكاة وتحليل محليان غير مصنفين. فن القطع مؤقت.</footer></main>
+ <footer>CHECKMATE ATELIER · محاكاة وتحليل محليان غير مصنفين. مظهر Ember &amp; Ivory.</footer></main>
  <dialog ref={promoRef} onCancel={e=>{e.preventDefault();setPromotion(null);setSelected(null)}}><h2>اختر قطعة الترقية</h2><p>الساعة مستمرة حتى تثبيت النقلة.</p><div className="promotion-options">{(['q','r','b','n'] as Promotion[]).map(p=><button key={p} disabled={busy} aria-label={names[p]} onClick={()=>promotion&&void run({type:'move',actor:turn,intent:{from:promotion.from,to:promotion.to,promotion:p}},promotion.revision)}><Piece color={turn} kind={p} extra="promo-piece"/>{names[p]}</button>)}</div><button onClick={()=>{setPromotion(null);setSelected(null)}}>إلغاء</button></dialog>
  <dialog ref={modalRef} onCancel={e=>{e.preventDefault();if(!creationPending.current)setDialog(null)}}>
- {dialog==='settings'&&<AppearanceSettings/>}
+ {dialog==='settings'&&<><AppearanceSettings/><button disabled={busy||(isLive&&(game.initial.clock.initialMs!==null||aiTurn))} onClick={()=>{setDialog(null);cancelAnalysis();setView('data')}}>الحفظ والبيانات</button></>}
  {dialog==='new'&&<><h2>مباراة جديدة</h2><p>ستستبدل المباراة المحلية الحالية. صدّرها قبل المتابعة للاحتفاظ بها.</p><label>نوع المباراة<select aria-label="نوع المباراة" value={mode} onChange={e=>setMode(e.target.value as 'local'|'engine')}><option value="local">لاعبان محلياً</option><option value="engine">مواجهة Stockfish</option></select></label>
  {mode==='engine'&&<><label>لونك<select aria-label="لون اللاعب" value={human} onChange={e=>setHuman(e.target.value as Color)}><option value="w">الأبيض</option><option value="b">الأسود</option></select></label><label>مستوى البحث<select aria-label="مستوى البحث" value={profile} onChange={e=>setProfile(e.target.value as ProfileId)}>{PROFILE_IDS.map(id=><option key={id} value={id}>{PROFILES[id].label} · {PROFILES[id].nodes.toLocaleString('en-US')} عقدة</option>)}</select></label><label>أسلوب الاختيار<select aria-label="أسلوب الاختيار" disabled={profile==='challenge'} value={profile==='challenge'?'balanced':style} onChange={e=>setStyle(e.target.value as Opponent['style'])}><option value="balanced">توازن</option><option value="initiative">مبادرة ضمن النقلات المقاربة</option></select></label><p className="muted small">مستويات بحث تجريبية دون Elo. الإعداد ثابت لكل مباراة؛ يحتاج المحرك المحلي المجهز.</p></>}
  <label>نظام الوقت<select aria-label="نظام الوقت" value={preset} onChange={e=>setPreset(e.target.value as keyof typeof presets)}>{Object.keys(presets).map(k=><option key={k} value={k}>{k==='untimed'?'بدون ساعة':k}</option>)}</select></label><label>FEN اختياري<textarea rows={2} dir="ltr" aria-label="FEN البداية" value={fen} onChange={e=>setFen(e.target.value)} placeholder="Start position"/></label><button className="primary" disabled={busy} onClick={()=>void newGame()}>إنشاء المباراة</button></>}
@@ -205,3 +207,7 @@ function App(){
  <button className="cancel" disabled={busy} onClick={()=>{setDialog(null);setError('')}}>{dialog==='settings'?'تم':'إلغاء'}</button></dialog></div>
 }
 const root=document.getElementById('root');if(!root)throw new Error('root');createRoot(root).render(<AppearanceProvider><App/></AppearanceProvider>);
+// Versioned static shell only; no API responses, engine binaries or personal data cached.
+if(import.meta.env.PROD&&'serviceWorker' in navigator){
+ window.addEventListener('load',()=>{void navigator.serviceWorker.register('/sw.js',{updateViaCache:'none'}).catch(()=>{/* local storage remains independent */})},{once:true});
+}
