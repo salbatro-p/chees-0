@@ -1,0 +1,44 @@
+{
+  "scope": "Real headless Chromium; browser-only clock simulation and touch emulation; no physical device or educational outcome claim",
+  "browser": "158.0.8127.0",
+  "cases": [
+    {
+      "case": "plan budget and independent diagnostic with no hints/solution disclosure",
+      "pass": true
+    },
+    {
+      "case": "hint durably committed before reveal; reload preserves assistance; keyboard correct does not increase independent evidence",
+      "pass": true
+    },
+    {
+      "case": "unassisted new attempt recorded exactly once; diagnostic and assisted not counted",
+      "pass": true
+    },
+    {
+      "case": "simulated UTC elapsed day triggers due review; successful review reschedules without new mastery",
+      "pass": true
+    },
+    {
+      "case": "castling exercise and explicit promotion selection through actual board",
+      "pass": true
+    },
+    {
+      "case": "export, CAS multi-tab conflict, explicit recovery, skip does not add independent evidence",
+      "pass": true
+    },
+    {
+      "case": "running timed match blocks academy; explicit pause preserves move and clock state",
+      "pass": true
+    },
+    {
+      "case": "390×844 touch-emulated dashboard and board, no horizontal overflow",
+      "pass": true
+    },
+    {
+      "case": "360×800 touch-emulated dashboard and board, no horizontal overflow",
+      "pass": true
+    }
+  ],
+  "engineRequests": [],
+  "pageErrors": []
+}

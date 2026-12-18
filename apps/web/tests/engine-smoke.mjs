@@ -13,7 +13,7 @@ const server=createServer(async(req,res)=>{
 });
 await new Promise(r=>server.listen(0,'127.0.0.1',r));const address=server.address(),base='http://127.0.0.1:'+address.port;
 const browser=await chromium.launch({headless:true,...(process.env.BROWSER_EXECUTABLE?{executablePath:process.env.BROWSER_EXECUTABLE}:{})});
-const cases=[],errors=[],workers=[];await mkdir('evidence/p02',{recursive:true});
+const cases=[],errors=[],workers=[];const evidence=process.env.ENGINE_EVIDENCE_DIR||'evidence/p02';await mkdir(evidence,{recursive:true});
 async function open(w=1366,h=900,touch=false){
  const ctx=await browser.newContext({viewport:{width:w,height:h},deviceScaleFactor:1,hasTouch:touch,isMobile:touch,locale:'ar'}),p=await ctx.newPage();
  p.on('pageerror',e=>errors.push(e.message));p.on('worker',w=>workers.push(w.url()));await p.goto(base);await p.locator('[data-square=e2]').waitFor();return {ctx,p}
@@ -33,12 +33,12 @@ try{
  const {ctx,p}=await open();
  await p.getByRole('button',{name:'تحليل بثلاثة مسارات'}).click();await p.getByTestId('analysis-result').waitFor({timeout:20000});assert(await p.locator('.pv-row').count()>=1);
  assert.equal(await p.locator('.moves .move').count(),0);
- await p.screenshot({path:'evidence/p02/analysis-1366.png',fullPage:true});
+ await p.screenshot({path:evidence+'/analysis-1366.png',fullPage:true});
  await move(p,'e2','e4');await plies(p,1);await p.getByTestId('analysis-result').waitFor({state:'hidden'});cases.push({case:'actual worker MultiPV analysis, no board mutation, invalidates on move',pass:true});
  await newGame(p,{mode:'engine',profile:'balanced',style:'initiative'});
  await move(p,'e2','e4');await plies(p,2);assert((await p.getByTestId('status').innerText()).includes('الأبيض'));
  assert.equal(await p.getByRole('button',{name:'تحليل بثلاثة مسارات'}).count(),0);
- await p.reload();await plies(p,2);assert((await p.locator('.engine-strip').innerText()).includes('مبادرة'));await p.screenshot({path:'evidence/p02/simulator-1366.png',fullPage:true});
+ await p.reload();await plies(p,2);assert((await p.locator('.engine-strip').innerText()).includes('مبادرة'));await p.screenshot({path:evidence+'/simulator-1366.png',fullPage:true});
  cases.push({case:'real reply, opponent profile fixed after reload, analysis unavailable live',pass:true});
  await newGame(p,{mode:'engine',human:'b',profile:'explore'});await plies(p,1);assert.equal(await p.locator('.square').first().getAttribute('data-square'),'h1');assert((await p.getByTestId('status').innerText()).includes('الأسود'));
  cases.push({case:'engine starts as White; human Black orientation and turn',pass:true});
@@ -76,8 +76,8 @@ try{
  await newGame(mobile.p,{mode:'engine',human:'w',profile:'explore'});
  await mobile.p.locator('[data-square=e2]').tap();await mobile.p.locator('[data-square=e4]').tap();await plies(mobile.p,2);
  assert(await mobile.p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
- await mobile.p.screenshot({path:'evidence/p02/simulator-390.png',fullPage:true});cases.push({case:'390×844 touch-emulated real engine response and no horizontal overflow',pass:true});await mobile.ctx.close();
+ await mobile.p.screenshot({path:evidence+'/simulator-390.png',fullPage:true});cases.push({case:'390×844 touch-emulated real engine response and no horizontal overflow',pass:true});await mobile.ctx.close();
  assert.deepEqual(errors,[]);assert(workers.some(x=>x.includes('stockfish-19-lite-single.js')));
  const report={scope:'Real Chromium worker, locally provisioned WASM; mobile viewport/touch emulated',browser:browser.version(),cases,workerStarts:workers.length,pageErrors:errors};
- await writeFile('evidence/p02/browser-engine.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
+ await writeFile(evidence+'/browser-engine.json',JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
 }finally{await browser.close();server.close()}

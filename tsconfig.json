@@ -19,7 +19,8 @@
     "types": [
       "node",
       "vite/client"
-    ]
+    ],
+    "resolveJsonModule": true
   },
   "include": [
     "spikes/p00/src/**/*.ts",
@@ -34,6 +35,9 @@
     "packages/chess-domain/scripts/**/*.ts",
     "packages/chess-ai/src/**/*.ts",
     "packages/chess-ai/tests/**/*.ts",
-    "packages/chess-ai/scripts/**/*.ts"
+    "packages/chess-ai/scripts/**/*.ts",
+    "packages/chess-learn/src/**/*.ts",
+    "packages/chess-learn/tests/**/*.ts",
+    "packages/chess-learn/scripts/**/*.ts"
   ]
 }

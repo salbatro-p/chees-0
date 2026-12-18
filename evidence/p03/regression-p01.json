@@ -1,0 +1,51 @@
+{
+  "scope": "Local desktop Chromium, touch and viewport emulated; no physical-phone certification",
+  "version": "158.0.8127.0",
+  "cases": [
+    {
+      "viewport": [
+        1366,
+        900
+      ],
+      "touchEmulated": false,
+      "case": "legal commits, IndexedDB reload, SAN, keyboard, flip, themes, no horizontal overflow",
+      "pass": true
+    },
+    {
+      "viewport": [
+        768,
+        1024
+      ],
+      "touchEmulated": false,
+      "case": "legal commits, IndexedDB reload, SAN, keyboard, flip, themes, no horizontal overflow",
+      "pass": true
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "touchEmulated": true,
+      "case": "legal commits, IndexedDB reload, SAN, keyboard, flip, themes, no horizontal overflow",
+      "pass": true
+    },
+    {
+      "viewport": [
+        360,
+        800
+      ],
+      "touchEmulated": true,
+      "case": "legal commits, IndexedDB reload, SAN, keyboard, flip, themes, no horizontal overflow",
+      "pass": true
+    },
+    {
+      "case": "timed start, explicit promotion, reload paused preserving queen, invalid PGN preserves state, valid PGN mate, file export, terminal reload",
+      "pass": true
+    },
+    {
+      "case": "two-tab stale write is rejected, winning durable commit restored",
+      "pass": true
+    }
+  ],
+  "pageErrors": []
+}

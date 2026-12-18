@@ -85,3 +85,16 @@ export function replayFen(fen:string,ucis:readonly string[]):string{
  for(const u of ucis)g.move(parseUci(u));
  return g.fen();
 }
+/** Observable reasons for a castling question, using the same legal authority. */
+export function castleAudit(fen:string,wing:'short'|'long'):readonly ('missing_right'|'blocked'|'check'|'cross_attacked'|'destination_attacked'|'other_illegal')[]{
+ const g=new Chess(canonicalFen(fen)),side=g.turn(),rank=side==='w'?'1':'8',ks=wing==='short',code=side==='w'?(ks?'K':'Q'):(ks?'k':'q'),rights=g.fen().split(' ')[2]!;
+ const king=('e'+rank) as Square,across=((ks?'f':'d')+rank) as Square,dest=((ks?'g':'c')+rank) as Square,rook=((ks?'h':'a')+rank) as Square;
+ const result:Array<'missing_right'|'blocked'|'check'|'cross_attacked'|'destination_attacked'|'other_illegal'>=[];
+ if(!rights.includes(code)||g.get(king)?.type!=='k'||g.get(rook)?.type!=='r')result.push('missing_right');
+ if((ks?['f','g']:['d','c','b']).some(f=>g.get((f+rank) as Square)))result.push('blocked');
+ if(g.isCheck())result.push('check');
+ if(g.isAttacked(across,opposite(side)))result.push('cross_attacked');
+ if(g.isAttacked(dest,opposite(side)))result.push('destination_attacked');
+ if(!g.moves({verbose:true}).some(m=>m.from===king&&m.to===dest)&&!result.length)result.push('other_illegal');
+ return result;
+}

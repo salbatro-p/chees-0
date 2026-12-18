@@ -1,0 +1,495 @@
+{
+  "scope": "Mechanical rule proofs on 133 original candidates; actual Stockfish 19 Lite Single independent implementation cross-check on 19 mate-in-one positions at two node budgets; not coaching or efficacy validation",
+  "bankSha256": "d4127c89b34c583cce35b9bb5f4f2b0742dc370c9b2adee544adddbad9f9de5b",
+  "graphSkills": 63,
+  "counts": [
+    {
+      "skill": "F01",
+      "diagnostic": 2,
+      "practice": 12,
+      "transfer": 5
+    },
+    {
+      "skill": "F02",
+      "diagnostic": 2,
+      "practice": 12,
+      "transfer": 5
+    },
+    {
+      "skill": "F03",
+      "diagnostic": 2,
+      "practice": 12,
+      "transfer": 5
+    },
+    {
+      "skill": "F04",
+      "diagnostic": 2,
+      "practice": 12,
+      "transfer": 5
+    },
+    {
+      "skill": "F05",
+      "diagnostic": 2,
+      "practice": 12,
+      "transfer": 5
+    },
+    {
+      "skill": "F06",
+      "diagnostic": 2,
+      "practice": 12,
+      "transfer": 5
+    },
+    {
+      "skill": "F07",
+      "diagnostic": 2,
+      "practice": 12,
+      "transfer": 5
+    }
+  ],
+  "classificationChecks": [
+    {
+      "id": "F06-d01",
+      "actual": "mate"
+    },
+    {
+      "id": "F06-d02",
+      "actual": "stalemate"
+    },
+    {
+      "id": "F06-p03",
+      "actual": "dead_material"
+    },
+    {
+      "id": "F06-p04",
+      "actual": "ongoing"
+    },
+    {
+      "id": "F06-p05",
+      "actual": "mate"
+    },
+    {
+      "id": "F06-p06",
+      "actual": "stalemate"
+    },
+    {
+      "id": "F06-p07",
+      "actual": "dead_material"
+    },
+    {
+      "id": "F06-p08",
+      "actual": "ongoing"
+    },
+    {
+      "id": "F06-p09",
+      "actual": "mate"
+    },
+    {
+      "id": "F06-p10",
+      "actual": "stalemate"
+    },
+    {
+      "id": "F06-p11",
+      "actual": "dead_material"
+    },
+    {
+      "id": "F06-p12",
+      "actual": "ongoing"
+    },
+    {
+      "id": "F06-p13",
+      "actual": "mate"
+    },
+    {
+      "id": "F06-p14",
+      "actual": "stalemate"
+    },
+    {
+      "id": "F06-t15",
+      "actual": "dead_material"
+    },
+    {
+      "id": "F06-t16",
+      "actual": "ongoing"
+    },
+    {
+      "id": "F06-t17",
+      "actual": "mate"
+    },
+    {
+      "id": "F06-t18",
+      "actual": "stalemate"
+    },
+    {
+      "id": "F06-t19",
+      "actual": "dead_material"
+    }
+  ],
+  "mateEngineChecks": [
+    {
+      "id": "F07-d01",
+      "partition": "diagnostic",
+      "accepted": [
+        "e4h1"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "e4h1",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "e4h1",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-d02",
+      "partition": "diagnostic",
+      "accepted": [
+        "e8h8"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "e8h8",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "e8h8",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p03",
+      "partition": "practice",
+      "accepted": [
+        "d6c6",
+        "d6d8"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "d6c6",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "d6c6",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p04",
+      "partition": "practice",
+      "accepted": [
+        "c4a4"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "c4a4",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "c4a4",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p05",
+      "partition": "practice",
+      "accepted": [
+        "e5b2"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "e5b2",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "e5b2",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p06",
+      "partition": "practice",
+      "accepted": [
+        "c5a3",
+        "c5b6"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "c5a3",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "c5a3",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p07",
+      "partition": "practice",
+      "accepted": [
+        "d3d1"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "d3d1",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "d3d1",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p08",
+      "partition": "practice",
+      "accepted": [
+        "e5g6"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "e5g6",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "e5g6",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p09",
+      "partition": "practice",
+      "accepted": [
+        "e1a1"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "e1a1",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "e1a1",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p10",
+      "partition": "practice",
+      "accepted": [
+        "b4e1"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "b4e1",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "b4e1",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p11",
+      "partition": "practice",
+      "accepted": [
+        "d6d8"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "d6d8",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "d6d8",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p12",
+      "partition": "practice",
+      "accepted": [
+        "e5b5"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "e5b5",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "e5b5",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p13",
+      "partition": "practice",
+      "accepted": [
+        "e7e8"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "e7e8",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "e7e8",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-p14",
+      "partition": "practice",
+      "accepted": [
+        "g5d8"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "g5d8",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "g5d8",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-t15",
+      "partition": "transfer",
+      "accepted": [
+        "f3h1",
+        "f3h3"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "f3h1",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "f3h1",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-t16",
+      "partition": "transfer",
+      "accepted": [
+        "h2h1"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "h2h1",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "h2h1",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-t17",
+      "partition": "transfer",
+      "accepted": [
+        "h7f5"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "h7f5",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "h7f5",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-t18",
+      "partition": "transfer",
+      "accepted": [
+        "g3f2"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "g3f2",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "g3f2",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    },
+    {
+      "id": "F07-t19",
+      "partition": "transfer",
+      "accepted": [
+        "e2a6"
+      ],
+      "searches": [
+        {
+          "nodesRequested": 2000,
+          "bestmove": "e2a6",
+          "verifiedResult": "checkmate"
+        },
+        {
+          "nodesRequested": 20000,
+          "bestmove": "e2a6",
+          "verifiedResult": "checkmate"
+        }
+      ]
+    }
+  ],
+  "sourceGameHistories": 57,
+  "composed": 76
+}

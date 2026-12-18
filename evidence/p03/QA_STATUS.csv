@@ -1,0 +1,8 @@
+test_id,status,scope,evidence,remaining
+QA-025,PASS,Original 63-node DAG identifiers prerequisites cycles,check-output.txt; content-validation.json,Remaining 56 skills have no runtime content
+QA-026,PASS,Durable hints exclude assisted evidence even after reload,check-output.txt; browser-learning.json,Real-user validation
+QA-027,PASS,Revision idempotency stale event rejection and atomic multi-tab CAS,check-output.txt; browser-learning.json,Server trust out of scope
+QA-028,PASS,UTC due intervals local timezone display and failure reschedule,check-output.txt; browser-learning.json,Clock manipulation not prevented
+QA-029,PASS,Exact advisory budgets review priority manual choice skip and no active timed-game interruption,check-output.txt; browser-learning.json,Real session duration calibration
+QA-030,PARTIAL,Distinct partitions and generated families with conservative board symmetry deduplication,check-output.txt; content-validation.json,Independent semantic near-duplicate review and secure assessment absent
+QA-031,PARTIAL,Original candidate provenance exact legal proofs actual engine crosscheck,check-output.txt; content-validation.json,Independent coach review broader objective coverage psychometric validity and final licensing approval

@@ -2,7 +2,13 @@
 
 Official private repository for an original chess education and gameplay project. Working title; no production release.
 
-## Current baseline — P02 local gameplay and engine candidate
+## Current baseline — P03 local adaptive academy candidate
+
+An Arabic **adaptive academy** on the actual legal board: 7 active foundational skills, 133 mechanically validated original candidate exercises, diagnostic/practice/held-out partitions, time-budgeted plans, spaced review, and durable independent evidence. Choose **الأكاديمية** from the game; no engine installation required for exercises.
+
+- [P03 implementation and scope (Arabic)](docs/engineering/p03/README_AR.md)
+- [P03 validation report](evidence/p03/README.md) · [QA overlay](evidence/p03/QA_STATUS.csv)
+- [Desktop academy](evidence/p03/academy-1366.png) · [Mobile exercise](evidence/p03/exercise-390.png)
 
 Playable **local standard chess** on one device, with opt-in **Stockfish 19 Lite** opponent and current-position analysis; Arabic RTL interface; no online play or rating. Engine files are not distributed in Git; see setup below.
 
@@ -36,6 +42,7 @@ npm run preview
 # In another terminal, after installing Chromium:
 npx playwright install chromium
 npm run test:browser
+npm run test:learning:browser
 npm run bench:p01
 ```
 
@@ -48,7 +55,7 @@ npm run dev
 ```
 PowerShell users should set `$env:STOCKFISH_PACKAGE` to the installed package directory. No engine binaries checked in. Internal tests only; no external redistribution until compliance review. See P02 report for all actual engine tests.
 
-P01/P02 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
+P01/P02/P03 are engineering candidates, not an announced finished AAA game. General dead-position/timeout adjudication, PGN corpus breadth, real-device/cross-browser tests and accessibility review remain release gates; see the QA overlay. The game never silently assumes a win where a legal mate witness is unproven.
 
 ## Historical P00 baseline
 
@@ -59,4 +66,4 @@ P01/P02 are engineering candidates, not an announced finished AAA game. General 
 
 ## Next gated phase
 
-Close unresolved P01/P02 gate criteria before P03 learning progression. The P02 engine integration was developed while the earlier gate remains open; no release sign-off or public deployment.
+P04 game review and targeted remediation is the next implementation phase, subject to unresolved P01–P03 release criteria. P03 is a bounded internal candidate, not final curriculum coverage or measured learning efficacy. No release sign-off or public deployment.

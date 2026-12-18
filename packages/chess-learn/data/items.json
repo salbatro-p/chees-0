@@ -1,0 +1,5487 @@
+{
+  "schema": 1,
+  "version": "p03-bank-v1",
+  "status": "internal-machine-verified-candidate",
+  "items": [
+    {
+      "id": "F01-d01",
+      "version": 1,
+      "skill": "F01",
+      "partition": "diagnostic",
+      "family": "F01-root-01",
+      "fen": "rnbqkbn1/pppppppr/8/1P6/6Qp/4P3/P1PP1PPP/RNB1KBNR w KQq - 0 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "d2"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d2d3",
+          "d2d4"
+        ],
+        "prompt": "اختر نقلة قانونية: بيدق على d2.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5359411,
+        "motif": "legal-p",
+        "history": [
+          "e2e3",
+          "h7h6",
+          "b2b4",
+          "h8h7",
+          "b4b5",
+          "h6h5",
+          "d1g4",
+          "h5h4"
+        ]
+      }
+    },
+    {
+      "id": "F01-d02",
+      "version": 1,
+      "skill": "F01",
+      "partition": "diagnostic",
+      "family": "F01-root-02",
+      "fen": "rnbqkb1r/pppppppp/8/7n/5P1K/7P/PPPPP1P1/RNBQ1BNR b kq - 2 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "h5"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h5f4",
+          "h5f6",
+          "h5g3"
+        ],
+        "prompt": "اختر نقلة قانونية: حصان على h5.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5389412,
+        "motif": "legal-n",
+        "history": [
+          "f2f4",
+          "g8f6",
+          "e1f2",
+          "f6g4",
+          "f2g3",
+          "g4f6",
+          "h2h3",
+          "f6h5",
+          "g3h4"
+        ]
+      }
+    },
+    {
+      "id": "F01-p03",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-03",
+      "fen": "1nbqkbnr/2pppp1p/rp6/pN4p1/1P2P3/8/P1PP1PPP/R1BQKBNR w KQk - 1 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "f1"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "f1c4",
+          "f1d3",
+          "f1e2"
+        ],
+        "prompt": "اختر نقلة قانونية: فيل على f1.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5419413,
+        "motif": "legal-b",
+        "history": [
+          "b1c3",
+          "b7b6",
+          "c3b5",
+          "g7g5",
+          "e2e4",
+          "a7a5",
+          "b2b4",
+          "a8a6"
+        ]
+      }
+    },
+    {
+      "id": "F01-p04",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-04",
+      "fen": "r1b2bn1/p3kp2/n7/1ppp4/P7/8/1PPPP1PP/RNBQKBNR b KQ - 0 11",
+      "goal": {
+        "kind": "legal_from",
+        "from": "a8"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "a8b8"
+        ],
+        "prompt": "اختر نقلة قانونية: رخ على a8.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5449414,
+        "motif": "legal-r",
+        "history": [
+          "f2f4",
+          "e7e5",
+          "f4e5",
+          "d8f6",
+          "e5f6",
+          "b7b5",
+          "f6g7",
+          "e8d8",
+          "g7h8q",
+          "c7c5",
+          "h8h7",
+          "d7d5",
+          "h7h4",
+          "d8e8",
+          "h4h5",
+          "b8a6",
+          "h5e5",
+          "e8d7",
+          "e5e7",
+          "d7e7",
+          "a2a4"
+        ]
+      }
+    },
+    {
+      "id": "F01-p05",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-05",
+      "fen": "rnbqkbnr/1pp2pp1/p2pp3/7P/4P3/3P4/PPP2P1P/RNBQKBNR w KQkq - 0 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "d1"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d1d2",
+          "d1e2",
+          "d1f3",
+          "d1g4"
+        ],
+        "prompt": "اختر نقلة قانونية: وزير على d1.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5479415,
+        "motif": "legal-q",
+        "history": [
+          "e2e4",
+          "h7h5",
+          "g2g4",
+          "d7d6",
+          "d2d3",
+          "e7e6",
+          "g4h5",
+          "a7a6"
+        ]
+      }
+    },
+    {
+      "id": "F01-p06",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-06",
+      "fen": "rnbqk1nr/pp1p1p1p/2p1p1p1/8/4P3/P6N/P1PP1PPP/R1BQKB1R b KQkq - 0 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "e8"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8e7",
+          "e8f8"
+        ],
+        "prompt": "اختر نقلة قانونية: ملك على e8.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5509416,
+        "motif": "legal-k",
+        "history": [
+          "e2e3",
+          "c7c6",
+          "g1h3",
+          "e7e6",
+          "b1a3",
+          "g7g6",
+          "e3e4",
+          "f8a3",
+          "b2a3"
+        ]
+      }
+    },
+    {
+      "id": "F01-p07",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-07",
+      "fen": "rnbqk1nr/p1pp2pp/1p2pp2/8/5P2/5N2/P1PBP1PP/RN1QKB1R w KQkq - 0 6",
+      "goal": {
+        "kind": "legal_from",
+        "from": "h2"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h2h3",
+          "h2h4"
+        ],
+        "prompt": "اختر نقلة قانونية: بيدق على h2.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5539417,
+        "motif": "legal-p",
+        "history": [
+          "b2b3",
+          "f7f6",
+          "b3b4",
+          "e7e6",
+          "f2f4",
+          "f8b4",
+          "g1f3",
+          "b4d2",
+          "c1d2",
+          "b7b6"
+        ]
+      }
+    },
+    {
+      "id": "F01-p08",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-08",
+      "fen": "r1bqk1nr/p1p2ppp/2p1p3/3p4/6Q1/P3P3/P1PP1PPP/R1B1K1NR b KQkq - 1 6",
+      "goal": {
+        "kind": "legal_from",
+        "from": "g8"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "g8e7",
+          "g8f6",
+          "g8h6"
+        ],
+        "prompt": "اختر نقلة قانونية: حصان على g8.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5569418,
+        "motif": "legal-n",
+        "history": [
+          "b1a3",
+          "e7e6",
+          "e2e3",
+          "f8a3",
+          "b2a3",
+          "d7d5",
+          "f1b5",
+          "b8c6",
+          "b5c6",
+          "b7c6",
+          "d1g4"
+        ]
+      }
+    },
+    {
+      "id": "F01-p09",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-09",
+      "fen": "rnbqk1nr/pppp1ppp/8/8/1b1P1p2/2N2N2/PPP1P1PP/R1BQKB1R w KQkq - 1 6",
+      "goal": {
+        "kind": "legal_from",
+        "from": "c1"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c1d2",
+          "c1e3",
+          "c1f4"
+        ],
+        "prompt": "اختر نقلة قانونية: فيل على c1.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5599419,
+        "motif": "legal-b",
+        "history": [
+          "f2f3",
+          "g8h6",
+          "f3f4",
+          "e7e5",
+          "g1f3",
+          "e5f4",
+          "b1c3",
+          "f8b4",
+          "d2d4",
+          "h6g8"
+        ]
+      }
+    },
+    {
+      "id": "F01-p10",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-10",
+      "fen": "1n1qkbnr/r1p1pppp/3p4/5b2/3P1B2/8/PPP1PPPP/R2QKBNR b KQk - 1 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "a7"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "a7a2",
+          "a7a3",
+          "a7a4",
+          "a7a5",
+          "a7a6",
+          "a7a8",
+          "a7b7"
+        ],
+        "prompt": "اختر نقلة قانونية: رخ على a7.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5629420,
+        "motif": "legal-r",
+        "history": [
+          "b1a3",
+          "d7d6",
+          "d2d4",
+          "b7b5",
+          "a3b5",
+          "c8f5",
+          "b5a7",
+          "a8a7",
+          "c1f4"
+        ]
+      }
+    },
+    {
+      "id": "F01-p11",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-11",
+      "fen": "rnbqkb1r/p1ppp1p1/1p3p1n/7p/1P1P4/2P5/P1Q1PPPP/RNB1KBNR w KQkq - 1 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "c2"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c2a4",
+          "c2b2",
+          "c2b3",
+          "c2d1",
+          "c2d2",
+          "c2d3",
+          "c2e4",
+          "c2f5",
+          "c2g6",
+          "c2h7"
+        ],
+        "prompt": "اختر نقلة قانونية: وزير على c2.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5659421,
+        "motif": "legal-q",
+        "history": [
+          "b2b4",
+          "f7f6",
+          "c2c3",
+          "b7b6",
+          "d1c2",
+          "h7h5",
+          "d2d4",
+          "g8h6"
+        ]
+      }
+    },
+    {
+      "id": "F01-p12",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-12",
+      "fen": "rnbqkbnr/p1p1p2p/8/1P1p1pP1/8/8/PPQPP1PP/RNB1KBNR b KQkq - 0 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "e8"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8d7",
+          "e8f7"
+        ],
+        "prompt": "اختر نقلة قانونية: ملك على e8.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5689422,
+        "motif": "legal-k",
+        "history": [
+          "c2c4",
+          "g7g5",
+          "f2f4",
+          "b7b5",
+          "c4b5",
+          "f7f5",
+          "d1c2",
+          "d7d5",
+          "f4g5"
+        ]
+      }
+    },
+    {
+      "id": "F01-p13",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-13",
+      "fen": "rnb1kb1r/ppppqp1p/4p2p/8/1P2P3/3P4/P1P2PPP/RN1QKBNR w KQkq - 0 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "a2"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "a2a3",
+          "a2a4"
+        ],
+        "prompt": "اختر نقلة قانونية: بيدق على a2.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5719423,
+        "motif": "legal-p",
+        "history": [
+          "b2b4",
+          "e7e6",
+          "d2d3",
+          "g8h6",
+          "e2e4",
+          "d8e7",
+          "c1h6",
+          "g7h6"
+        ]
+      }
+    },
+    {
+      "id": "F01-p14",
+      "version": 1,
+      "skill": "F01",
+      "partition": "practice",
+      "family": "F01-root-14",
+      "fen": "rnbqkbr1/1pppp1pp/7n/p4p2/5P1P/1QPP4/PP2P1P1/RNB1KBNR b KQq - 0 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "h6"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h6f7",
+          "h6g4"
+        ],
+        "prompt": "اختر نقلة قانونية: حصان على h6.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5749424,
+        "motif": "legal-n",
+        "history": [
+          "c2c3",
+          "f7f5",
+          "h2h4",
+          "g8h6",
+          "d1b3",
+          "h8g8",
+          "f2f4",
+          "a7a5",
+          "d2d3"
+        ]
+      }
+    },
+    {
+      "id": "F01-t15",
+      "version": 1,
+      "skill": "F01",
+      "partition": "transfer",
+      "family": "F01-root-15",
+      "fen": "rn1qkbnr/p2p1ppp/bpp5/4P3/1P5P/8/P1PPP1P1/RNBQKBNR w KQkq - 1 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "c1"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c1a3",
+          "c1b2"
+        ],
+        "prompt": "اختر نقلة قانونية: فيل على c1.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5779425,
+        "motif": "legal-b",
+        "history": [
+          "b2b4",
+          "c7c6",
+          "f2f4",
+          "b7b6",
+          "h2h4",
+          "e7e5",
+          "f4e5",
+          "c8a6"
+        ]
+      }
+    },
+    {
+      "id": "F01-t16",
+      "version": 1,
+      "skill": "F01",
+      "partition": "transfer",
+      "family": "F01-root-16",
+      "fen": "rnb1kbnr/1ppp1p1p/6p1/p3p3/P1P2P1q/6P1/1P1PP2P/RNBQKBNR b KQkq - 0 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "a8"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "a8a6",
+          "a8a7"
+        ],
+        "prompt": "اختر نقلة قانونية: رخ على a8.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5809426,
+        "motif": "legal-r",
+        "history": [
+          "f2f4",
+          "g7g6",
+          "a2a3",
+          "e7e5",
+          "c2c4",
+          "a7a5",
+          "a3a4",
+          "d8h4",
+          "g2g3"
+        ]
+      }
+    },
+    {
+      "id": "F01-t17",
+      "version": 1,
+      "skill": "F01",
+      "partition": "transfer",
+      "family": "F01-root-17",
+      "fen": "rn1qkbnr/p1p1pp1p/6p1/1p1p4/6b1/1P1P3N/P1P1PP1P/RNBQKB1R w KQkq - 0 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "d1"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d1d2"
+        ],
+        "prompt": "اختر نقلة قانونية: وزير على d1.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5839427,
+        "motif": "legal-q",
+        "history": [
+          "g1h3",
+          "d7d5",
+          "b2b3",
+          "b7b5",
+          "d2d3",
+          "g7g6",
+          "g2g4",
+          "c8g4"
+        ]
+      }
+    },
+    {
+      "id": "F01-t18",
+      "version": 1,
+      "skill": "F01",
+      "partition": "transfer",
+      "family": "F01-root-18",
+      "fen": "rnb1kbnr/pp1p1ppp/3p4/2P5/8/4B3/1PP1PPPP/q2QKBNR b Kkq - 1 6",
+      "goal": {
+        "kind": "legal_from",
+        "from": "e8"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8d8",
+          "e8e7"
+        ],
+        "prompt": "اختر نقلة قانونية: ملك على e8.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5869428,
+        "motif": "legal-k",
+        "history": [
+          "d2d4",
+          "c7c5",
+          "d4c5",
+          "d8a5",
+          "b1d2",
+          "a5a2",
+          "d2c4",
+          "a2a1",
+          "c4d6",
+          "e7d6",
+          "c1e3"
+        ]
+      }
+    },
+    {
+      "id": "F01-t19",
+      "version": 1,
+      "skill": "F01",
+      "partition": "transfer",
+      "family": "F01-root-19",
+      "fen": "r1bqkbnr/p1ppp1p1/n7/1B3p1p/8/PP2P3/2PP1PPP/RNBQK1NR w KQkq - 0 5",
+      "goal": {
+        "kind": "legal_from",
+        "from": "d2"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d2d3",
+          "d2d4"
+        ],
+        "prompt": "اختر نقلة قانونية: بيدق على d2.",
+        "hint": "ركز على القطعة المحددة وطريقة حركتها.",
+        "hint2": "تفقد الحواجز والقطع الصديقة وسلامة الملك.",
+        "rationale": "كل حركة قانونية للقطعة المحددة مقبولة؛ لا يجوز ترك الملك في كش."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 5899429,
+        "motif": "legal-p",
+        "history": [
+          "b2b3",
+          "b8a6",
+          "a2a3",
+          "b7b5",
+          "e2e3",
+          "f7f5",
+          "f1b5",
+          "h7h5"
+        ]
+      }
+    },
+    {
+      "id": "F02-d01",
+      "version": 1,
+      "skill": "F02",
+      "partition": "diagnostic",
+      "family": "F02-root-01",
+      "fen": "r1bq1bnr/ppppk1p1/3p4/5p1p/P2P3P/5P2/1PP1P1P1/2nQKBNR w K - 0 9",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d1c1"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6359414,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "a2a4",
+          "b8c6",
+          "a1a2",
+          "f7f5",
+          "b1a3",
+          "h7h5",
+          "a3c4",
+          "c6b4",
+          "c4d6",
+          "e7d6",
+          "f2f3",
+          "b4a2",
+          "h2h4",
+          "e8e7",
+          "d2d4",
+          "a2c1"
+        ]
+      }
+    },
+    {
+      "id": "F02-d02",
+      "version": 1,
+      "skill": "F02",
+      "partition": "diagnostic",
+      "family": "F02-root-02",
+      "fen": "rnb1k2r/pppp1ppp/4Bq2/2b5/2P2P2/5N2/PP1PP3/RNBQ1K1R b kq - 0 8",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d7e6",
+          "f6e6",
+          "f6f4",
+          "f7e6"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6389415,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "g2g4",
+          "g8h6",
+          "c2c4",
+          "h6g4",
+          "f2f4",
+          "g4h2",
+          "f1h3",
+          "h2f3",
+          "e1f2",
+          "e7e6",
+          "g1f3",
+          "f8c5",
+          "f2f1",
+          "d8f6",
+          "h3e6"
+        ]
+      }
+    },
+    {
+      "id": "F02-p03",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-03",
+      "fen": "rnbqkb1r/p1pppp1p/8/1p4p1/4n3/6PN/PPPP1P1P/RNBQKBR1 w Qkq - 0 5",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "f1b5"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6419416,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "e2e4",
+          "g7g5",
+          "g1h3",
+          "b7b5",
+          "g2g3",
+          "g8f6",
+          "h1g1",
+          "f6e4"
+        ]
+      }
+    },
+    {
+      "id": "F02-p04",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-04",
+      "fen": "2bqkb2/rpp1p2p/8/Q2P4/4P3/7P/PP1B1K2/RN4R1 b - - 0 17",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c8h3"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6449417,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "g2g3",
+          "g7g5",
+          "e2e3",
+          "g8h6",
+          "f1a6",
+          "b8a6",
+          "g3g4",
+          "h8g8",
+          "e1f1",
+          "a6c5",
+          "c2c4",
+          "a7a5",
+          "g1h3",
+          "h6g4",
+          "d1g4",
+          "f7f6",
+          "h3g5",
+          "f6g5",
+          "h2h3",
+          "g8g6",
+          "h1g1",
+          "c5e4",
+          "g4g5",
+          "e4d2",
+          "c1d2",
+          "g6f6",
+          "e3e4",
+          "a8a7",
+          "g5a5",
+          "f6f2",
+          "f1f2",
+          "d7d5",
+          "c4d5"
+        ]
+      }
+    },
+    {
+      "id": "F02-p05",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-05",
+      "fen": "r1bqkbnr/Qpp1pp1p/2n3p1/3p4/8/2P5/PP1PPPPP/RNB1KBNR w KQkq - 0 6",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "a7a8"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6479418,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "c2c3",
+          "d7d5",
+          "d1a4",
+          "d8d7",
+          "a4d1",
+          "d7d8",
+          "d1a4",
+          "b8c6",
+          "a4a7",
+          "g7g6"
+        ]
+      }
+    },
+    {
+      "id": "F02-p06",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-06",
+      "fen": "r2k1bnr/1pqb1p1p/nQ6/2p1p1P1/4P3/8/PPPP1PP1/RNB1K1NR b KQ - 2 10",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c7b6"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6509419,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "e2e3",
+          "e7e5",
+          "e3e4",
+          "a7a6",
+          "f1a6",
+          "b8a6",
+          "h2h3",
+          "c7c5",
+          "h3h4",
+          "g7g5",
+          "d1f3",
+          "d8c7",
+          "h4g5",
+          "d7d6",
+          "f3d3",
+          "e8d8",
+          "d3d6",
+          "c8d7",
+          "d6b6"
+        ]
+      }
+    },
+    {
+      "id": "F02-p07",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-07",
+      "fen": "1nbqkbnr/1p1ppp1p/8/2p3p1/3P4/6P1/rPP1PP1P/R1BQKBNR w KQk - 0 6",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "a1a2",
+          "c1g5",
+          "d4c5"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6539420,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "g2g3",
+          "c7c5",
+          "b1a3",
+          "g7g6",
+          "a3b5",
+          "g6g5",
+          "b5a7",
+          "a8a7",
+          "d2d4",
+          "a7a2"
+        ]
+      }
+    },
+    {
+      "id": "F02-p08",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-08",
+      "fen": "r1bn1bnr/pp2kppp/4p3/2p5/1QP5/N7/PP1KPPPP/R1B2B1R b - - 6 8",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c5b4"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6569421,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "g1h3",
+          "e7e6",
+          "h3f4",
+          "c7c5",
+          "f4e6",
+          "d7e6",
+          "c2c4",
+          "d8d2",
+          "e1d2",
+          "b8c6",
+          "b1a3",
+          "c6d8",
+          "d1a4",
+          "e8e7",
+          "a4b4"
+        ]
+      }
+    },
+    {
+      "id": "F02-p09",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-09",
+      "fen": "r3kb1r/pp2pp1p/n4p2/3n4/4Q3/7b/P2BP1PP/RN2KB1R w KQkq - 0 13",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e4d5",
+          "g2h3"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6599422,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "g1h3",
+          "b8a6",
+          "f2f4",
+          "c7c5",
+          "c2c4",
+          "d8b6",
+          "b2b4",
+          "c5b4",
+          "c1a3",
+          "b6d4",
+          "a3b4",
+          "d4d2",
+          "b4d2",
+          "g8f6",
+          "f4f5",
+          "d7d5",
+          "c4d5",
+          "f6d5",
+          "d1a4",
+          "c8d7",
+          "f5f6",
+          "g7f6",
+          "a4e4",
+          "d7h3"
+        ]
+      }
+    },
+    {
+      "id": "F02-p10",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-10",
+      "fen": "rnbqk1nr/1pp1bp1p/8/p2N4/3P4/8/PPP1PPPP/R2QKBNR b KQkq - 0 5",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d8d5"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6629423,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "d2d4",
+          "g7g5",
+          "c1g5",
+          "a7a5",
+          "g5e7",
+          "f8e7",
+          "b1c3",
+          "d7d5",
+          "c3d5"
+        ]
+      }
+    },
+    {
+      "id": "F02-p11",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-11",
+      "fen": "1rbqkbnr/1ppp4/3p2pp/p4nNQ/8/8/PPPP1PPP/1RB1KB1R w Kk - 0 10",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h5g6"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6659424,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "b1a3",
+          "b8c6",
+          "a1b1",
+          "a8b8",
+          "a3b5",
+          "a7a5",
+          "b5d6",
+          "e7d6",
+          "g1h3",
+          "c6e7",
+          "e2e4",
+          "h7h6",
+          "h3g5",
+          "f7f5",
+          "e4f5",
+          "e7f5",
+          "d1h5",
+          "g7g6"
+        ]
+      }
+    },
+    {
+      "id": "F02-p12",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-12",
+      "fen": "rnbqkb2/pppppp1p/7P/8/8/2N1P3/PPPP2rP/R1BQKBNR b KQq - 0 5",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "f8h6"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6689425,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "f2f4",
+          "g8h6",
+          "b1c3",
+          "g7g5",
+          "f4g5",
+          "h8g8",
+          "g5h6",
+          "g8g2",
+          "e2e3"
+        ]
+      }
+    },
+    {
+      "id": "F02-p13",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-13",
+      "fen": "rnbq2nr/pppkp1bp/5p2/3p3p/3PP3/P6P/1PP2PPR/RNB1KBN1 w Q - 1 7",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e4d5"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6719426,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "e2e4",
+          "f7f6",
+          "d1h5",
+          "g7g6",
+          "h2h3",
+          "f8g7",
+          "h1h2",
+          "g6h5",
+          "a2a3",
+          "d7d5",
+          "d2d4",
+          "e8d7"
+        ]
+      }
+    },
+    {
+      "id": "F02-p14",
+      "version": 1,
+      "skill": "F02",
+      "partition": "practice",
+      "family": "F02-root-14",
+      "fen": "r1b1kbnr/pppqpppp/3p4/1B6/3PP3/5N2/R1P2PPP/1NBQK2R b Kkq - 0 6",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d7b5"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6749427,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "d2d4",
+          "d7d6",
+          "b2b4",
+          "b8a6",
+          "g1f3",
+          "a6b4",
+          "e2e4",
+          "b4a2",
+          "f1b5",
+          "d8d7",
+          "a1a2"
+        ]
+      }
+    },
+    {
+      "id": "F02-t15",
+      "version": 1,
+      "skill": "F02",
+      "partition": "transfer",
+      "family": "F02-root-15",
+      "fen": "rnbqk1n1/pppp1pp1/8/4p3/4P3/2PP3r/P1P2PP1/R1B1KBNR w KQq - 0 7",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "g1h3",
+          "g2h3",
+          "h1h3"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6779428,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "e2e4",
+          "e7e5",
+          "d2d3",
+          "f8b4",
+          "b1c3",
+          "b4c3",
+          "b2c3",
+          "h7h5",
+          "d1h5",
+          "h8h5",
+          "h2h3",
+          "h5h3"
+        ]
+      }
+    },
+    {
+      "id": "F02-t16",
+      "version": 1,
+      "skill": "F02",
+      "partition": "transfer",
+      "family": "F02-root-16",
+      "fen": "rnb1kb1r/p2ppppp/B6n/8/1p6/4PNP1/P1PP1P1P/RNB1K2R b KQkq - 0 7",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "b8a6",
+          "c8a6"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6809429,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "b2b4",
+          "c7c5",
+          "e2e3",
+          "c5b4",
+          "d1f3",
+          "d8c7",
+          "f3b7",
+          "c7b7",
+          "g1f3",
+          "b7a6",
+          "g2g3",
+          "g8h6",
+          "f1a6"
+        ]
+      }
+    },
+    {
+      "id": "F02-t17",
+      "version": 1,
+      "skill": "F02",
+      "partition": "transfer",
+      "family": "F02-root-17",
+      "fen": "r1bqkb1r/1p1pp1Bp/p1p2p2/8/1n1P4/8/P1P1PPPP/RN1QKBNR w KQkq - 0 7",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "g7h8"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6839430,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "d2d3",
+          "a7a6",
+          "c1d2",
+          "f7f6",
+          "b2b4",
+          "b8c6",
+          "d3d4",
+          "g8h6",
+          "d2h6",
+          "c6b4",
+          "h6g7",
+          "c7c6"
+        ]
+      }
+    },
+    {
+      "id": "F02-t18",
+      "version": 1,
+      "skill": "F02",
+      "partition": "transfer",
+      "family": "F02-root-18",
+      "fen": "rnbqk2r/1ppp1ppQ/p4n2/4p3/8/2P5/PB1PPPPP/R3KBNR b KQkq - 0 6",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "f6h7",
+          "h8h7"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6869431,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "b1a3",
+          "e7e5",
+          "c2c3",
+          "f8a3",
+          "d1c2",
+          "a3b2",
+          "c1b2",
+          "g8f6",
+          "c2b1",
+          "a7a6",
+          "b1h7"
+        ]
+      }
+    },
+    {
+      "id": "F02-t19",
+      "version": 1,
+      "skill": "F02",
+      "partition": "transfer",
+      "family": "F02-root-19",
+      "fen": "1rbq2nr/2pp1kp1/np2pp2/7R/2PP4/5PP1/P2NP1P1/1R2KBN1 w - - 1 14",
+      "goal": {
+        "kind": "safe_capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h5h8"
+        ],
+        "prompt": "خذ قطعة خصم دون استرداد مباشر على مربع الأخذ.",
+        "hint": "ابحث عن قطع يمكن أخذها الآن.",
+        "hint2": "تخيل رد الخصم: هل يستطيع الأخذ على المربع نفسه؟",
+        "rationale": "الحل يقبل كل أخذ قانوني لا يسمح بأخذ القطعة الآخذة على مربعها فوراً؛ لا يثبت أن النقلة أفضل استراتيجياً أو آمنة من تهديدات أخرى."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 6899432,
+        "motif": "safe-immediate-capture",
+        "history": [
+          "f2f3",
+          "f7f6",
+          "d2d4",
+          "b7b6",
+          "c1e3",
+          "e7e6",
+          "d1d3",
+          "a7a6",
+          "d3a6",
+          "b8a6",
+          "b2b4",
+          "f8b4",
+          "b1d2",
+          "h7h5",
+          "e3f4",
+          "e8e7",
+          "f4d6",
+          "b4d6",
+          "c2c4",
+          "d6f4",
+          "a1b1",
+          "f4g3",
+          "h2g3",
+          "a8b8",
+          "h1h5",
+          "e7f7"
+        ]
+      }
+    },
+    {
+      "id": "F03-d01",
+      "version": 1,
+      "skill": "F03",
+      "partition": "diagnostic",
+      "family": "F03-root-01",
+      "fen": "rn3bn1/4pp1p/8/p5p1/P3P1P1/2Bk1P2/4R3/R1r2K2 w - - 0 23",
+      "goal": {
+        "kind": "escape",
+        "mode": "king"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "f1f2",
+          "f1g2"
+        ],
+        "prompt": "حرّك الملك للخروج من الكش.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7359417,
+        "motif": "escape-king",
+        "history": [
+          "g1f3",
+          "g7g6",
+          "b2b3",
+          "c7c5",
+          "f3d4",
+          "b7b5",
+          "d4b5",
+          "d7d5",
+          "b1c3",
+          "c8a6",
+          "b5d6",
+          "d8d6",
+          "c3d5",
+          "g6g5",
+          "d5c7",
+          "d6c7",
+          "e2e3",
+          "a6f1",
+          "e1f1",
+          "c7h2",
+          "h1h2",
+          "e8d7",
+          "g2g4",
+          "a7a5",
+          "c1b2",
+          "d7c6",
+          "d1e2",
+          "c5c4",
+          "b2h8",
+          "c4b3",
+          "e2b5",
+          "c6b5",
+          "a2a4",
+          "b5c6",
+          "f2f3",
+          "b3c2",
+          "h2e2",
+          "c6d5",
+          "e3e4",
+          "d5c4",
+          "d2d3",
+          "c4d3",
+          "h8c3",
+          "c2c1r"
+        ]
+      }
+    },
+    {
+      "id": "F03-d02",
+      "version": 1,
+      "skill": "F03",
+      "partition": "diagnostic",
+      "family": "F03-root-02",
+      "fen": "r3k1nb/p3pQ2/2p5/8/1n4p1/N2B4/5PPP/1K4NR b q - 0 19",
+      "goal": {
+        "kind": "escape",
+        "mode": "capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8f7"
+        ],
+        "prompt": "اخرج من الكش بواسطة الأخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7389418,
+        "motif": "escape-capture",
+        "history": [
+          "b1a3",
+          "h7h5",
+          "b2b3",
+          "d7d5",
+          "a1b1",
+          "g7g5",
+          "c1b2",
+          "f8h6",
+          "e2e4",
+          "d5e4",
+          "b2d4",
+          "c8e6",
+          "d4h8",
+          "c7c6",
+          "d2d3",
+          "e4d3",
+          "d1h5",
+          "e6b3",
+          "b1b2",
+          "b3a2",
+          "e1d1",
+          "d3c2",
+          "d1c2",
+          "d8d3",
+          "f1d3",
+          "h6g7",
+          "b2b7",
+          "a2b3",
+          "c2b3",
+          "b8a6",
+          "b3c2",
+          "g5g4",
+          "c2b1",
+          "g7h8",
+          "b7b4",
+          "a6b4",
+          "h5f7"
+        ]
+      }
+    },
+    {
+      "id": "F03-p03",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-03",
+      "fen": "rn2kbr1/p1p1p1p1/4q2p/3p1p2/1P5N/P5PP/b1PP4/2BNK2R w Kq - 4 17",
+      "goal": {
+        "kind": "escape",
+        "mode": "block"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d1e3"
+        ],
+        "prompt": "اخرج من الكش بحجب خط الهجوم دون أخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7419419,
+        "motif": "escape-block",
+        "history": [
+          "h2h3",
+          "b7b5",
+          "a2a3",
+          "g8f6",
+          "b2b4",
+          "c8a6",
+          "g2g3",
+          "h8g8",
+          "a1a2",
+          "d8c8",
+          "e2e4",
+          "f6e4",
+          "g1e2",
+          "e4g3",
+          "f2g3",
+          "f7f5",
+          "e2g1",
+          "h7h6",
+          "d1e2",
+          "d7d6",
+          "e2c4",
+          "b5c4",
+          "f1c4",
+          "a6c4",
+          "b1c3",
+          "d6d5",
+          "c3d1",
+          "c4a2",
+          "g1f3",
+          "c8a6",
+          "f3h4",
+          "a6e6"
+        ]
+      }
+    },
+    {
+      "id": "F03-p04",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-04",
+      "fen": "r2qk1nr/3pp1b1/1p4Q1/p6p/6pP/1P6/P1P1n3/1R1K1BN1 b - - 1 18",
+      "goal": {
+        "kind": "escape",
+        "mode": "any"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8f8"
+        ],
+        "prompt": "اخرج من الكش بأي نقلة قانونية.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7449420,
+        "motif": "escape-any",
+        "history": [
+          "b1a3",
+          "f7f5",
+          "a3c4",
+          "e8f7",
+          "d2d4",
+          "b8a6",
+          "c1d2",
+          "b7b6",
+          "a1c1",
+          "c8b7",
+          "d2c3",
+          "f7e8",
+          "c4b6",
+          "c7b6",
+          "g2g4",
+          "f5g4",
+          "f2f4",
+          "b7h1",
+          "d4d5",
+          "h7h5",
+          "h2h4",
+          "a6c7",
+          "c3g7",
+          "a7a5",
+          "b2b3",
+          "c7e6",
+          "c1b1",
+          "h1d5",
+          "d1d5",
+          "f8g7",
+          "e1d1",
+          "e6f4",
+          "d5e4",
+          "f4e2",
+          "e4g6"
+        ]
+      }
+    },
+    {
+      "id": "F03-p05",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-05",
+      "fen": "rnb1k1nr/ppp2ppp/3p4/4p3/8/2bP3N/PB1NPPPP/R2qKB1R w KQkq - 2 8",
+      "goal": {
+        "kind": "escape",
+        "mode": "king"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e1d1"
+        ],
+        "prompt": "حرّك الملك للخروج من الكش.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7479421,
+        "motif": "escape-king",
+        "history": [
+          "b2b4",
+          "e7e5",
+          "g1h3",
+          "f8b4",
+          "c2c3",
+          "d7d6",
+          "d1a4",
+          "d8d7",
+          "c1b2",
+          "d7a4",
+          "d2d3",
+          "b4c3",
+          "b1d2",
+          "a4d1"
+        ]
+      }
+    },
+    {
+      "id": "F03-p06",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-06",
+      "fen": "r1bqkb2/pppBppp1/2n2n2/8/1P5P/8/P1rPPP2/RNBQK1NR b KQq - 0 7",
+      "goal": {
+        "kind": "escape",
+        "mode": "capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c8d7",
+          "d8d7",
+          "e8d7",
+          "f6d7"
+        ],
+        "prompt": "اخرج من الكش بواسطة الأخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7509422,
+        "motif": "escape-capture",
+        "history": [
+          "g2g4",
+          "g8f6",
+          "h2h3",
+          "h7h5",
+          "g4h5",
+          "h8h5",
+          "h3h4",
+          "h5c5",
+          "f1h3",
+          "c5c2",
+          "b2b4",
+          "b8c6",
+          "h3d7"
+        ]
+      }
+    },
+    {
+      "id": "F03-p07",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-07",
+      "fen": "rnb3nr/1p1k1Ppp/2p5/3p4/p7/5PqN/PPPBP2P/R3KB1R w KQ - 0 12",
+      "goal": {
+        "kind": "escape",
+        "mode": "block"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h3f2"
+        ],
+        "prompt": "اخرج من الكش بحجب خط الهجوم دون أخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7539423,
+        "motif": "escape-block",
+        "history": [
+          "g1h3",
+          "c7c6",
+          "b1a3",
+          "d8c7",
+          "d2d3",
+          "e7e5",
+          "d3d4",
+          "d7d5",
+          "d4e5",
+          "a7a5",
+          "d1d2",
+          "f8a3",
+          "e5e6",
+          "a3b4",
+          "g2g3",
+          "a5a4",
+          "e6f7",
+          "e8d7",
+          "f2f3",
+          "b4d2",
+          "c1d2",
+          "c7g3"
+        ]
+      }
+    },
+    {
+      "id": "F03-p08",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-08",
+      "fen": "r1bqkb1r/ppp1pQ1p/2np1np1/8/8/P3P1P1/1PPP1P1P/RNB1K1NR b KQkq - 1 8",
+      "goal": {
+        "kind": "escape",
+        "mode": "any"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8d7",
+          "e8f7"
+        ],
+        "prompt": "اخرج من الكش بأي نقلة قانونية.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7569424,
+        "motif": "escape-any",
+        "history": [
+          "a2a3",
+          "b8a6",
+          "e2e3",
+          "d7d6",
+          "d1g4",
+          "a6b8",
+          "g2g3",
+          "g8f6",
+          "g4c4",
+          "b8c6",
+          "f1d3",
+          "g7g6",
+          "d3g6",
+          "f7g6",
+          "c4f7"
+        ]
+      }
+    },
+    {
+      "id": "F03-p09",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-09",
+      "fen": "2b1kbnr/1p1pp2Q/6p1/r1p5/p7/4P1P1/PPnP1P1P/RNB1K1NR w KQk - 1 13",
+      "goal": {
+        "kind": "escape",
+        "mode": "king"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e1d1",
+          "e1e2",
+          "e1f1"
+        ],
+        "prompt": "حرّك الملك للخروج من الكش.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7599425,
+        "motif": "escape-king",
+        "history": [
+          "e2e3",
+          "c7c5",
+          "g1h3",
+          "d8b6",
+          "f1d3",
+          "b6b3",
+          "b1a3",
+          "g7g6",
+          "c2b3",
+          "h7h5",
+          "d3g6",
+          "f7g6",
+          "d1h5",
+          "a7a5",
+          "a3b1",
+          "a5a4",
+          "h5h7",
+          "a8a5",
+          "h3g1",
+          "b8c6",
+          "b3b4",
+          "c6b4",
+          "g2g3",
+          "b4c2"
+        ]
+      }
+    },
+    {
+      "id": "F03-p10",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-10",
+      "fen": "rnbqk1nr/pppB2pp/5p2/8/P2Pp3/R5P1/1PP1PP1P/1NBQK1NR b Kkq - 0 6",
+      "goal": {
+        "kind": "escape",
+        "mode": "capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "b8d7",
+          "c8d7",
+          "d8d7",
+          "e8d7"
+        ],
+        "prompt": "اخرج من الكش بواسطة الأخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7629426,
+        "motif": "escape-capture",
+        "history": [
+          "d2d4",
+          "e7e6",
+          "a2a4",
+          "e6e5",
+          "g2g3",
+          "e5e4",
+          "f1h3",
+          "f8a3",
+          "a1a3",
+          "f7f6",
+          "h3d7"
+        ]
+      }
+    },
+    {
+      "id": "F03-p11",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-11",
+      "fen": "rnb5/p2k1p2/2p3pR/1pPp4/5q2/RP4P1/1B2PK2/1N1Q2N1 w - - 2 16",
+      "goal": {
+        "kind": "escape",
+        "mode": "block"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "g1f3"
+        ],
+        "prompt": "اخرج من الكش بحجب خط الهجوم دون أخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7659427,
+        "motif": "escape-block",
+        "history": [
+          "f2f4",
+          "g7g6",
+          "a2a3",
+          "e7e5",
+          "c2c4",
+          "d8h4",
+          "g2g3",
+          "f8a3",
+          "c4c5",
+          "c7c6",
+          "b2b3",
+          "h4d8",
+          "a1a3",
+          "e5f4",
+          "c1b2",
+          "f4g3",
+          "h2g3",
+          "d7d5",
+          "h1h7",
+          "b7b5",
+          "f1h3",
+          "d8g5",
+          "h3d7",
+          "e8d7",
+          "h7h8",
+          "g8h6",
+          "h8h6",
+          "g5d2",
+          "e1f2",
+          "d2f4"
+        ]
+      }
+    },
+    {
+      "id": "F03-p12",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-12",
+      "fen": "2bqk1nr/rppppp1p/p1nN2pB/4b3/P7/3P2PN/2P1PP1P/R2QKB1R b KQk - 3 9",
+      "goal": {
+        "kind": "escape",
+        "mode": "any"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c7d6",
+          "e5d6",
+          "e7d6"
+        ],
+        "prompt": "اخرج من الكش بأي نقلة قانونية.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7689428,
+        "motif": "escape-any",
+        "history": [
+          "g1h3",
+          "g7g6",
+          "g2g3",
+          "b8c6",
+          "a2a4",
+          "f8g7",
+          "d2d3",
+          "a7a6",
+          "b1a3",
+          "a8a7",
+          "a3c4",
+          "g7c3",
+          "c1d2",
+          "c3b2",
+          "d2h6",
+          "b2e5",
+          "c4d6"
+        ]
+      }
+    },
+    {
+      "id": "F03-p13",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-13",
+      "fen": "1r2kb1r/1p1bnp1p/2p5/q1P4B/p1P1P3/6P1/PP3P1P/RN2K1NR w KQk - 3 11",
+      "goal": {
+        "kind": "escape",
+        "mode": "king"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e1d1",
+          "e1e2",
+          "e1f1"
+        ],
+        "prompt": "حرّك الملك للخروج من الكش.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7719429,
+        "motif": "escape-king",
+        "history": [
+          "d2d4",
+          "a7a5",
+          "e2e4",
+          "b8a6",
+          "g2g3",
+          "g7g5",
+          "c1g5",
+          "a6c5",
+          "g5e7",
+          "g8e7",
+          "d4c5",
+          "a5a4",
+          "d1d7",
+          "c8d7",
+          "f1e2",
+          "c7c6",
+          "c2c4",
+          "a8b8",
+          "e2h5",
+          "d8a5"
+        ]
+      }
+    },
+    {
+      "id": "F03-p14",
+      "version": 1,
+      "skill": "F03",
+      "partition": "practice",
+      "family": "F03-root-14",
+      "fen": "1n3k1r/4B2p/8/1p1bp1p1/7P/2PP2K1/4PPPR/Q4BN1 b - - 0 20",
+      "goal": {
+        "kind": "escape",
+        "mode": "capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "f8e7"
+        ],
+        "prompt": "اخرج من الكش بواسطة الأخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7749430,
+        "motif": "escape-capture",
+        "history": [
+          "h2h3",
+          "c7c6",
+          "d2d3",
+          "d8a5",
+          "b1c3",
+          "a5a2",
+          "c3a2",
+          "b7b5",
+          "a2b4",
+          "f7f5",
+          "b4c6",
+          "d7c6",
+          "a1a7",
+          "a8a7",
+          "h3h4",
+          "e7e6",
+          "e1d2",
+          "f8b4",
+          "c2c3",
+          "b4c3",
+          "d2e3",
+          "c6c5",
+          "b2c3",
+          "f5f4",
+          "e3f4",
+          "a7a3",
+          "c1a3",
+          "e6e5",
+          "f4f3",
+          "e8f8",
+          "h1h2",
+          "g7g5",
+          "d1a1",
+          "c8b7",
+          "f3g3",
+          "b7d5",
+          "a3c5",
+          "g8e7",
+          "c5e7"
+        ]
+      }
+    },
+    {
+      "id": "F03-t15",
+      "version": 1,
+      "skill": "F03",
+      "partition": "transfer",
+      "family": "F03-root-15",
+      "fen": "rnb1qkn1/pppp2p1/6p1/6N1/1P6/B7/P1PP1PP1/R3KBb1 w Q - 0 13",
+      "goal": {
+        "kind": "escape",
+        "mode": "block"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "f1e2",
+          "g5e4",
+          "g5e6"
+        ],
+        "prompt": "اخرج من الكش بحجب خط الهجوم دون أخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7779431,
+        "motif": "escape-block",
+        "history": [
+          "g1f3",
+          "e7e5",
+          "f3e5",
+          "f7f6",
+          "e5g6",
+          "h7g6",
+          "b2b4",
+          "h8h2",
+          "c1a3",
+          "f8d6",
+          "h1h2",
+          "d6f4",
+          "e2e4",
+          "f4h2",
+          "b1c3",
+          "f6f5",
+          "d1e2",
+          "f5e4",
+          "c3e4",
+          "h2g1",
+          "e4g5",
+          "e8f8",
+          "e2e8",
+          "d8e8"
+        ]
+      }
+    },
+    {
+      "id": "F03-t16",
+      "version": 1,
+      "skill": "F03",
+      "partition": "transfer",
+      "family": "F03-root-16",
+      "fen": "1n2k3/2N5/4p1P1/1P6/1P1b2P1/8/2K4P/8 b - - 5 31",
+      "goal": {
+        "kind": "escape",
+        "mode": "any"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8d7",
+          "e8d8",
+          "e8e7",
+          "e8f8"
+        ],
+        "prompt": "اخرج من الكش بأي نقلة قانونية.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7809432,
+        "motif": "escape-any",
+        "history": [
+          "d2d3",
+          "h7h6",
+          "c1h6",
+          "h8h6",
+          "g1h3",
+          "h6h3",
+          "g2h3",
+          "g8f6",
+          "d1c1",
+          "b7b5",
+          "b2b4",
+          "f6g4",
+          "a2a4",
+          "c7c5",
+          "h3g4",
+          "c5c4",
+          "a4b5",
+          "g7g6",
+          "a1a7",
+          "c4d3",
+          "a7b7",
+          "c8b7",
+          "e2e3",
+          "b7h1",
+          "f1d3",
+          "a8a7",
+          "d3g6",
+          "f7g6",
+          "e1d1",
+          "h1d5",
+          "c2c4",
+          "a7a8",
+          "c4d5",
+          "d8c7",
+          "f2f4",
+          "c7c2",
+          "c1c2",
+          "b8a6",
+          "c2a2",
+          "f8h6",
+          "a2a3",
+          "a6b8",
+          "f4f5",
+          "h6e3",
+          "a3a2",
+          "a8a2",
+          "f5g6",
+          "a2d2",
+          "d1c1",
+          "e3g5",
+          "b1c3",
+          "d2d1",
+          "c1d1",
+          "e7e6",
+          "d5e6",
+          "d7e6",
+          "d1c2",
+          "g5f6",
+          "c3d5",
+          "f6d4",
+          "d5c7"
+        ]
+      }
+    },
+    {
+      "id": "F03-t17",
+      "version": 1,
+      "skill": "F03",
+      "partition": "transfer",
+      "family": "F03-root-17",
+      "fen": "3q1bQ1/1p2pp2/n1kp4/1p3bP1/2r5/P1KPP2P/2P3P1/R1B2BNR w - - 1 19",
+      "goal": {
+        "kind": "escape",
+        "mode": "king"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c3b2",
+          "c3b3",
+          "c3d2"
+        ],
+        "prompt": "حرّك الملك للخروج من الكش.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7839433,
+        "motif": "escape-king",
+        "history": [
+          "f2f3",
+          "g7g6",
+          "d2d3",
+          "b8c6",
+          "e2e3",
+          "g6g5",
+          "h2h3",
+          "a7a6",
+          "a2a3",
+          "h7h5",
+          "b1d2",
+          "d7d6",
+          "d2e4",
+          "f8h6",
+          "e4d6",
+          "c7d6",
+          "d1e2",
+          "e8d7",
+          "b2b4",
+          "h6f8",
+          "e1d2",
+          "c6b8",
+          "f3f4",
+          "d7c6",
+          "b4b5",
+          "a6b5",
+          "f4g5",
+          "a8a7",
+          "d2c3",
+          "c8f5",
+          "e2h5",
+          "a7a4",
+          "h5h8",
+          "b8a6",
+          "h8g8",
+          "a4c4"
+        ]
+      }
+    },
+    {
+      "id": "F03-t18",
+      "version": 1,
+      "skill": "F03",
+      "partition": "transfer",
+      "family": "F03-root-18",
+      "fen": "8/1ppBk3/3P3p/6p1/8/1P2K3/3P1R2/1N1b2N1 b - - 0 24",
+      "goal": {
+        "kind": "escape",
+        "mode": "capture"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c7d6",
+          "e7d6",
+          "e7d7"
+        ],
+        "prompt": "اخرج من الكش بواسطة الأخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7869434,
+        "motif": "escape-capture",
+        "history": [
+          "g2g4",
+          "f7f6",
+          "h2h4",
+          "a7a5",
+          "a2a3",
+          "g7g6",
+          "b2b3",
+          "e7e6",
+          "c2c4",
+          "f8a3",
+          "c1b2",
+          "a3d6",
+          "a1a5",
+          "d6e7",
+          "f1h3",
+          "b8a6",
+          "a5a6",
+          "e6e5",
+          "b2e5",
+          "a8a6",
+          "e5f6",
+          "a6e6",
+          "f6h8",
+          "e7h4",
+          "h8g7",
+          "g8f6",
+          "e1f1",
+          "h4f2",
+          "f1f2",
+          "d7d5",
+          "c4d5",
+          "e6e3",
+          "g7f6",
+          "g6g5",
+          "f6d8",
+          "h7h6",
+          "f2e3",
+          "e8f7",
+          "d8e7",
+          "f7e7",
+          "h1h2",
+          "c8g4",
+          "h2f2",
+          "g4e2",
+          "h3d7",
+          "e2d1",
+          "d5d6"
+        ]
+      }
+    },
+    {
+      "id": "F03-t19",
+      "version": 1,
+      "skill": "F03",
+      "partition": "transfer",
+      "family": "F03-root-19",
+      "fen": "4k1nr/6p1/1q1p1n1p/1p1r4/4P3/P4N2/2PP1KPP/RN1Q3R w k - 3 17",
+      "goal": {
+        "kind": "escape",
+        "mode": "block"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d2d4",
+          "f3d4"
+        ],
+        "prompt": "اخرج من الكش بحجب خط الهجوم دون أخذ.",
+        "hint": "حدد القطعة التي تهدد الملك.",
+        "hint2": "افحص هروب الملك أو أخذ المهاجم أو حجب الخط حسب المطلوب.",
+        "rationale": "الرد المقبول قانوني ويحقق نوع الدفاع المطلوب؛ الحركة التي تترك الملك تحت الكش مرفوضة."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "seeded-legal-game",
+        "seed": 7899435,
+        "motif": "escape-block",
+        "history": [
+          "e2e4",
+          "b7b5",
+          "f1b5",
+          "c8a6",
+          "b5d7",
+          "b8d7",
+          "b2b4",
+          "a8c8",
+          "f2f4",
+          "a6f1",
+          "e1f1",
+          "a7a6",
+          "f1f2",
+          "e7e5",
+          "f4e5",
+          "f7f6",
+          "f2e2",
+          "h7h6",
+          "e5f6",
+          "d7f6",
+          "b4b5",
+          "f8d6",
+          "c1a3",
+          "a6b5",
+          "a3d6",
+          "c7d6",
+          "e2f2",
+          "c8c5",
+          "a2a3",
+          "c5d5",
+          "g1f3",
+          "d8b6"
+        ]
+      }
+    },
+    {
+      "id": "F04-d01",
+      "version": 1,
+      "skill": "F04",
+      "partition": "diagnostic",
+      "family": "F04-root-01",
+      "fen": "1k6/8/8/8/8/8/P7/4K2R w K - 0 1",
+      "goal": {
+        "kind": "castle_move",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e1g1"
+        ],
+        "prompt": "نفذ التبييت القصير بتحريك الملك.",
+        "hint": "التبييت يبدأ بحركة الملك مربعين.",
+        "hint2": "اختر الملك ثم مربع وصوله، وسينقل الرخ وفق القاعدة.",
+        "rationale": "التبييت هنا قانوني، والملك يتحرك مربعين والرخ ينتقل إلى المربع المقابل."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8359420,
+        "motif": "castle-short-open"
+      }
+    },
+    {
+      "id": "F04-d02",
+      "version": 1,
+      "skill": "F04",
+      "partition": "diagnostic",
+      "family": "F04-root-02",
+      "fen": "r3k3/8/7p/4R3/8/8/8/6K1 b q - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "long"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت الطويل قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: الملك في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8389421,
+        "motif": "castle-long-checked_rook"
+      }
+    },
+    {
+      "id": "F04-p03",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-03",
+      "fen": "1k6/8/8/8/8/7P/8/4KN1R w K - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت القصير قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: توجد قطعة في المسار."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8419422,
+        "motif": "castle-short-blocked_near"
+      }
+    },
+    {
+      "id": "F04-p04",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-04",
+      "fen": "r3k3/8/7p/8/8/8/8/6K1 b q - 0 1",
+      "goal": {
+        "kind": "castle_move",
+        "wing": "long"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8c8"
+        ],
+        "prompt": "نفذ التبييت الطويل بتحريك الملك.",
+        "hint": "التبييت يبدأ بحركة الملك مربعين.",
+        "hint2": "اختر الملك ثم مربع وصوله، وسينقل الرخ وفق القاعدة.",
+        "rationale": "التبييت هنا قانوني، والملك يتحرك مربعين والرخ ينتقل إلى المربع المقابل."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8449423,
+        "motif": "castle-long-open"
+      }
+    },
+    {
+      "id": "F04-p05",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-05",
+      "fen": "1k6/8/8/8/8/7P/8/4K2R w - - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت القصير قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: حق التبييت غير محفوظ."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8479425,
+        "motif": "castle-short-no_right"
+      }
+    },
+    {
+      "id": "F04-p06",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-06",
+      "fen": "r3k3/4B3/2p5/8/8/8/8/6K1 b q - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "long"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت الطويل قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: مربع العبور مهدد."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8509425,
+        "motif": "castle-long-through_bishop"
+      }
+    },
+    {
+      "id": "F04-p07",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-07",
+      "fen": "1k6/8/8/8/7r/7P/8/4K2R w K - 0 1",
+      "goal": {
+        "kind": "castle_move",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e1g1"
+        ],
+        "prompt": "نفذ التبييت القصير بتحريك الملك.",
+        "hint": "التبييت يبدأ بحركة الملك مربعين.",
+        "hint2": "اختر الملك ثم مربع وصوله، وسينقل الرخ وفق القاعدة.",
+        "rationale": "التبييت هنا قانوني، والملك يتحرك مربعين والرخ ينتقل إلى المربع المقابل."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8539426,
+        "motif": "castle-short-rook_attacked"
+      }
+    },
+    {
+      "id": "F04-p08",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-08",
+      "fen": "rb2k3/8/7p/8/8/8/8/6K1 b q - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "long"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت الطويل قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: توجد قطعة في المسار."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8569427,
+        "motif": "castle-long-blocked_far"
+      }
+    },
+    {
+      "id": "F04-p09",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-09",
+      "fen": "1k6/8/8/8/8/7n/6P1/4K2R w K - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت القصير قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: مربع الوصول مهدد."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8599428,
+        "motif": "castle-short-dest_knight"
+      }
+    },
+    {
+      "id": "F04-p10",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-10",
+      "fen": "r3k3/8/5p2/1R6/8/8/8/6K1 b q - 0 1",
+      "goal": {
+        "kind": "castle_move",
+        "wing": "long"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8c8"
+        ],
+        "prompt": "نفذ التبييت الطويل بتحريك الملك.",
+        "hint": "التبييت يبدأ بحركة الملك مربعين.",
+        "hint2": "اختر الملك ثم مربع وصوله، وسينقل الرخ وفق القاعدة.",
+        "rationale": "التبييت هنا قانوني، والملك يتحرك مربعين والرخ ينتقل إلى المربع المقابل."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8629429,
+        "motif": "castle-long-irrelevant_attack"
+      }
+    },
+    {
+      "id": "F04-p11",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-11",
+      "fen": "1k6/8/8/8/5r2/2P5/8/4K2R w K - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت القصير قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: مربع العبور مهدد."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8659430,
+        "motif": "castle-short-through_rook"
+      }
+    },
+    {
+      "id": "F04-p12",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-12",
+      "fen": "r3k3/1B6/2p5/8/8/8/8/6K1 b q - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "long"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت الطويل قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: مربع الوصول مهدد."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8689431,
+        "motif": "castle-long-dest_bishop"
+      }
+    },
+    {
+      "id": "F04-p13",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-13",
+      "fen": "1k6/8/8/8/6r1/8/P7/4K2R w K - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت القصير قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: مربع الوصول مهدد."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8719432,
+        "motif": "castle-short-dest_rook"
+      }
+    },
+    {
+      "id": "F04-p14",
+      "version": 1,
+      "skill": "F04",
+      "partition": "practice",
+      "family": "F04-root-14",
+      "fen": "r3k3/6p1/8/8/8/8/8/6K1 b - - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "long"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت الطويل قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: حق التبييت غير محفوظ."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8749433,
+        "motif": "castle-long-no_right"
+      }
+    },
+    {
+      "id": "F04-t15",
+      "version": 1,
+      "skill": "F04",
+      "partition": "transfer",
+      "family": "F04-root-15",
+      "fen": "1k6/8/8/8/3r4/8/6P1/4K2R w K - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "yes"
+        ],
+        "prompt": "هل التبييت القصير قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "حق التبييت محفوظ والمسار المطلوب صالح والملك لا يبدأ أو يعبر أو ينتهي في كش."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8779434,
+        "motif": "castle-short-irrelevant_attack"
+      }
+    },
+    {
+      "id": "F04-t16",
+      "version": 1,
+      "skill": "F04",
+      "partition": "transfer",
+      "family": "F04-root-16",
+      "fen": "r3k3/8/5p2/R7/8/8/8/6K1 b q - 0 1",
+      "goal": {
+        "kind": "castle_move",
+        "wing": "long"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8c8"
+        ],
+        "prompt": "نفذ التبييت الطويل بتحريك الملك.",
+        "hint": "التبييت يبدأ بحركة الملك مربعين.",
+        "hint2": "اختر الملك ثم مربع وصوله، وسينقل الرخ وفق القاعدة.",
+        "rationale": "التبييت هنا قانوني، والملك يتحرك مربعين والرخ ينتقل إلى المربع المقابل."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8809435,
+        "motif": "castle-long-rook_attacked"
+      }
+    },
+    {
+      "id": "F04-t17",
+      "version": 1,
+      "skill": "F04",
+      "partition": "transfer",
+      "family": "F04-root-17",
+      "fen": "1k6/8/8/8/8/5P2/7n/4K2R w K - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت القصير قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: مربع العبور مهدد."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8839436,
+        "motif": "castle-short-through_knight"
+      }
+    },
+    {
+      "id": "F04-t18",
+      "version": 1,
+      "skill": "F04",
+      "partition": "transfer",
+      "family": "F04-root-18",
+      "fen": "r3k3/8/1p6/3R4/8/8/8/6K1 b q - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "long"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت الطويل قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: مربع العبور مهدد."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8869437,
+        "motif": "castle-long-through_rook"
+      }
+    },
+    {
+      "id": "F04-t19",
+      "version": 1,
+      "skill": "F04",
+      "partition": "transfer",
+      "family": "F04-root-19",
+      "fen": "1k6/8/8/8/8/7P/7b/4K2R w K - 0 1",
+      "goal": {
+        "kind": "castle",
+        "wing": "short"
+      },
+      "proof": {
+        "mode": "choice",
+        "choices": [
+          {
+            "value": "yes",
+            "label": "نعم، قانوني"
+          },
+          {
+            "value": "no",
+            "label": "لا، غير قانوني"
+          }
+        ],
+        "answers": [
+          "no"
+        ],
+        "prompt": "هل التبييت القصير قانوني الآن للطرف صاحب الدور؟",
+        "hint": "التبييت يحتاج حقاً محفوظاً ومساراً خالياً.",
+        "hint2": "افحص كش الملك والمربع الذي يعبره والمربع الذي يصل إليه.",
+        "rationale": "التبييت غير قانوني هنا: مربع الوصول مهدد."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 8899438,
+        "motif": "castle-short-dest_bishop"
+      }
+    },
+    {
+      "id": "F05-d01",
+      "version": 1,
+      "skill": "F05",
+      "partition": "diagnostic",
+      "family": "F05-root-01",
+      "fen": "2rn3k/2P5/8/8/4B3/8/7K/8 w - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "q"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c7d8q"
+        ],
+        "prompt": "رقِّ بيدقاً إلى وزير.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا وزير."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9359425,
+        "motif": "promotion-q-capture-0"
+      }
+    },
+    {
+      "id": "F05-d02",
+      "version": 1,
+      "skill": "F05",
+      "partition": "diagnostic",
+      "family": "F05-root-02",
+      "fen": "k7/8/2N5/8/2Pp4/8/8/7K b - c3 0 1",
+      "goal": {
+        "kind": "ep"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d4c3"
+        ],
+        "prompt": "نفذ الأخذ بالتجاوز (En passant).",
+        "hint": "راجع مربع فرصة الأخذ بالتجاوز المبين تحت الرقعة.",
+        "hint2": "البيدق يأخذ قطرياً إلى مربع فارغ، ويزال بيدق الخصم الذي تحرك خطوتين.",
+        "rationale": "الأخذ بالتجاوز فرصة فورية قانونية فقط بعد حركة البيدق خطوتين، بشرط عدم كشف الملك."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9389424,
+        "motif": "ep-1"
+      }
+    },
+    {
+      "id": "F05-p03",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-03",
+      "fen": "8/k3P3/8/K7/5r2/8/8/8 w - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "r"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e7e8r"
+        ],
+        "prompt": "رقِّ بيدقاً إلى رخ.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا رخ."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9419425,
+        "motif": "promotion-r-advance-2"
+      }
+    },
+    {
+      "id": "F05-p04",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-04",
+      "fen": "8/k7/8/5n2/8/8/7p/K7 b - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "b"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h2h1b"
+        ],
+        "prompt": "رقِّ بيدقاً إلى فيل.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا فيل."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9449426,
+        "motif": "promotion-b-advance-3"
+      }
+    },
+    {
+      "id": "F05-p05",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-05",
+      "fen": "7k/8/8/4Pp2/8/8/3R4/K7 w - f6 0 1",
+      "goal": {
+        "kind": "ep"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e5f6"
+        ],
+        "prompt": "نفذ الأخذ بالتجاوز (En passant).",
+        "hint": "راجع مربع فرصة الأخذ بالتجاوز المبين تحت الرقعة.",
+        "hint2": "البيدق يأخذ قطرياً إلى مربع فارغ، ويزال بيدق الخصم الذي تحرك خطوتين.",
+        "rationale": "الأخذ بالتجاوز فرصة فورية قانونية فقط بعد حركة البيدق خطوتين، بشرط عدم كشف الملك."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9479427,
+        "motif": "ep-4"
+      }
+    },
+    {
+      "id": "F05-p06",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-06",
+      "fen": "8/8/8/4P3/k7/8/K6p/8 b - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "n"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h2h1n"
+        ],
+        "prompt": "رقِّ بيدقاً إلى حصان.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا حصان."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9509428,
+        "motif": "promotion-n-advance-5"
+      }
+    },
+    {
+      "id": "F05-p07",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-07",
+      "fen": "7k/3P4/8/8/8/7K/5R2/8 w - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "r"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d7d8r"
+        ],
+        "prompt": "رقِّ بيدقاً إلى رخ.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا رخ."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9539429,
+        "motif": "promotion-r-advance-6"
+      }
+    },
+    {
+      "id": "F05-p08",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-08",
+      "fen": "k7/8/8/8/2Pp4/8/5P2/7K b - c3 0 1",
+      "goal": {
+        "kind": "ep"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d4c3"
+        ],
+        "prompt": "نفذ الأخذ بالتجاوز (En passant).",
+        "hint": "راجع مربع فرصة الأخذ بالتجاوز المبين تحت الرقعة.",
+        "hint2": "البيدق يأخذ قطرياً إلى مربع فارغ، ويزال بيدق الخصم الذي تحرك خطوتين.",
+        "rationale": "الأخذ بالتجاوز فرصة فورية قانونية فقط بعد حركة البيدق خطوتين، بشرط عدم كشف الملك."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9569430,
+        "motif": "ep-7"
+      }
+    },
+    {
+      "id": "F05-p09",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-09",
+      "fen": "2rn3k/2P5/8/8/7n/7K/8/8 w - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "q"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c7d8q"
+        ],
+        "prompt": "رقِّ بيدقاً إلى وزير.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا وزير."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9599431,
+        "motif": "promotion-q-capture-8"
+      }
+    },
+    {
+      "id": "F05-p10",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-10",
+      "fen": "8/k7/5R2/8/8/8/K6p/8 b - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "n"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h2h1n"
+        ],
+        "prompt": "رقِّ بيدقاً إلى حصان.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا حصان."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9629433,
+        "motif": "promotion-n-advance-9"
+      }
+    },
+    {
+      "id": "F05-p11",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-11",
+      "fen": "7k/8/8/1Pp5/8/8/6B1/K7 w - c6 0 1",
+      "goal": {
+        "kind": "ep"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "b5c6"
+        ],
+        "prompt": "نفذ الأخذ بالتجاوز (En passant).",
+        "hint": "راجع مربع فرصة الأخذ بالتجاوز المبين تحت الرقعة.",
+        "hint2": "البيدق يأخذ قطرياً إلى مربع فارغ، ويزال بيدق الخصم الذي تحرك خطوتين.",
+        "rationale": "الأخذ بالتجاوز فرصة فورية قانونية فقط بعد حركة البيدق خطوتين، بشرط عدم كشف الملك."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9659433,
+        "motif": "ep-10"
+      }
+    },
+    {
+      "id": "F05-p12",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-12",
+      "fen": "8/k7/2p5/8/8/8/K5p1/8 b - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "b"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "g2g1b"
+        ],
+        "prompt": "رقِّ بيدقاً إلى فيل.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا فيل."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9689434,
+        "motif": "promotion-b-advance-11"
+      }
+    },
+    {
+      "id": "F05-p13",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-13",
+      "fen": "1rn5/1P5k/8/8/p7/7K/8/8 w - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "q"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "b7c8q"
+        ],
+        "prompt": "رقِّ بيدقاً إلى وزير.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا وزير."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9719435,
+        "motif": "promotion-q-capture-12"
+      }
+    },
+    {
+      "id": "F05-p14",
+      "version": 1,
+      "skill": "F05",
+      "partition": "practice",
+      "family": "F05-root-14",
+      "fen": "k7/8/2N5/8/5Pp1/8/8/7K b - f3 0 1",
+      "goal": {
+        "kind": "ep"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "g4f3"
+        ],
+        "prompt": "نفذ الأخذ بالتجاوز (En passant).",
+        "hint": "راجع مربع فرصة الأخذ بالتجاوز المبين تحت الرقعة.",
+        "hint2": "البيدق يأخذ قطرياً إلى مربع فارغ، ويزال بيدق الخصم الذي تحرك خطوتين.",
+        "rationale": "الأخذ بالتجاوز فرصة فورية قانونية فقط بعد حركة البيدق خطوتين، بشرط عدم كشف الملك."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9749436,
+        "motif": "ep-13"
+      }
+    },
+    {
+      "id": "F05-t15",
+      "version": 1,
+      "skill": "F05",
+      "partition": "transfer",
+      "family": "F05-root-15",
+      "fen": "8/1P5k/8/8/8/7K/6B1/8 w - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "r"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "b7b8r"
+        ],
+        "prompt": "رقِّ بيدقاً إلى رخ.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا رخ."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9779437,
+        "motif": "promotion-r-advance-14"
+      }
+    },
+    {
+      "id": "F05-t16",
+      "version": 1,
+      "skill": "F05",
+      "partition": "transfer",
+      "family": "F05-root-16",
+      "fen": "8/k1N5/8/8/8/8/K4p2/8 b - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "b"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "f2f1b"
+        ],
+        "prompt": "رقِّ بيدقاً إلى فيل.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا فيل."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9809438,
+        "motif": "promotion-b-advance-15"
+      }
+    },
+    {
+      "id": "F05-t17",
+      "version": 1,
+      "skill": "F05",
+      "partition": "transfer",
+      "family": "F05-root-17",
+      "fen": "7k/8/8/1Pp5/8/8/3R4/K7 w - c6 0 1",
+      "goal": {
+        "kind": "ep"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "b5c6"
+        ],
+        "prompt": "نفذ الأخذ بالتجاوز (En passant).",
+        "hint": "راجع مربع فرصة الأخذ بالتجاوز المبين تحت الرقعة.",
+        "hint2": "البيدق يأخذ قطرياً إلى مربع فارغ، ويزال بيدق الخصم الذي تحرك خطوتين.",
+        "rationale": "الأخذ بالتجاوز فرصة فورية قانونية فقط بعد حركة البيدق خطوتين، بشرط عدم كشف الملك."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9839439,
+        "motif": "ep-16"
+      }
+    },
+    {
+      "id": "F05-t18",
+      "version": 1,
+      "skill": "F05",
+      "partition": "transfer",
+      "family": "F05-root-18",
+      "fen": "8/8/7k/8/1n6/8/3p3K/8 b - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "n"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d2d1n"
+        ],
+        "prompt": "رقِّ بيدقاً إلى حصان.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا حصان."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9869440,
+        "motif": "promotion-n-advance-17"
+      }
+    },
+    {
+      "id": "F05-t19",
+      "version": 1,
+      "skill": "F05",
+      "partition": "transfer",
+      "family": "F05-root-19",
+      "fen": "7k/1P6/8/1P6/8/8/7K/8 w - - 0 1",
+      "goal": {
+        "kind": "promotion",
+        "piece": "r"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "b7b8r"
+        ],
+        "prompt": "رقِّ بيدقاً إلى رخ.",
+        "hint": "ابحث عن بيدق على الصف قبل الأخير.",
+        "hint2": "بعد نقلة البيدق اختر نوع القطعة المطلوب، لا الوزير تلقائياً.",
+        "rationale": "عند وصول البيدق للصف الأخير يجب اختيار قطعة من وزير أو رخ أو فيل أو حصان؛ المطلوب هنا رخ."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 9899441,
+        "motif": "promotion-r-advance-18"
+      }
+    },
+    {
+      "id": "F06-d01",
+      "version": 1,
+      "skill": "F06",
+      "partition": "diagnostic",
+      "family": "F06-root-01",
+      "fen": "1k1Q4/8/1K6/8/8/8/8/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "mate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "الملك في كش ولا توجد نقلة قانونية."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10359468,
+        "motif": "mate-Q-0"
+      }
+    },
+    {
+      "id": "F06-d02",
+      "version": 1,
+      "skill": "F06",
+      "partition": "diagnostic",
+      "family": "F06-root-02",
+      "fen": "8/8/8/8/8/8/6r1/5k1K w - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "stalemate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "ليس الملك في كش ولا توجد نقلة قانونية، فالنتيجة تعادل."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10389568,
+        "motif": "stalemate-R-1"
+      }
+    },
+    {
+      "id": "F06-p03",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-03",
+      "fen": "1k6/1N6/8/8/1K6/8/8/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "dead_material"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "هذه حالة مثبتة بالمادة يستحيل فيها المات لكلا الطرفين."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10419428,
+        "motif": "dead_material-N-2"
+      }
+    },
+    {
+      "id": "F06-p04",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-04",
+      "fen": "8/8/1r6/8/1k6/8/K2b4/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "ongoing"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "يوجد رد قانوني ولا تنطبق حالات المات أو الردب أو التعادل المادي المثبت هنا."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10449432,
+        "motif": "ongoing-RB-3"
+      }
+    },
+    {
+      "id": "F06-p05",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-05",
+      "fen": "8/8/8/Q7/2N5/8/2K5/k7 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "mate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "الملك في كش ولا توجد نقلة قانونية."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10479491,
+        "motif": "mate-QN-4"
+      }
+    },
+    {
+      "id": "F06-p06",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-06",
+      "fen": "K7/2q5/k7/8/3p4/8/8/8 w - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "stalemate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "ليس الملك في كش ولا توجد نقلة قانونية، فالنتيجة تعادل."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10509444,
+        "motif": "stalemate-QP-5"
+      }
+    },
+    {
+      "id": "F06-p07",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-07",
+      "fen": "2k5/8/5K2/8/8/8/8/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "dead_material"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "هذه حالة مثبتة بالمادة يستحيل فيها المات لكلا الطرفين."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10539432,
+        "motif": "dead_material--6"
+      }
+    },
+    {
+      "id": "F06-p08",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-08",
+      "fen": "K7/8/3b4/kn6/8/8/8/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "ongoing"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "يوجد رد قانوني ولا تنطبق حالات المات أو الردب أو التعادل المادي المثبت هنا."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10569433,
+        "motif": "ongoing-BN-7"
+      }
+    },
+    {
+      "id": "F06-p09",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-09",
+      "fen": "8/8/8/8/k1K5/8/R7/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "mate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "الملك في كش ولا توجد نقلة قانونية."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10599479,
+        "motif": "mate-R-8"
+      }
+    },
+    {
+      "id": "F06-p10",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-10",
+      "fen": "8/8/8/4q3/4k3/8/1r6/K7 w - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "stalemate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "ليس الملك في كش ولا توجد نقلة قانونية، فالنتيجة تعادل."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10629453,
+        "motif": "stalemate-QR-9"
+      }
+    },
+    {
+      "id": "F06-p11",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-11",
+      "fen": "8/8/3K4/7k/8/4B3/8/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "dead_material"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "هذه حالة مثبتة بالمادة يستحيل فيها المات لكلا الطرفين."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10659436,
+        "motif": "dead_material-B-10"
+      }
+    },
+    {
+      "id": "F06-p12",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-12",
+      "fen": "1K6/8/2k5/2r5/3q4/8/8/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "ongoing"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "يوجد رد قانوني ولا تنطبق حالات المات أو الردب أو التعادل المادي المثبت هنا."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10689437,
+        "motif": "ongoing-QR-11"
+      }
+    },
+    {
+      "id": "F06-p13",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-13",
+      "fen": "8/8/4PK1k/8/8/8/7Q/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "mate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "الملك في كش ولا توجد نقلة قانونية."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10719488,
+        "motif": "mate-QP-12"
+      }
+    },
+    {
+      "id": "F06-p14",
+      "version": 1,
+      "skill": "F06",
+      "partition": "practice",
+      "family": "F06-root-14",
+      "fen": "8/8/8/8/8/1r2k3/1r6/K7 w - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "stalemate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "ليس الملك في كش ولا توجد نقلة قانونية، فالنتيجة تعادل."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10749536,
+        "motif": "stalemate-RR-13"
+      }
+    },
+    {
+      "id": "F06-t15",
+      "version": 1,
+      "skill": "F06",
+      "partition": "transfer",
+      "family": "F06-root-15",
+      "fen": "8/8/8/7N/8/8/4K2k/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "dead_material"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "هذه حالة مثبتة بالمادة يستحيل فيها المات لكلا الطرفين."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10779440,
+        "motif": "dead_material-N-14"
+      }
+    },
+    {
+      "id": "F06-t16",
+      "version": 1,
+      "skill": "F06",
+      "partition": "transfer",
+      "family": "F06-root-16",
+      "fen": "8/8/8/3r4/4k3/7r/8/5K2 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "ongoing"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "يوجد رد قانوني ولا تنطبق حالات المات أو الردب أو التعادل المادي المثبت هنا."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10809441,
+        "motif": "ongoing-RR-15"
+      }
+    },
+    {
+      "id": "F06-t17",
+      "version": 1,
+      "skill": "F06",
+      "partition": "transfer",
+      "family": "F06-root-17",
+      "fen": "8/k7/8/Q7/K7/1R6/8/8 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "mate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "الملك في كش ولا توجد نقلة قانونية."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10839449,
+        "motif": "mate-QR-16"
+      }
+    },
+    {
+      "id": "F06-t18",
+      "version": 1,
+      "skill": "F06",
+      "partition": "transfer",
+      "family": "F06-root-18",
+      "fen": "8/8/8/8/6b1/8/k4r2/2K5 w - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "stalemate"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "ليس الملك في كش ولا توجد نقلة قانونية، فالنتيجة تعادل."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10869512,
+        "motif": "stalemate-RB-17"
+      }
+    },
+    {
+      "id": "F06-t19",
+      "version": 1,
+      "skill": "F06",
+      "partition": "transfer",
+      "family": "F06-root-19",
+      "fen": "8/8/8/8/8/1K6/8/4k3 b - - 0 1",
+      "goal": {
+        "kind": "classify"
+      },
+      "proof": {
+        "mode": "choice",
+        "answers": [
+          "dead_material"
+        ],
+        "choices": [
+          {
+            "value": "mate",
+            "label": "كش مات"
+          },
+          {
+            "value": "stalemate",
+            "label": "ردب (تعادل)"
+          },
+          {
+            "value": "dead_material",
+            "label": "تعادل مثبت بالمادة"
+          },
+          {
+            "value": "ongoing",
+            "label": "المباراة مستمرة"
+          }
+        ],
+        "prompt": "ما حالة المباراة في هذه الوضعية؟",
+        "hint": "افحص أولاً هل الملك في كش.",
+        "hint2": "هل توجد نقلة قانونية؟ هل المادة المتبقية كافية لإمكانية المات؟",
+        "rationale": "هذه حالة مثبتة بالمادة يستحيل فيها المات لكلا الطرفين."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 10899444,
+        "motif": "dead_material--18"
+      }
+    },
+    {
+      "id": "F07-d01",
+      "version": 1,
+      "skill": "F07",
+      "partition": "diagnostic",
+      "family": "F07-root-01",
+      "fen": "8/8/8/5K1k/4Q3/8/8/8 w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e4h1"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11359467,
+        "motif": "mate_one-Q-0"
+      }
+    },
+    {
+      "id": "F07-d02",
+      "version": 1,
+      "skill": "F07",
+      "partition": "diagnostic",
+      "family": "F07-root-02",
+      "fen": "4r3/8/8/5k1K/8/8/8/8 b - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e8h8"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11389447,
+        "motif": "mate_one-R-1"
+      }
+    },
+    {
+      "id": "F07-p03",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-03",
+      "fen": "2k1K3/Q7/3R4/8/8/8/8/8 w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d6c6",
+          "d6d8"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11419435,
+        "motif": "mate_one-QR-2"
+      }
+    },
+    {
+      "id": "F07-p04",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-04",
+      "fen": "8/8/8/8/2r5/1k6/2b5/K7 b - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c4a4"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11449487,
+        "motif": "mate_one-RB-3"
+      }
+    },
+    {
+      "id": "F07-p05",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-05",
+      "fen": "8/8/8/1K2Q3/8/k7/8/3N4 w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e5b2"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11479444,
+        "motif": "mate_one-QN-4"
+      }
+    },
+    {
+      "id": "F07-p06",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-06",
+      "fen": "8/4p3/K1k5/2q5/8/8/8/8 b - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "c5a3",
+          "c5b6"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11509441,
+        "motif": "mate_one-QP-5"
+      }
+    },
+    {
+      "id": "F07-p07",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-07",
+      "fen": "8/8/8/8/8/3R3K/6R1/7k w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d3d1"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11539440,
+        "motif": "mate_one-RR-6"
+      }
+    },
+    {
+      "id": "F07-p08",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-08",
+      "fen": "6bK/5k2/8/4n3/8/8/8/8 b - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e5g6"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11570213,
+        "motif": "mate_one-BN-7"
+      }
+    },
+    {
+      "id": "F07-p09",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-09",
+      "fen": "8/2B5/8/8/1P6/k1K5/8/4Q3 w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e1a1"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11599438,
+        "motif": "mate_one-QBP-8"
+      }
+    },
+    {
+      "id": "F07-p10",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-10",
+      "fen": "8/8/8/8/1q6/1k6/8/2K5 b - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "b4e1"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11629459,
+        "motif": "mate_one-Q-9"
+      }
+    },
+    {
+      "id": "F07-p11",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-11",
+      "fen": "k7/8/K2R4/8/8/8/8/8 w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "d6d8"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11659485,
+        "motif": "mate_one-R-10"
+      }
+    },
+    {
+      "id": "F07-p12",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-12",
+      "fen": "8/8/8/4q3/K1k5/2r5/8/8 b - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e5b5"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11689441,
+        "motif": "mate_one-QR-11"
+      }
+    },
+    {
+      "id": "F07-p13",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-13",
+      "fen": "1k6/4R3/1K6/2B5/8/8/8/8 w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e7e8"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11719445,
+        "motif": "mate_one-RB-12"
+      }
+    },
+    {
+      "id": "F07-p14",
+      "version": 1,
+      "skill": "F07",
+      "partition": "practice",
+      "family": "F07-root-14",
+      "fen": "5K2/8/6k1/6q1/5n2/8/8/8 b - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "g5d8"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11749457,
+        "motif": "mate_one-QN-13"
+      }
+    },
+    {
+      "id": "F07-t15",
+      "version": 1,
+      "skill": "F07",
+      "partition": "transfer",
+      "family": "F07-root-15",
+      "fen": "8/5K1k/8/8/6P1/5Q2/8/8 w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "f3h1",
+          "f3h3"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11779496,
+        "motif": "mate_one-QP-14"
+      }
+    },
+    {
+      "id": "F07-t16",
+      "version": 1,
+      "skill": "F07",
+      "partition": "transfer",
+      "family": "F07-root-16",
+      "fen": "8/8/8/5r2/8/4k3/7r/4K3 b - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h2h1"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11809444,
+        "motif": "mate_one-RR-15"
+      }
+    },
+    {
+      "id": "F07-t17",
+      "version": 1,
+      "skill": "F07",
+      "partition": "transfer",
+      "family": "F07-root-17",
+      "fen": "8/7B/8/8/8/5N1k/5K2/8 w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "h7f5"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11839640,
+        "motif": "mate_one-BN-16"
+      }
+    },
+    {
+      "id": "F07-t18",
+      "version": 1,
+      "skill": "F07",
+      "partition": "transfer",
+      "family": "F07-root-18",
+      "fen": "8/8/8/3k4/3b3p/6q1/8/5K2 b - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "g3f2"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "applied",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11869473,
+        "motif": "mate_one-QBP-17"
+      }
+    },
+    {
+      "id": "F07-t19",
+      "version": 1,
+      "skill": "F07",
+      "partition": "transfer",
+      "family": "F07-root-19",
+      "fen": "8/8/8/8/8/8/2K1Q3/k7 w - - 0 1",
+      "goal": {
+        "kind": "mate_one"
+      },
+      "proof": {
+        "mode": "move",
+        "answers": [
+          "e2a6"
+        ],
+        "prompt": "حقق كش مات بنقلة واحدة.",
+        "hint": "حدد مربعات هروب ملك الخصم.",
+        "hint2": "افحص نقلات الكش واختر ما يمنع كل دفاع قانوني.",
+        "rationale": "كل نقلة تحقق كش مات فوراً مقبولة، وليس بالضرورة نقلة واحدة فحسب."
+      },
+      "difficulty": "basic",
+      "reviewStatus": "machine-verified-candidate",
+      "provenance": {
+        "kind": "original-composed",
+        "seed": 11899475,
+        "motif": "mate_one-Q-18"
+      }
+    }
+  ]
+}

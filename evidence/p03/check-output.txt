@@ -1,0 +1,129 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 check
+> npm run typecheck && npm test && npm run validate:blueprint && npm run build:spike && npm run build
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 test
+> node --experimental-strip-types --test spikes/p00/tests/*.test.ts packages/chess-domain/tests/*.test.ts apps/web/tests/*.test.ts packages/chess-ai/tests/*.test.ts packages/chess-learn/tests/*.test.ts
+
+✔ controller saves before publish, rollback on disk error and reload identical (35.728976ms)
+✔ fake clock rejects stale/illegal without granting increment and restoration pauses (12.730037ms)
+✔ learning controller publishes only after transaction; conflict does not create evidence (2.529475ms)
+✔ parse score and full PV; reject malformed, illegal and overflow lines (4.240524ms)
+✔ score perspective flips CP / mate sign and bound for Black (0.210831ms)
+✔ UCI ready, same generation reuse, clear hash and position history (10.500674ms)
+✔ cancel and restart ignores old generation and rejects simultaneous job (11.205532ms)
+✔ timeout, illegal move and transport failure clear generation; no fallback (74.000492ms)
+✔ terminal bypasses transport, rejects forged history and budget, identity includes game/revision/FEN (15.583028ms)
+✔ opponent fixed across successful moves and durable replay; source enforcement both colors (55.842406ms)
+✔ deterministic choice uses bounded exact candidates; mate preserved; challenge bestmove (1.207278ms)
+✔ checkmate and stalemate initial and post-move terminal (44.068692ms)
+✔ repetition third is claimable only; fifth auto (72.096773ms)
+✔ prospective repetition claim does not commit move (22.451503ms)
+✔ wrong claim fails; prospective 50 claim; 75 auto and mate precedence (17.682991ms)
+✔ dead material safe cases and two knights not automatic draw (1.647977ms)
+✔ actual mate witness or unknown; ignore bogus witness (5.403157ms)
+✔ clock respects monotonic elapsed, increment once, failed move unchanged (5.764148ms)
+✔ clock flag at exact deadline before move; proven possible and impossible (4.068631ms)
+✔ promotion pending consumes no commit and flag precedes selection (7.203809ms)
+✔ pause and recovery represent durable time; fake monotonic anchor (2.363651ms)
+✔ explicit local draw offer/accept, stale, wrong actor (2.209074ms)
+✔ event replay and corruption detection (69.381025ms)
+✔ PGN roundtrip initial and nonstandard FEN, typed result (64.430544ms)
+✔ PGN malformed, variations, contradictory result and size rejected (22.270237ms)
+✔ forced capture into dead material is detected without declaring general positions dead (2.748687ms)
+✔ mate witness cannot proceed after automatic 75-move or fivefold draw; mate has precedence (4.58324ms)
+✔ unproven resignation keeps the game in adjudication, not a fabricated win (189.341903ms)
+✔ canonical perft initial d0–d4 (513.488317ms)
+✔ canonical perft kiwipete d0–d4 (6874.219529ms)
+✔ canonical perft position3 d0–d4 (53.991364ms)
+✔ canonical perft position4 d0–d4 (632.40273ms)
+✔ seeded make/unmake identity including rights and counters (4382.656518ms)
+✔ pin and self-check rejected (2.477158ms)
+✔ castling through check and rights loss on return (17.353725ms)
+✔ en passant legal vs exposed king and repetition key (3.018925ms)
+✔ all four promotions for both colors; no default (4.728422ms)
+✔ FEN invalid kings, false castling, false en-passant, inactive in check, counters (0.690977ms)
+✔ board orientation stable and unique (0.334943ms)
+✔ QA-025: original 63-skill DAG valid, reject duplicate missing prerequisite cycle (2.435086ms)
+✔ QA-030/031 mechanical: 133 complete original candidates, split family and symmetry disjoint, all proof sets recompute (2585.844466ms)
+✔ 57 source game histories replay using actual game reducer and no early terminal (4289.094943ms)
+✔ all mate-in-one acceptance moves end in checkmate; non-mating moves rejected (193.205451ms)
+✔ promotion and en passant precise proof; castling questions include positive and negative (0.738177ms)
+✔ QA-026: assisted correct persists but does not increase alpha or independent evidence (1.083746ms)
+✔ unassisted first exposure correct/failure updates Beta; illegal UCI is graded wrong, not a board commit (0.397466ms)
+✔ QA-027: duplicate, stale and repeated completion do not advance state or evidence (0.276006ms)
+✔ diagnostic and transfer forbidden hints; assessment does not affect Beta; diagnostic unlocks transfer only (0.611179ms)
+✔ 10 new independent + 4/5 held-out qualifies provisional milestone; no assessment repeats (3.283625ms)
+✔ QA-028: UTC due exact, success expands spacing, failure/hint resets, review never boosts new evidence (0.460307ms)
+✔ skip records exposure, no independent evidence, future due review only; active cannot be replaced (0.287744ms)
+✔ durable active hint and checkpoint survive decode; copy cannot forge result or rewind revision (0.805647ms)
+✔ QA-029: budgets exact for all presets, max two secondary, review first and active preserved on manual config (1.341756ms)
+✔ diagnostic planner samples distinct skills before second item; transfer families cannot be used for training (2.645135ms)
+✔ seeded event stress: 40 learners random outcomes, hints, skip, review, config; replay identical (297.000174ms)
+✔ start perft 0..4 against canonical counts (472.011646ms)
+✔ Kiwipete perft 1..3, independent canonical reference (232.678043ms)
+✔ legal e2-e4 produces SAN and turn; wrong turn rejected (11.986952ms)
+✔ stale revision rejects after reset (2.759094ms)
+✔ self check blocked by library (4.436573ms)
+✔ castling through attacked f1 rejected; legal castling accepted (7.114767ms)
+✔ en passant exposing king blocked; legal en passant commits (3.308683ms)
+✔ promotion is explicit and underpromotion works (3.072154ms)
+✔ checkmate and stalemate terminate spike move acceptance (0.527557ms)
+✔ 64 squares unique in each orientation; coordinates flip correctly (0.591361ms)
+✔ invalid FEN rejected before mutation (5.440942ms)
+ℹ tests 66
+ℹ suites 0
+ℹ pass 66
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 12711.582899
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 validate:blueprint
+> python docs/blueprint/validate_blueprint.py
+
+PASS | 63 unique skills; DAG valid; all content is marked planned
+PASS | 61 unique QA criteria; all production tests marked NOT_RUN
+PASS | 5 linked screen sections; 4 themes; static HTML IDs; inline JS syntax
+PASS | README links resolve
+LIMIT | no browser runtime or production engine here; visual/interaction/product QA not run
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 build:spike
+> vite build spikes/p00 --outDir ../../dist --emptyOutDir
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 17 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.40 kB │ gzip:  0.29 kB
+dist/assets/index-D_7jQEid.css    5.22 kB │ gzip:  1.95 kB
+dist/assets/index-CnwH_F8g.js   261.45 kB │ gzip: 82.65 kB
+
+✓ built in 157ms
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 build
+> vite build apps/web --outDir ../../dist-web --emptyOutDir
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 44 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-web/index.html                   0.44 kB │ gzip:   0.32 kB
+dist-web/assets/index-DXCO6vbG.css   15.68 kB │ gzip:   4.25 kB
+dist-web/assets/index-BdpZdef6.js   473.29 kB │ gzip: 121.49 kB
+
+✓ built in 187ms

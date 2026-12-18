@@ -17,6 +17,7 @@ import type {SearchResult} from '../../../packages/chess-ai/src/types.ts';
 import {whiteScore} from '../../../packages/chess-ai/src/parser.ts';
 import {makeSession,enginePath} from './engine.ts';
 import './style.css';
+import {Learning} from './Learning.tsx';
 const glyphs={k:'♚',q:'♛',r:'♜',b:'♝',n:'♞',p:'♟'};
 const names={k:'ملك',q:'وزير',r:'رخ',b:'فيل',n:'حصان',p:'بيدق'};
 const themes=['studio','light','contrast'] as const;
@@ -30,6 +31,7 @@ const uuid=()=>crypto.randomUUID();
 function format(ms:number|null){if(ms===null)return '—';const seconds=Math.ceil(ms/1000);return String(Math.floor(seconds/60)).padStart(2,'0')+':'+String(seconds%60).padStart(2,'0')}
 function download(name:string,data:string,type:string){const url=URL.createObjectURL(new Blob([data],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)}
 function App(){
+ const [view,setView]=useState<'play'|'learn'>('play');
  const [controller,setController]=useState<GameController|null>(null),[game,setGame]=useState<Game|null>(null);
  const [theme,setTheme]=useState<Theme>('studio'),[flipped,setFlipped]=useState(false),[selected,setSelected]=useState<Square|null>(null),[focus,setFocus]=useState<Square>('e2');
  const [clock,setClock]=useState<{w:number|null;b:number|null}>({w:null,b:null}),[busy,setBusy]=useState(false),[error,setError]=useState(''),[message,setMessage]=useState(''),[storageFailure,setStorageFailure]=useState(false);
@@ -144,13 +146,14 @@ function App(){
   if(own?.color===game.position.turn){setSelected(s===selected?null:s);return}
   setSelected(null);
  }
+ if(view==='learn')return <Learning theme={theme} onBack={()=>setView('play')}/>;
  if(!game)return <main className="loading" dir="rtl"><h1>CHECKMATE ATELIER</h1><p>{error||'جارٍ استعادة المباراة المحفوظة…'}</p>{storageFailure&&<><button onClick={()=>void initialize()}>إعادة المحاولة</button><button onClick={async()=>{if(confirm('حذف الحفظ المحلي غير القابل للقراءة؟')){await store.discardCorrupt();await initialize()}}}>حذف الحفظ التالف</button></>}</main>;
  const turn=game.position.turn,claims=availableClaims(game);
  const last=game.moves.at(-1)?.uci,targets=new Set(game.position.legal.filter(m=>m.from===selected).map(m=>m.to));
  const isLive=game.status==='running',opp=game.initial.opponent,aiTurn=!!opp&&turn!==opp.human,canInteract=isLive&&!busy&&!aiTurn;
  const status=game.status==='ended'?(game.result?.score==='1/2-1/2'?'تعادل':game.result?.score==='1-0'?'فوز الأبيض':'فوز الأسود'):game.status==='adjudication'?'يتطلب تحكيماً محلياً':game.status==='paused'?'الساعة متوقفة':'دور '+colors[turn]+(game.position.check?' — كش':'');
  const player=(color:Color)=><div className={'player '+(turn===color&&isLive?'live':'')}><span className="avatar" aria-hidden="true">{color==='w'?'♔':'♚'}</span><div><b>{opp&&color!==opp.human?'Stockfish':colors[color]}</b><small>{opp&&color!==opp.human?PROFILES[opp.profile].label+' · '+(turn===color&&isLive?'دور المحرك':'خصم آلي'):turn===color&&isLive?'الدور الحالي':opp?'أنت':'لعب محلي'}</small></div><div data-testid={'clock-'+color} className={'clock '+(clock[color]!==null&&clock[color]!<20000?'low':'')} dir="ltr">{format(clock[color])}</div></div>;
- return <div className="app" data-theme={theme}><header className="top"><div className="brand"><span className="monogram" aria-hidden="true">♞</span><div><strong>CHECKMATE ATELIER</strong><small>ساحة اللعب</small></div></div><div className="header-actions"><select aria-label="المظهر" value={theme} onChange={e=>setTheme(e.target.value as Theme)}><option value="studio">استوديو</option><option value="light">فاتح</option><option value="contrast">تباين عالٍ</option></select><button onClick={()=>{setFen('');setDialog('new');setError('')}}>مباراة جديدة</button></div></header>
+ return <div className="app" data-theme={theme}><header className="top"><div className="brand"><span className="monogram" aria-hidden="true">♞</span><div><strong>CHECKMATE ATELIER</strong><small>ساحة اللعب</small></div></div><div className="header-actions"><button disabled={busy||(game.status==='running'&&game.initial.clock.initialMs!==null)||(game.status==='running'&&!!game.initial.opponent&&game.position.turn!==game.initial.opponent.human)} title="أوقف الساعة أولاً في المباراة المؤقتة" onClick={()=>setView('learn')}>الأكاديمية</button><select aria-label="المظهر" value={theme} onChange={e=>setTheme(e.target.value as Theme)}><option value="studio">استوديو</option><option value="light">فاتح</option><option value="contrast">تباين عالٍ</option></select><button onClick={()=>{setFen('');setDialog('new');setError('')}}>مباراة جديدة</button></div></header>
  <main><div className="title"><div><p className="eyebrow">{opp?'محاكاة محلية ضد المحرك':'اللعب المحلي'}</p><h1>مباراة الشطرنج</h1></div><span className="saved" role="status">{busy?'جارٍ الحفظ…':storageFailure?'تعذر الحفظ':'محفوظ محلياً'}</span></div>
  <div className="layout"><section className="game" aria-label="المباراة">
  {player(flipped?'w':'b')}
@@ -182,7 +185,7 @@ function App(){
  <div className="divider"/><h2>ملفات المباراة</h2><div className="actions"><button onClick={()=>{setPgn('');setDialog('pgn');setError('')}}>استيراد PGN</button><button onClick={()=>download('atelier-game.pgn',exportPgn(game),'application/x-chess-pgn')}>تصدير PGN</button><button onClick={()=>download('atelier-game.json',JSON.stringify(encode(game),null,2),'application/json')}>نسخة JSON</button></div><details><summary>الوضعية FEN</summary><textarea aria-label="FEN الحالي" readOnly dir="ltr" rows={2} value={game.position.fen}/></details>
  {error&&<div className="warning" role="alert">{error}{storageFailure&&<button onClick={()=>void initialize()}>استعادة المحفوظ</button>}</div>}
  <p className="muted small">الحفظ بعد كل حدث ناجح. عند إعادة التحميل، تعود الساعة المؤقتة إلى آخر حدث محفوظ وهي متوقفة. مباراة محلية غير مصنفة.</p></aside></div>
- <footer>CHECKMATE ATELIER · P02 · محاكاة وتحليل محليان غير مصنفين. فن القطع مؤقت.</footer></main>
+ <footer>CHECKMATE ATELIER · P03 · محاكاة وتحليل محليان غير مصنفين. فن القطع مؤقت.</footer></main>
  <dialog ref={promoRef} onCancel={e=>{e.preventDefault();setPromotion(null)}}><h2>اختر قطعة الترقية</h2><p>الساعة مستمرة حتى تثبيت النقلة.</p><div className="promotion-options">{(['q','r','b','n'] as Promotion[]).map(p=><button key={p} disabled={busy} aria-label={names[p]} onClick={()=>promotion&&void run({type:'move',actor:turn,intent:{from:promotion.from,to:promotion.to,promotion:p}},promotion.revision)}><span className="promo-piece">{glyphs[p]}</span>{names[p]}</button>)}</div><button onClick={()=>setPromotion(null)}>إلغاء</button></dialog>
  <dialog ref={modalRef} onCancel={e=>{e.preventDefault();if(!creationPending.current)setDialog(null)}}>
  {dialog==='new'&&<><h2>مباراة جديدة</h2><p>ستستبدل المباراة المحلية الحالية. صدّرها قبل المتابعة للاحتفاظ بها.</p><label>نوع المباراة<select aria-label="نوع المباراة" value={mode} onChange={e=>setMode(e.target.value as 'local'|'engine')}><option value="local">لاعبان محلياً</option><option value="engine">مواجهة Stockfish</option></select></label>

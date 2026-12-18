@@ -1,5 +1,10 @@
 # Change log
 
+## P03 adaptive academy candidate — 2026-12-18
+- Integrated an Arabic academy using the production legal board, 63-skill graph with 7 active foundations, 133 original machine-verified candidate items and explicit answer proofs.
+- Added deterministic event-sourced independent evidence, adaptive advisory time budgets, spaced review, hint-before-reveal persistence, explicit assessment separation, local CAS and JSON export.
+- Added new mechanical, engine cross-check, stress and real browser tests; preserved earlier gameplay and engine regression checks. Independent coaching, content breadth, transfer validity and release art remain open.
+
 ## P02 match simulation and analysis candidate — 2026-12-18
 - Implemented pinned Stockfish 19 Lite Single local opt-in worker, serialized UCI lifecycle, generation cancellation/restart, legal bestmove/PV and history validation.
 - Added persisted fixed opponent color/profile/style/seed, engine-side source enforcement, automated turns, profile-based bounded seeded selection, and three-PV analysis with score perspective and SAN.
