@@ -1,0 +1,174 @@
+{
+  "scope": "Production chess.js adapter; perft correctness, elapsedMs is local observation not a performance SLA",
+  "source": "https://www.chessprogramming.org/Perft_Results",
+  "node": "v24.24.0",
+  "platform": "linux",
+  "arch": "x64",
+  "pass": true,
+  "positions": [
+    {
+      "name": "initial",
+      "fen": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+      "depths": [
+        {
+          "depth": 0,
+          "expected": 1,
+          "actual": 1,
+          "pass": true,
+          "elapsedMs": 0.74
+        },
+        {
+          "depth": 1,
+          "expected": 20,
+          "actual": 20,
+          "pass": true,
+          "elapsedMs": 1.05
+        },
+        {
+          "depth": 2,
+          "expected": 400,
+          "actual": 400,
+          "pass": true,
+          "elapsedMs": 4.65
+        },
+        {
+          "depth": 3,
+          "expected": 8902,
+          "actual": 8902,
+          "pass": true,
+          "elapsedMs": 26.19
+        },
+        {
+          "depth": 4,
+          "expected": 197281,
+          "actual": 197281,
+          "pass": true,
+          "elapsedMs": 307.43
+        }
+      ]
+    },
+    {
+      "name": "kiwipete",
+      "fen": "r3k2r/p1ppqpb1/bn2pnp1/3PN3/1p2P3/2N2Q1p/PPPBBPPP/R3K2R w KQkq - 0 1",
+      "depths": [
+        {
+          "depth": 0,
+          "expected": 1,
+          "actual": 1,
+          "pass": true,
+          "elapsedMs": 0.34
+        },
+        {
+          "depth": 1,
+          "expected": 48,
+          "actual": 48,
+          "pass": true,
+          "elapsedMs": 0.37
+        },
+        {
+          "depth": 2,
+          "expected": 2039,
+          "actual": 2039,
+          "pass": true,
+          "elapsedMs": 7.49
+        },
+        {
+          "depth": 3,
+          "expected": 97862,
+          "actual": 97862,
+          "pass": true,
+          "elapsedMs": 145.07
+        },
+        {
+          "depth": 4,
+          "expected": 4085603,
+          "actual": 4085603,
+          "pass": true,
+          "elapsedMs": 5353.44
+        }
+      ]
+    },
+    {
+      "name": "position3",
+      "fen": "8/2p5/3p4/KP5r/1R3p1k/8/4P1P1/8 w - - 0 1",
+      "depths": [
+        {
+          "depth": 0,
+          "expected": 1,
+          "actual": 1,
+          "pass": true,
+          "elapsedMs": 0.54
+        },
+        {
+          "depth": 1,
+          "expected": 14,
+          "actual": 14,
+          "pass": true,
+          "elapsedMs": 0.11
+        },
+        {
+          "depth": 2,
+          "expected": 191,
+          "actual": 191,
+          "pass": true,
+          "elapsedMs": 0.46
+        },
+        {
+          "depth": 3,
+          "expected": 2812,
+          "actual": 2812,
+          "pass": true,
+          "elapsedMs": 3
+        },
+        {
+          "depth": 4,
+          "expected": 43238,
+          "actual": 43238,
+          "pass": true,
+          "elapsedMs": 56.11
+        }
+      ]
+    },
+    {
+      "name": "position4",
+      "fen": "r3k2r/Pppp1ppp/1b3nbN/nP6/BBP1P3/q4N2/Pp1P2PP/R2Q1RK1 w kq - 0 1",
+      "depths": [
+        {
+          "depth": 0,
+          "expected": 1,
+          "actual": 1,
+          "pass": true,
+          "elapsedMs": 0.27
+        },
+        {
+          "depth": 1,
+          "expected": 6,
+          "actual": 6,
+          "pass": true,
+          "elapsedMs": 0.11
+        },
+        {
+          "depth": 2,
+          "expected": 264,
+          "actual": 264,
+          "pass": true,
+          "elapsedMs": 0.58
+        },
+        {
+          "depth": 3,
+          "expected": 9467,
+          "actual": 9467,
+          "pass": true,
+          "elapsedMs": 13.17
+        },
+        {
+          "depth": 4,
+          "expected": 422333,
+          "actual": 422333,
+          "pass": true,
+          "elapsedMs": 573.3
+        }
+      ]
+    }
+  ]
+}

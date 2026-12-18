@@ -1,4 +1,4 @@
-name: P00 foundation checks
+name: Chess local game checks
 
 on:
   push:
@@ -11,11 +11,11 @@ permissions:
   contents: read
 
 concurrency:
-  group: p00-${{ github.ref }}
+  group: chess-${{ github.ref }}
   cancel-in-progress: true
 
 jobs:
-  foundation:
+  local-game:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -29,6 +29,7 @@ jobs:
           python-version: '3.12'
       - run: npm ci --ignore-scripts --no-fund
       - run: npm run check
+      - run: npm run bench:p01
       - run: npm audit --audit-level=high
       - run: npx playwright install --with-deps chromium
       - run: npm run test:browser

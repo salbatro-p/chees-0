@@ -1,0 +1,25 @@
+{
+  "scope": "P01 tested production sources, tests and configuration; sha256 raw file bytes",
+  "files": {
+    ".github/workflows/p00-ci.yml": "26f34c19eb355c15191fa07e3ef0a1a49198acd759f698a24d403846845cea0d",
+    "apps/web/index.html": "e4ef2efdf1c1ffb15b1334830ab59665b6175d847c172d1b584755c410f4c53b",
+    "apps/web/src/controller.ts": "ebe95c9e45caaf130e73e4a11ec90e6bb609cc6446eb7059c526d7b69a30b73d",
+    "apps/web/src/idb.ts": "21847aa0d3eeea4807ab6bda22b7c14d40531d3c61d7b70697048861f9181a49",
+    "apps/web/src/main.tsx": "6b9b98b6f86a245cf3e0061690d59aad356d4e348f401a87d479bc0fe216e24b",
+    "apps/web/src/style.css": "ce5af73393213957012445ace9a346953f9dc952c265facecd5b6ff3495e0cb4",
+    "apps/web/tests/controller.test.ts": "1328ee6e140cd21156953ea4d27388db18d91077e21c52189f7cbc43829a8cfa",
+    "apps/web/tests/smoke.mjs": "0433c8129727eeef4f4c6c15247d9eb9e4d72d86120b08d7240bfd5af59eb416",
+    "package-lock.json": "31aab62639eee1f203d191260f2b52795b39c68071ab0f123c1ffe6c11c2f860",
+    "package.json": "63ed2586454effa206c2d33c89f6549cbcc95baff2118667bc384c6643dfa5cc",
+    "packages/chess-domain/scripts/benchmark.ts": "a884bf44d9aa06bca2e4bcf823ff2004ede8219a4af454be3633f7373525c97f",
+    "packages/chess-domain/src/adjudication.ts": "deb42ff49851cec0a669835d281d9579ceb6a79988e51635f594bc70b370c691",
+    "packages/chess-domain/src/clock.ts": "0434cb8813a33f9537c73a4bec9ae800bb4ca7fbd6587d132fc1d9c712f20846",
+    "packages/chess-domain/src/game.ts": "32934883186f81f41a73e0039dfbe6703fdfcdd2b7e9cde080ba17c2847647b6",
+    "packages/chess-domain/src/pgn.ts": "d96575851ca819333b4db48bb29582aad4892c91f61d469980d32d75dd9bd2d2",
+    "packages/chess-domain/src/record.ts": "08bac66383ad3ff70f8184628aa369bdce168c8d503cfccfc15760e84ff13d52",
+    "packages/chess-domain/src/rules.ts": "915d4e7040d0c84000f731402689ba521b468d5e8db2546ba1d6b83cad57212b",
+    "packages/chess-domain/tests/game.test.ts": "dbdbaa1d7c55e6685d7b66eac57008bcda713f9468fc7a64a3b2600e8b476ebc",
+    "packages/chess-domain/tests/rules.test.ts": "d742d0f3a662f037940547c4fada637bae9fe35aa4e505cd325ec62497aad072",
+    "tsconfig.json": "613961bd506606fcdf9b4f4c3989060bdd6d482ce009e1ece3a3bee49facc941"
+  }
+}

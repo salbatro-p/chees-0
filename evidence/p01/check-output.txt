@@ -1,0 +1,104 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 check
+> npm run typecheck && npm test && npm run validate:blueprint && npm run build:spike && npm run build
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 typecheck
+> tsc --noEmit
+
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 test
+> node --experimental-strip-types --test spikes/p00/tests/*.test.ts packages/chess-domain/tests/*.test.ts apps/web/tests/*.test.ts
+
+✔ controller saves before publish, rollback on disk error and reload identical (28.451746ms)
+✔ fake clock rejects stale/illegal without granting increment and restoration pauses (18.429475ms)
+✔ checkmate and stalemate initial and post-move terminal (37.139077ms)
+✔ repetition third is claimable only; fifth auto (90.850436ms)
+✔ prospective repetition claim does not commit move (72.538246ms)
+✔ wrong claim fails; prospective 50 claim; 75 auto and mate precedence (22.332133ms)
+✔ dead material safe cases and two knights not automatic draw (3.569247ms)
+✔ actual mate witness or unknown; ignore bogus witness (8.887961ms)
+✔ clock respects monotonic elapsed, increment once, failed move unchanged (8.414182ms)
+✔ clock flag at exact deadline before move; proven possible and impossible (6.003854ms)
+✔ promotion pending consumes no commit and flag precedes selection (8.485408ms)
+✔ pause and recovery represent durable time; fake monotonic anchor (2.809509ms)
+✔ explicit local draw offer/accept, stale, wrong actor (2.398383ms)
+✔ event replay and corruption detection (79.79722ms)
+✔ PGN roundtrip initial and nonstandard FEN, typed result (66.600905ms)
+✔ PGN malformed, variations, contradictory result and size rejected (22.598886ms)
+✔ forced capture into dead material is detected without declaring general positions dead (2.99398ms)
+✔ mate witness cannot proceed after automatic 75-move or fivefold draw; mate has precedence (4.909731ms)
+✔ unproven resignation keeps the game in adjudication, not a fabricated win (225.314299ms)
+✔ canonical perft initial d0–d4 (396.69394ms)
+✔ canonical perft kiwipete d0–d4 (5612.912285ms)
+✔ canonical perft position3 d0–d4 (61.00721ms)
+✔ canonical perft position4 d0–d4 (639.658255ms)
+✔ seeded make/unmake identity including rights and counters (4430.00405ms)
+✔ pin and self-check rejected (2.115407ms)
+✔ castling through check and rights loss on return (18.845232ms)
+✔ en passant legal vs exposed king and repetition key (3.144662ms)
+✔ all four promotions for both colors; no default (5.716261ms)
+✔ FEN invalid kings, false castling, false en-passant, inactive in check, counters (1.100481ms)
+✔ board orientation stable and unique (0.398037ms)
+✔ start perft 0..4 against canonical counts (313.350576ms)
+✔ Kiwipete perft 1..3, independent canonical reference (163.728041ms)
+✔ legal e2-e4 produces SAN and turn; wrong turn rejected (17.103682ms)
+✔ stale revision rejects after reset (2.412233ms)
+✔ self check blocked by library (3.230618ms)
+✔ castling through attacked f1 rejected; legal castling accepted (5.838138ms)
+✔ en passant exposing king blocked; legal en passant commits (2.666998ms)
+✔ promotion is explicit and underpromotion works (3.921907ms)
+✔ checkmate and stalemate terminate spike move acceptance (0.602637ms)
+✔ 64 squares unique in each orientation; coordinates flip correctly (0.742724ms)
+✔ invalid FEN rejected before mutation (5.640478ms)
+ℹ tests 41
+ℹ suites 0
+ℹ pass 41
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 11431.429276
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 validate:blueprint
+> python docs/blueprint/validate_blueprint.py
+
+PASS | 63 unique skills; DAG valid; all content is marked planned
+PASS | 61 unique QA criteria; all production tests marked NOT_RUN
+PASS | 5 linked screen sections; 4 themes; static HTML IDs; inline JS syntax
+PASS | README links resolve
+LIMIT | no browser runtime or production engine here; visual/interaction/product QA not run
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 build:spike
+> vite build spikes/p00 --outDir ../../dist --emptyOutDir
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 17 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.40 kB │ gzip:  0.29 kB
+dist/assets/index-D_7jQEid.css    5.22 kB │ gzip:  1.95 kB
+dist/assets/index-CnwH_F8g.js   261.45 kB │ gzip: 82.65 kB
+
+✓ built in 158ms
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 build
+> vite build apps/web --outDir ../../dist-web --emptyOutDir
+
+vite v8.4.4 building client environment for production...
+transforming...
+✓ 24 modules transformed.
+rendering chunks...
+computing gzip size...
+dist-web/index.html                   0.44 kB │ gzip:  0.32 kB
+dist-web/assets/index-Ci9cjvwf.css    8.48 kB │ gzip:  2.74 kB
+dist-web/assets/index-Cc8xR0QQ.js   285.95 kB │ gzip: 90.43 kB
+
+✓ built in 145ms

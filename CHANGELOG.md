@@ -1,5 +1,11 @@
 # Change log
 
+## P01 local gameplay candidate — 2026-12-18
+- Added rules adapter, deterministic event reducer, Fischer clock, legal move/claim enforcement, result provenance, bounded dead-position and cooperative-mate proof.
+- Added transactional local IndexedDB storage, bounded mainline PGN import/export, FEN setup, versioned replay and JSON export.
+- Added responsive Arabic RTL production candidate, local two-player board, three themes, keyboard/touch interaction, explicit promotions and clock UI.
+- Preserved P00 spike and evidence; new automated and browser tests, QA overlay, raw evidence and source manifest. Full gate remains open for expert adjudication, corpus/device/accessibility review; no AI opponent, final art or public deployment.
+
 ## P00 foundation — 2026-12-18
 - Established a strict TypeScript/React/Vite engineering spike on the official baseline.
 - Validated chess.js move legality and canonical perft subset, browser board interactions, and externally installed Stockfish.js through Node WASM process and real dedicated Web Worker.

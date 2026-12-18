@@ -1,9 +1,36 @@
 {
- "compilerOptions": {
-  "target": "ES2022", "lib": ["ES2022", "DOM", "DOM.Iterable"], "module": "ESNext",
-  "moduleResolution": "Bundler", "allowImportingTsExtensions": true, "noEmit": true,
-  "jsx": "react-jsx", "strict": true, "noUncheckedIndexedAccess": true,
-  "exactOptionalPropertyTypes": true, "verbatimModuleSyntax": true, "skipLibCheck": true,
-  "types": ["node", "vite/client"]
- }, "include": ["spikes/p00/src/**/*.ts", "spikes/p00/src/**/*.tsx", "spikes/p00/tests/**/*.ts", "spikes/p00/scripts/**/*.ts"]
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": [
+      "ES2022",
+      "DOM",
+      "DOM.Iterable"
+    ],
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "allowImportingTsExtensions": true,
+    "noEmit": true,
+    "jsx": "react-jsx",
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true,
+    "types": [
+      "node",
+      "vite/client"
+    ]
+  },
+  "include": [
+    "spikes/p00/src/**/*.ts",
+    "spikes/p00/src/**/*.tsx",
+    "spikes/p00/tests/**/*.ts",
+    "spikes/p00/scripts/**/*.ts",
+    "packages/chess-domain/src/**/*.ts",
+    "packages/chess-domain/tests/**/*.ts",
+    "apps/web/src/**/*.ts",
+    "apps/web/src/**/*.tsx",
+    "apps/web/tests/**/*.ts",
+    "packages/chess-domain/scripts/**/*.ts"
+  ]
 }

@@ -1,0 +1,17 @@
+test_id,status,scope,evidence,remaining
+QA-003,PASS,Initial d0-d4 exact,perft.json; check-output.txt,
+QA-004,PASS,Four canonical positions d0-d4 exact,perft.json; check-output.txt,
+QA-005,PARTIAL,24 seeded trajectories up to 60 ply FEN and rights restored,check-output.txt,Independent internal hash audit and wider property corpus
+QA-006,PASS,Pin and self-check rejected,check-output.txt,
+QA-007,PASS,Legal castle and rejection through check or lost rights,check-output.txt,
+QA-008,PASS,Legal EP and pinned EP rejection plus identity,check-output.txt,
+QA-009,PASS,All four promotions both colors; no implicit commit,check-output.txt; browser-smoke.json,
+QA-010,PASS,Mate and stalemate; terminal mutation rejected,check-output.txt,
+QA-011,PASS,Threefold claim current and prospective; fifth auto; EP and castling identity fixtures,check-output.txt,
+QA-012,PASS,50 claim and 75 automatic; mate precedence,check-output.txt,
+QA-013,PARTIAL,Material impossibility and forced dead proof; verified mate witnesses; unknown freezes,check-output.txt,Independent expert-reviewed corpus and general dead-position/flag proof
+QA-014,PASS,Injected monotonic time; atomic commit; increment; exact flag,check-output.txt; browser-smoke.json,
+QA-015,PASS,Clock runs before promotion and increment only on commit,check-output.txt; browser-smoke.json,
+QA-016,PARTIAL,Standard and custom-FEN PGN mainline roundtrip; imported result,check-output.txt; browser-smoke.json,Independent supported-format corpus and broader property verification
+QA-017,PASS,Bad moves; missing/contradictory result; variations and oversize rejected,check-output.txt; browser-smoke.json,
+QA-018,PARTIAL,Transactional save and replay; reload pause; simulated write failure; two-tab CAS,check-output.txt; browser-smoke.json,Real process kill/power-loss or storage eviction tests
