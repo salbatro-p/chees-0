@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "scope": "single-process loopback SQLite; no internet or production SLO claim",
+  "pairs": 12,
+  "accounts": 24,
+  "requests": 96,
+  "completed": 12,
+  "ratings": 12,
+  "elapsedMs": 281.39,
+  "latencyMs": {
+    "p50": 27.38,
+    "p95": 78.01,
+    "p99": 93.31,
+    "max": 93.31
+  }
+}

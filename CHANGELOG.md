@@ -1,5 +1,13 @@
 # Change log
 
+## P09 — Private online arena candidate (2026-12-21)
+
+- Dedicated authoritative Node/SQLite loopback server; authenticated invitation matches, event replay, deadline adjudication, idempotent operations and stale revision rejection.
+- Isolated original 2D arena UI, responsive two-player board, server-driven clocks, reconnect, promotion/draw/resignation, private match history.
+- Experimental competitive human-seat rating ledger; casual games separated. Report, operator review and one appeal, with audit trail; no automated sanctions.
+- Actual two-context browser test, 10 server tests, small 12-pair HTTP load test, screenshots and explicit production gates. No public service/store release.
+
+
 ## P06 Practice Lab candidate — 2026-12-18
 - Added 14 playable endgames, six branching opening plan trainers, two bounded tactical scenarios and four real optional UCI engine conversion scenarios.
 - Added reproducible adversarial goal certificates, all legal defender branches, off-book legal continuation with explicit limited policy, and SAN-synchronized opening previews.

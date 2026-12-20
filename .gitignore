@@ -27,3 +27,7 @@ pilot-private/
 *.sqlite-wal
 *.sqlite-shm
 *.atelier-backup.json
+
+# Private arena reference server
+dist-arena/
+.local-online/

@@ -15,7 +15,7 @@
     "validate:blueprint": "python docs/blueprint/validate_blueprint.py",
     "bench:rules": "node --experimental-strip-types spikes/p00/scripts/bench-rules.ts",
     "probe:engine": "node --experimental-strip-types spikes/p00/scripts/probe-engine.ts",
-    "check": "npm run typecheck && npm test && npm run test:sync:server && npm run validate:blueprint && npm run validate:art && npm run build:spike && npm run build",
+    "check": "npm run typecheck && npm test && npm run test:sync:server && npm run validate:blueprint && npm run validate:art && npm run build:spike && npm run build && npm run test:online:server && npm run build:arena",
     "test:browser": "npm run test:browser:spike && node apps/web/tests/smoke.mjs",
     "probe:engine:browser": "node spikes/p00/scripts/probe-engine-browser.mjs",
     "dev:spike": "vite spikes/p00 --host 127.0.0.1",
@@ -47,7 +47,13 @@
     "sync:account": "node apps/sync/account.mjs",
     "test:sync:server": "node --test apps/sync/*.test.mjs",
     "test:sync:browser": "node --experimental-strip-types apps/web/tests/profile-smoke.mjs",
-    "generate:app-icon": "python scripts/generate-app-icon.py"
+    "generate:app-icon": "python scripts/generate-app-icon.py",
+    "build:arena": "vite build apps/arena --outDir ../../dist-arena --emptyOutDir && node scripts/build-arena.mjs",
+    "online:serve": "node apps/online/server.mjs",
+    "online:admin": "node apps/online/admin.mjs",
+    "test:online:server": "node --test apps/online/*.test.mjs",
+    "test:online:browser": "node apps/arena/tests/smoke.mjs",
+    "test:online:load": "node apps/online/load.mjs"
   },
   "dependencies": {
     "chess.js": "1.4.0",

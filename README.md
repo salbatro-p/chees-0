@@ -2,7 +2,14 @@
 
 Official private repository for an original chess education and gameplay project. Working title; no production release.
 
-## Current baseline — P08 reliability candidate
+## Current baseline — P09 private online arena candidate
+
+**Arena**: dedicated local HTTP/SQLite authoritative server and separate engine-free UI, private two-player invitations, timed chess, validated revisioned commands, reconnect with continued clock, experimental human-seat rating ledger, report/review/appeal workflow. Run `npm run build:arena` and `npm run online:serve` (create test accounts using the admin CLI). Not a public ranked service or production internet deployment.
+
+- [P09 engineering (Arabic)](docs/engineering/p09/README_AR.md) · [P09 evidence](evidence/p09/README.md) · [QA overlay](evidence/p09/QA_STATUS.csv)
+- [Desktop match](evidence/p09/arena-1366.webp) · [Mobile match](evidence/p09/arena-390.webp) · [Reconnect](evidence/p09/reconnect-1366.webp)
+
+## P08 reliability candidate
 
 **Data Center** adds local-first backup/import, restart-safe cross-database restore journal, stale-tab protection, optional encrypted snapshot synchronization with a real local SQLite reference API, explicit reconciliation and deletion. It also provides a versioned offline static shell and original app icons/web manifest. Open **الحفظ والبيانات** from the game. The sync API is loopback-only; no production service or store build has shipped.
 
@@ -102,4 +109,4 @@ P01/P02/P03/P04/P05/P06/P07/P08 are engineering candidates, not an announced fin
 
 ## Next gated phase
 
-P09 server-authoritative online play is the next gated engineering phase, subject to unresolved P01–P08 release criteria. P08 is a local reference implementation, not production sync, a store release, or an audited security/privacy service. Independent human pilot, real-device coverage and production operations remain open. No release sign-off or public deployment.
+P10 premium original 3D presentation is the next gated engineering phase. P09 is a private reference implementation, not public ranked matchmaking, audited anti-cheat, or production hosting. P08 remains local reference sync. Independent human pilot, real-device coverage, security audit and production operations remain open. No release sign-off or public deployment.

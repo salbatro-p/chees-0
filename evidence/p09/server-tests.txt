@@ -1,0 +1,23 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> checkmate-atelier-foundation@0.0.1 test:online:server
+> node --test apps/online/*.test.mjs
+
+✔ authenticated invite, self-join denied, distinct colors, active match exclusivity and idempotent create/join (18.536141ms)
+✔ forged actor, elapsed, FEN, source and injected result rejected; stale, illegal, wrong turn and third party rejected (13.119377ms)
+✔ server elapsed only, increment, no pause on disconnect, exact deadline before move, rating once (12.499935ms)
+✔ real checkmate and human-only competitive rating; casual no updates (27.237085ms)
+✔ castling, en passant, promotion and legal claims requested through actual standard game (150.865285ms)
+✔ threefold claim validated by replay; prospective claim supported (20.864933ms)
+✔ draw offer acceptance restricted to opponent, private report, operator review and single appeal (4.333757ms)
+✔ waiting cancellation is idempotent and frees player (4.763183ms)
+✔ SQLite process reopen preserves revision and charges elapsed downtime; backwards wall clock fails closed (13.68698ms)
+✔ actual HTTP origin/auth/body constraints, isolated static runtime and forbidden APIs (40.669442ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 584.355915

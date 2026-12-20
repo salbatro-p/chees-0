@@ -1,0 +1,6 @@
+qa_id,local_reference_status,production_status,evidence
+QA-053,PASS,OPEN,server-tests.txt; browser-results.json
+QA-054,PASS_ISOLATED_ORIGIN,OPEN_EXTERNAL_ASSISTANCE,server-tests.txt; browser-results.json
+QA-055,PASS_LOCAL,OPEN_REAL_NETWORK_CLOCK_OPS,server-tests.txt; browser-results.json
+QA-056,PASS_EXPERIMENTAL_HUMAN_SEATS,OPEN_IDENTITY_COLLUSION,server-tests.txt; load-results.json
+QA-057,PASS_OPERATOR_WORKFLOW,OPEN_INDEPENDENT_MODERATION,server-tests.txt; browser-results.json

@@ -41,6 +41,7 @@
     "packages/chess-learn/scripts/**/*.ts",
     "packages/chess-review/src/**/*.ts",
     "packages/chess-review/tests/**/*.ts",
-    "packages/chess-review/scripts/**/*.ts"
+    "packages/chess-review/scripts/**/*.ts",
+    "apps/arena/src/**/*.tsx"
   ]
 }

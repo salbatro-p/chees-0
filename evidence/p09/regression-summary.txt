@@ -1,0 +1,23 @@
+> npm run typecheck && npm test && npm run test:sync:server && npm run validate:blueprint && npm run validate:art && npm run build:spike && npm run build && npm run test:online:server && npm run build:arena
+✔ Engine scenario snapshots preserve full history and validated color/turn (18.111236ms)
+ℹ tests 101
+ℹ pass 101
+ℹ fail 0
+ℹ tests 2
+ℹ pass 2
+ℹ fail 0
+> checkmate-atelier-foundation@0.0.1 validate:blueprint
+> python docs/blueprint/validate_blueprint.py
+PASS | 63 unique skills; DAG valid; all content is marked planned
+PASS | 61 unique QA criteria; all production tests marked NOT_RUN
+PASS | 5 linked screen sections; 4 themes; static HTML IDs; inline JS syntax
+PASS | README links resolve
+> checkmate-atelier-foundation@0.0.1 validate:art
+> python scripts/validate-art.py && python scripts/validate-app-icon.py
+PASS | app icon source, PNG dimensions, registry hashes and web manifest verified
+Offline shell: 92d6fba53a7b1a97c812 86 files, 1309230 bytes (engine/API excluded)
+✔ threefold claim validated by replay; prospective claim supported (16.46104ms)
+ℹ tests 10
+ℹ pass 10
+ℹ fail 0
+Arena isolated runtime: 22 entries

@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "checks": [
+    {
+      "type": "live_two_contexts",
+      "plies": 4,
+      "white": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3",
+      "black": "r1bqkbnr/pppp1ppp/2n5/4p3/4P3/5N2/PPPP1PPP/RNBQKB1R w KQkq - 2 3"
+    },
+    {
+      "type": "viewport",
+      "requested": 360,
+      "width": 360,
+      "scroll": 360,
+      "board": 324,
+      "broken": 0
+    },
+    {
+      "type": "viewport",
+      "requested": 390,
+      "width": 390,
+      "scroll": 390,
+      "board": 354,
+      "broken": 0
+    },
+    {
+      "type": "viewport",
+      "requested": 768,
+      "width": 768,
+      "scroll": 768,
+      "board": 612,
+      "broken": 0
+    },
+    {
+      "type": "viewport",
+      "requested": 1366,
+      "width": 1366,
+      "scroll": 1366,
+      "board": 596,
+      "broken": 0
+    },
+    {
+      "type": "viewport",
+      "requested": 1920,
+      "width": 1920,
+      "scroll": 1920,
+      "board": 596,
+      "broken": 0
+    },
+    {
+      "type": "desktop_clock_visible",
+      "height": 768,
+      "ownBottom": 747.375
+    },
+    {
+      "type": "reconnect",
+      "chargedMs": 1787,
+      "revision": 5
+    },
+    {
+      "type": "report_and_appeal",
+      "state": "appealed"
+    },
+    {
+      "type": "isolation",
+      "forbidden": [
+        {
+          "path": "/engine/stockfish.js",
+          "status": 404
+        },
+        {
+          "path": "/sw.js",
+          "status": 404
+        },
+        {
+          "path": "/api/p09/analysis",
+          "status": 401
+        }
+      ]
+    }
+  ],
+  "unexpectedErrors": []
+}
