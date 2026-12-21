@@ -35,6 +35,7 @@ jobs:
       - run: npm run test:browser
       - run: npm run test:learning:browser
       - run: npm run test:appearance:browser
+      - run: npm run test:3d:browser
       # Pinned externally sourced WASM for internal tests only; never uploaded as an artifact.
       - name: Provision verified test engine
         run: |

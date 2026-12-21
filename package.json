@@ -53,17 +53,23 @@
     "online:admin": "node apps/online/admin.mjs",
     "test:online:server": "node --test apps/online/*.test.mjs",
     "test:online:browser": "node apps/arena/tests/smoke.mjs",
-    "test:online:load": "node apps/online/load.mjs"
+    "test:online:load": "node apps/online/load.mjs",
+    "generate:3d": "python art/source/p10/build-models.py",
+    "predev": "npm run generate:3d",
+    "prebuild": "npm run generate:3d",
+    "test:3d:browser": "node apps/web/tests/board-3d-smoke.mjs"
   },
   "dependencies": {
     "chess.js": "1.4.0",
     "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "react-dom": "19.3.1",
+    "three": "0.187.0"
   },
   "devDependencies": {
     "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
+    "@types/three": "0.187.0",
     "playwright": "1.62.1",
     "typescript": "5.9.3",
     "vite": "8.4.4"

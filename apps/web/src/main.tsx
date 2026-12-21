@@ -23,6 +23,7 @@ const Review=React.lazy(()=>import('./Review.tsx').then(m=>({default:m.Review}))
 import {AppearanceProvider,AppearanceSettings,Brand,Piece,useAppearance} from './appearance.tsx';
 import type {Theme} from './appearance.tsx';
 import './appearance.css';
+import {BoardSurface} from './BoardSurface.tsx';
 const names={k:'ملك',q:'وزير',r:'رخ',b:'فيل',n:'حصان',p:'بيدق'};
 const colors={w:'الأبيض',b:'الأسود'};
 const reasons:Record<string,string>={checkmate:'كش مات',stalemate:'ردب',dead_material:'موقف ميت مثبت بالمادة',dead_proven:'استحالة المات مثبتة بالنقلات الإجبارية',fivefold:'التكرار الخامس',seventy_five:'75 نقلة لكل طرف',threefold_claim:'مطالبة صحيحة بالتكرار الثالث',fifty_move_claim:'مطالبة صحيحة بقاعدة 50 نقلة',agreement:'تعادل بالاتفاق',resignation:'استسلام',flag:'انتهاء الوقت',flag_impossible:'انتهاء الوقت والمات مستحيل',resignation_impossible:'استسلام والمات مستحيل',imported_result:'نتيجة مسجلة في PGN',local_settlement:'تسوية محلية يدوية'};
@@ -164,15 +165,15 @@ function App(){
  <main><div className="title"><div><p className="eyebrow">{opp?'محاكاة محلية ضد المحرك':'اللعب المحلي'}</p><h1>مباراة الشطرنج</h1></div><span className="saved" role="status">{busy?'جارٍ الحفظ…':storageFailure?'تعذر الحفظ':'محفوظ محلياً'}</span></div>
  <div className="layout"><section className="game" aria-label="المباراة">
  {player(flipped?'w':'b')}
- <div className="board-frame"><div className="board" aria-label={flipped?'رقعة من منظور الأسود':'رقعة من منظور الأبيض'} dir="ltr">
+ <div className="board-frame"><BoardSurface label={flipped?'رقعة من منظور الأسود':'رقعة من منظور الأبيض'} pieces={game.position.pieces} flipped={flipped} move={animated?.revision===game.revision?animated:null}>
  {Array.from({length:64},(_,i)=>{const row=Math.floor(i/8),col=i%8,s=squareAt(row,col,flipped),p=game.position.pieces.find(v=>v.square===s),target=targets.has(s),checked=p?.type==='k'&&p.color===turn&&game.position.check;
  return <button key={s} type="button" data-square={s} tabIndex={focus===s?0:-1} aria-pressed={selected===s} aria-label={s+' '+(p?names[p.type]+' '+colors[p.color]:'فارغ')+(target?'، حركة قانونية':'')+(checked?'، كش':'')} className={'square '+((row+col)%2?'dark':'light')+(selected===s?' selected':'')+(target?' target':'')+(target&&p?' capture':'')+(last&&(last.slice(0,2)===s||last.slice(2,4)===s)?' last':'')+(checked?' checked':'')} onClick={()=>choose(s)} onKeyDown={e=>{
  if(e.key==='Escape'){setSelected(null);e.preventDefault();return}
  const delta:Record<string,[number,number]>={ArrowRight:[0,1],ArrowLeft:[0,-1],ArrowUp:[-1,0],ArrowDown:[1,0]},d=delta[e.key];if(!d)return;e.preventDefault();const r=row+d[0],c=col+d[1];if(r<0||r>7||c<0||c>7)return;const next=squareAt(r,c,flipped);setFocus(next);document.querySelector<HTMLButtonElement>('[data-square="'+next+'"]')?.focus()
  }}>
  {col===0&&<span className="rank" aria-hidden="true">{s[1]}</span>}{row===7&&<span className="file" aria-hidden="true">{s[0]}</span>}{p&&<Piece key={animated?.revision===game.revision&&animated.uci.slice(2,4)===s?'move-'+animated.revision:s} color={p.color} kind={p.type} {...(animated?.revision===game.revision&&animated.uci.slice(2,4)===s?{motion:{dx:(animated.uci.charCodeAt(0)-s.charCodeAt(0))*(flipped?-1:1),dy:(Number(s[1])-Number(animated.uci[1]))*(flipped?-1:1)}}:{})}/>} {checked&&<span className="check-emblem" aria-hidden="true">!</span>}</button>})}
- </div></div>{player(flipped?'b':'w')}
- <div className="board-controls"><button onClick={()=>setFlipped(v=>!v)}>اقلب الرقعة</button>{game.initial.clock.initialMs!==null&&game.status!=='ended'&&game.status!=='adjudication'&&<button className={game.status==='paused'?'primary':''} disabled={busy} onClick={()=>void run({type:game.status==='paused'?'resume':'pause'})}>{game.status==='paused'?'ابدأ / استأنف':'إيقاف مؤقت'}</button>}</div></section>
+ </BoardSurface></div>{player(flipped?'b':'w')}
+ <div className="board-controls"><button onClick={()=>setFlipped(v=>!v)}>اقلب الرقعة</button><button type="button" className="board-display-toggle" aria-pressed={prefs.board==='3d'} onClick={()=>update({board:prefs.board==='3d'?'2d':'3d'})}>عرض ثلاثي الأبعاد</button>{game.initial.clock.initialMs!==null&&game.status!=='ended'&&game.status!=='adjudication'&&<button className={game.status==='paused'?'primary':''} disabled={busy} onClick={()=>void run({type:game.status==='paused'?'resume':'pause'})}>{game.status==='paused'?'ابدأ / استأنف':'إيقاف مؤقت'}</button>}</div></section>
  <aside className="panel"><div className="state" data-testid="status"><span className={'dot '+(game.status==='ended'?'end':'')}/><div><strong>{status}</strong>{game.result&&<small>{reasons[game.result.reason]} · {game.result.score}</small>}</div></div>
  <p className="feedback" role="status">{engineState==='thinking'?'المحرك يحسب النقلات…':message||'اختر قطعة ثم مربعاً قانونياً.'}</p>
  {game.status==='adjudication'&&<div className="warning"><b>لا توجد نتيجة مؤكدة.</b><p>لم يثبت المحلل المحدود إمكانية المات. يمكن إدخال تسلسل مثبت أو تسجيل تسوية محلية صريحة؛ لا تُحسب نتيجة تنافسية.</p><button onClick={()=>setDialog('proof')}>إثبات أو تسوية</button></div>}

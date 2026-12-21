@@ -1,5 +1,11 @@
 # Change log
 
+## P10 — Original optional 3D local board
+
+- Added six generated GLB pieces, porcelain and basalt PBR materials, a fixed projection, and soft contact shadows.
+- Added an opt-in WebGL2 layer to the local game with the same square buttons, keyboard, clock, promotion and persistence. The 2D board covers loading, reduced device capability and WebGL failures.
+- Added browser verification for input parity, flipped touch play, live WebGL loss, slow and missing models, and offline reload. Added geometry checks and verified screenshots and results.
+
 ## P09 — Private online arena candidate (2026-12-21)
 
 - Dedicated authoritative Node/SQLite loopback server; authenticated invitation matches, event replay, deadline adjudication, idempotent operations and stale revision rejection.

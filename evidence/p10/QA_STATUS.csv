@@ -1,0 +1,9 @@
+id,scope,status,evidence
+QA-058,2D and 3D pointer and keyboard parity plus durable commits,PASS,browser-results.json
+QA-059,2D fallback preserves game clock promotion and selection,PASS,browser-results.json
+P10-GLB,Original mesh projection bounds and glTF validation,PASS,model-build.txt and model-validation.json
+P10-VIEW,Five responsive widths and touch emulation,PASS,browser-results.json
+P10-OFFLINE,Offline reload of the built 3D board,PASS,browser-results.json
+P10-REGRESSION,Existing local and private arena regression checks,PASS,regression-summary.txt
+P10-DEVICES,Physical low-end devices and independent mobile browser matrix,NOT_RUN,External device lab
+P10-READABILITY,Independent player recognition and accessibility study,NOT_RUN,External participant sessions

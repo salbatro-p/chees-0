@@ -1,0 +1,77 @@
+{
+  "node": "v24.22.3",
+  "cases": [
+    "64 exact hit targets and identical accessible labels in 2D and actual WebGL2",
+    "Keyboard focus, selection, castling, orientation and persisted game record survive mode changes",
+    "Actual WebGL context loss mid-promotion keeps the dialog, legal underpromotion and the running clock",
+    "Five viewport widths, no horizontal overflow, and actual emulated touch taps on the flipped board",
+    "Delayed 3D data keeps the 2D board playable and renders the latest committed position",
+    "3D draws on demand, animates a committed move and respects system reduced motion",
+    "Playable 2D fallback with limited resources",
+    "Playable 2D fallback with no WebGL2",
+    "Playable 2D fallback with missing model",
+    "Production service worker reloads renderer and original models offline"
+  ],
+  "viewports": [
+    {
+      "width": 360,
+      "height": 800,
+      "touch": true,
+      "readyMs": 1224,
+      "backing": [
+        489,
+        489
+      ]
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "touch": true,
+      "readyMs": 1500,
+      "backing": [
+        534,
+        534
+      ]
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "touch": true,
+      "readyMs": 1691,
+      "backing": [
+        493,
+        493
+      ]
+    },
+    {
+      "width": 1366,
+      "height": 900,
+      "touch": false,
+      "readyMs": 1917,
+      "backing": [
+        592,
+        592
+      ]
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "touch": false,
+      "readyMs": 2776,
+      "backing": [
+        592,
+        592
+      ]
+    }
+  ],
+  "pageErrors": [],
+  "timings": {
+    "desktopEnableMs": 1588,
+    "renderFrames": {
+      "idle": 0,
+      "animatedMove": 2,
+      "reducedMotionMove": 1
+    }
+  },
+  "browser": "156.0.8078.79"
+}
