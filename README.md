@@ -2,7 +2,14 @@
 
 Official private repository for an original chess education and gameplay project. Working title; no production release.
 
-## Current baseline — P09 private online arena candidate
+## Current baseline — P10 optional 3D local play
+
+The local game adds a fixed-view WebGL2 board with six original porcelain and basalt pieces, exact interaction parity with the 2D board, reduced motion, and automatic 2D fallback. Enable **عرض ثلاثي الأبعاد** under the board. The existing local game and clock continue while the 3D assets load.
+
+- [P10 engineering (Arabic)](docs/engineering/p10/README_AR.md) · [P10 browser and asset evidence](evidence/p10/README.md) · [QA overlay](evidence/p10/QA_STATUS.csv)
+- [Desktop board](evidence/p10/play-3d-1366.webp) · [Mobile-width board](evidence/p10/play-3d-390.webp)
+
+## P09 private online arena candidate
 
 **Arena**: dedicated local HTTP/SQLite authoritative server and separate engine-free UI, private two-player invitations, timed chess, validated revisioned commands, reconnect with continued clock, experimental human-seat rating ledger, report/review/appeal workflow. Run `npm run build:arena` and `npm run online:serve` (create test accounts using the admin CLI). Not a public ranked service or production internet deployment.
 
@@ -80,6 +87,7 @@ npx playwright install chromium
 npm run test:browser
 npm run test:learning:browser
 npm run test:appearance:browser
+npm run test:3d:browser
 npm run test:study:browser
 npm run test:sync:browser
 # after provisioning the local engine and rebuilding:
@@ -109,4 +117,4 @@ P01/P02/P03/P04/P05/P06/P07/P08 are engineering candidates, not an announced fin
 
 ## Next gated phase
 
-P10 premium original 3D presentation is the next gated engineering phase. P09 is a private reference implementation, not public ranked matchmaking, audited anti-cheat, or production hosting. P08 remains local reference sync. Independent human pilot, real-device coverage, security audit and production operations remain open. No release sign-off or public deployment.
+P11 release readiness follows the P10 local 3D candidate. Independent human pilot, physical-device coverage, a production security audit and operational readiness are still open. P09 remains a private arena reference implementation and P08 remains a local sync reference.

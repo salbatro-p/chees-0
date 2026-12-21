@@ -31,3 +31,6 @@ pilot-private/
 # Private arena reference server
 dist-arena/
 .local-online/
+
+# P10 generated from the original editable mesh source
+apps/web/public/art/atelier-3d/

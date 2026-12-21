@@ -1,0 +1,25 @@
+P10 regression verification, Node v24.22.3 and Chromium 156.0.8078.79 on Linux
+Baseline: 965198474f1720d747554d03654ebb5818458bc2
+
+PASS npm run check
+  TypeScript
+  101 game, art preferences, chess engine, academy, lab and review test cases
+  2 sync server test groups
+  Blueprint, original art and app icon validation
+  Spike build, production web build and arena build
+  10 private arena server test groups
+
+PASS npm run test:browser (5 spike and 6 local game scenarios)
+PASS npm run test:appearance:browser (45 responsive appearance cases and 192 SVG raster checks)
+PASS npm run test:online:browser (two independent arena sessions)
+PASS npm run test:online:load (12 completed matches and 96 local requests)
+PASS npm audit --audit-level=high (0 reported vulnerabilities)
+PASS independent Khronos glTF Validator (6 assets, no errors or warnings)
+
+Firefox headless application verification could not start in this environment.
+The browser launch logged read-only Fontconfig cache and SWGL framebuffer errors.
+Physical-device and independent accessibility/readability gates remain open.
+
+Production build output
+dist-web/assets/board-renderer-Dc4yxKBb.js  617.61 kB │ gzip: 154.21 kB
+Offline shell: 8ce76d5b04dde85a1c74 94 files, 2289326 bytes (engine/API excluded)
